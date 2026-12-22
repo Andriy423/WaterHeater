@@ -1,0 +1,8 @@
+VAR
+	FB_Audit : MpAuditTrail;
+	Trigger : BOOL;
+	oldProgState1 : BOOL;
+	auditType : WSTRING[120];
+	auditMsg : WSTRING[120];
+	auditComment : WSTRING[120];
+END_VAR

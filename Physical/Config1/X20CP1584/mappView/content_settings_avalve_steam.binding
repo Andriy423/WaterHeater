@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BindingsSet id="content_settings_avalve_steam_binding" xmlns="http://www.br-automation.com/iat2015/binding/engineering/v2" xmlns:bt="http://www.br-automation.com/iat2015/bindingListTypes/engineering/v2" xmlns:be="http://www.br-automation.com/iat2015/bindingListEmbedded/engineering/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Bindings>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:PosSteamIn.Signal.LogVal" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_settings_avalve_steam" widgetRefId="NumericOutput1" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:PosSteamIn.Config.MaMin" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_settings_avalve_steam" widgetRefId="NumericInput6" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:PosSteamIn.Config.MaMax" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_settings_avalve_steam" widgetRefId="NumericInput5" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:PosSteamIn.Config.LogMin" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_settings_avalve_steam" widgetRefId="NumericInput4" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:PosSteamIn.Config.LogMax" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_settings_avalve_steam" widgetRefId="NumericInput3" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:PosSteamIn.Config.RawMin" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_settings_avalve_steam" widgetRefId="NumericInput2" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:PosSteamIn.Config.RawMax" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_settings_avalve_steam" widgetRefId="NumericInput1" attribute="value" />
+</Binding>
+</Bindings>
+</BindingsSet>

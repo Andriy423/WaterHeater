@@ -1,0 +1,85 @@
+﻿@import "mixins.scss";
+#content_alarm_history_GroupBox1 {
+	@include elemTop(20);
+}
+#content_alarm_history_GroupBox1 {
+	@include elemLeft(20);
+}
+#content_alarm_history_GroupBox1 {
+	@include elemWidth(1560);
+}
+#content_alarm_history_GroupBox1 {
+	@include elemHeight(740);
+}
+#content_alarm_history_GroupBox1 {
+		z-index: 0;
+}
+#content_alarm_history_AlarmHistory1 {
+	@include elemTop(47);
+}
+#content_alarm_history_AlarmHistory1 {
+	@include elemLeft(120);
+}
+#content_alarm_history_AlarmHistory1 {
+	@include elemWidth(1300);
+}
+#content_alarm_history_AlarmHistory1 {
+	@include elemHeight(570);
+}
+#content_alarm_history_AlarmHistory1 {
+		z-index: 0;
+}
+#content_alarm_history_AlarmHistoryItem1 {
+	@include elemWidth(300);
+}
+#content_alarm_history_AlarmHistoryItem1 {
+		z-index: 0;
+}
+#content_alarm_history_AlarmHistoryItem2 {
+	@include elemWidth(300);
+}
+#content_alarm_history_AlarmHistoryItem2 {
+		z-index: 1;
+}
+#content_alarm_history_AlarmHistoryItem3 {
+	@include elemWidth(300);
+}
+#content_alarm_history_AlarmHistoryItem3 {
+		z-index: 2;
+}
+#content_alarm_history_NavigationButton1 {
+	@include elemAutoHeight(30);
+}
+#content_alarm_history_NavigationButton1 {
+	@include elemTop(300);
+}
+#content_alarm_history_NavigationButton1 {
+	@include elemLeft(1259);
+}
+#content_alarm_history_NavigationButton1 {
+	@include elemAutoWidth(121);
+}
+#content_alarm_history_NavigationButton1 {
+		z-index: 1;
+}
+#content_alarm_history_NavigationButton1 {
+	@include border-radius(5px);
+}
+#content_alarm_history_Button1 {
+	@include elemAutoHeight(30);
+}
+#content_alarm_history_Button1 {
+	@include elemTop(400);
+}
+#content_alarm_history_Button1 {
+	@include elemLeft(1259);
+}
+#content_alarm_history_Button1 {
+	@include elemAutoWidth(121);
+}
+#content_alarm_history_Button1 {
+		z-index: 2;
+}
+#content_alarm_history_Button1 {
+	@include border-radius(5px);
+}

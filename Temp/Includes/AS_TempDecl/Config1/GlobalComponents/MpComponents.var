@@ -1,0 +1,7 @@
+VAR
+	gAlarmXCore : {REDUND_UNREPLICABLE} MpComIdentType; (*#1"C:\AS projects\Heater\Physical\Config1\X20CP1584\mappServices\AlarmCore.mpalarmxcore" #2"1" #3"1"*)
+	gAlarmXCore_1 : {REDUND_UNREPLICABLE} MpComIdentType; (*#1"C:\AS projects\Heater\Physical\Config1\X20CP1584\mappServices\AlarmCore.mpalarmxcore" #2"1" #3"1"*)
+	gAlarmXHistory : {REDUND_UNREPLICABLE} MpComIdentType; (*#1"C:\AS projects\Heater\Physical\Config1\X20CP1584\mappServices\AlarmHist.mpalarmxhistory" #2"1" #3"1"*)
+	gAlarmXHistory_1 : {REDUND_UNREPLICABLE} MpComIdentType; (*#1"C:\AS projects\Heater\Physical\Config1\X20CP1584\mappServices\AlarmHist.mpalarmxhistory" #2"1" #3"1"*)
+	gAuditTrail : {REDUND_UNREPLICABLE} MpComIdentType; (*#1"C:\AS projects\Heater\Physical\Config1\X20CP1584\mappServices\Config.mpaudittrail" #2"1" #3"1"*)
+END_VAR

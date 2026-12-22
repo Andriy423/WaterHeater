@@ -1,0 +1,10 @@
+WATCH Ver=2.00 PLCName=PLC1 CPUName=CPU TaskName=Simulation 
+Position X=0 Y=0 Width=0 Height=0 TabWidth Name=250 Type=0 Scope=0 Force=0 Index=1 ASCIIString=0
+                                    name                                     type force                                                            value level type len format place expand specs
+                           EmergencyStop                                     BOOL    0 "                                                           FALSE"    0    1    1    2    0    0         
+                            IsSimulation                                     BOOL    0 "                                                           FALSE"    0    1    1    2    0    0         
+                           ctrlValveOut3                                ValveCtrl    0 "                                                               *"    0   24    1    0    0    1         
+                                       v                              ValveStruct    0 "                                                               *"    1   24    1    0    0    1         
+                              OutputOpen                         DOSignalHandling    0 "                                                               *"    2   24    1    0    0    1         
+                                  Signal                        DigitalSignal_typ    0 "                                                               *"    3   24    1    0    0    1         
+                                   Force                                     BOOL    0 "                                                           FALSE"    4    1    1    2    0    0         

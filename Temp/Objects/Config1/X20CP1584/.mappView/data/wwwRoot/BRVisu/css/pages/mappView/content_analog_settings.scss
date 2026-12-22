@@ -1,0 +1,2699 @@
+﻿@import "mixins.scss";
+#content_analog_settings_GroupBox1 {
+	@include elemTop(0);
+}
+#content_analog_settings_GroupBox1 {
+	@include elemLeft(0);
+}
+#content_analog_settings_GroupBox1 {
+	@include elemWidth(1740);
+}
+#content_analog_settings_GroupBox1 {
+	@include elemHeight(60);
+}
+#content_analog_settings_GroupBox1 {
+		z-index: 0;
+}
+#content_analog_settings_GroupBox1 {
+		background-color: rgba(81, 94, 101, 1);
+}
+#content_analog_settings_Label1 {
+	@include elemTop(9);
+}
+#content_analog_settings_Label1 {
+	@include elemLeft(99);
+}
+#content_analog_settings_Label1 {
+	@include elemAutoWidth(70);
+}
+#content_analog_settings_Label1 {
+	@include elemAutoHeight(40);
+}
+#content_analog_settings_Label1 {
+		z-index: 0;
+}
+#content_analog_settings_Label1 {
+	& span{
+		color: rgba(255, 255, 255, 1);
+	}
+}
+#content_analog_settings_Label2 {
+	@include elemTop(9);
+}
+#content_analog_settings_Label2 {
+	@include elemLeft(279);
+}
+#content_analog_settings_Label2 {
+	@include elemAutoWidth(46);
+}
+#content_analog_settings_Label2 {
+	@include elemAutoHeight(40);
+}
+#content_analog_settings_Label2 {
+		z-index: 1;
+}
+#content_analog_settings_Label2 {
+	& span{
+		color: rgba(255, 255, 255, 1);
+	}
+}
+#content_analog_settings_Label3 {
+	@include elemTop(9);
+}
+#content_analog_settings_Label3 {
+	@include elemLeft(374);
+}
+#content_analog_settings_Label3 {
+	@include elemAutoWidth(91);
+}
+#content_analog_settings_Label3 {
+	@include elemAutoHeight(40);
+}
+#content_analog_settings_Label3 {
+		z-index: 2;
+}
+#content_analog_settings_Label3 {
+	& span{
+		color: rgba(255, 255, 255, 1);
+	}
+}
+#content_analog_settings_Label8 {
+	@include elemTop(9);
+}
+#content_analog_settings_Label8 {
+	@include elemLeft(484);
+}
+#content_analog_settings_Label8 {
+	@include elemAutoWidth(91);
+}
+#content_analog_settings_Label8 {
+	@include elemAutoHeight(40);
+}
+#content_analog_settings_Label8 {
+		z-index: 3;
+}
+#content_analog_settings_Label8 {
+	& span{
+		color: rgba(255, 255, 255, 1);
+	}
+}
+#content_analog_settings_Label13 {
+	@include elemTop(9);
+}
+#content_analog_settings_Label13 {
+	@include elemLeft(614);
+}
+#content_analog_settings_Label13 {
+	@include elemAutoWidth(46);
+}
+#content_analog_settings_Label13 {
+	@include elemAutoHeight(40);
+}
+#content_analog_settings_Label13 {
+		z-index: 4;
+}
+#content_analog_settings_Label13 {
+	& span{
+		color: rgba(255, 255, 255, 1);
+	}
+}
+#content_analog_settings_Label14 {
+	@include elemTop(9);
+}
+#content_analog_settings_Label14 {
+	@include elemLeft(719);
+}
+#content_analog_settings_Label14 {
+	@include elemAutoWidth(51);
+}
+#content_analog_settings_Label14 {
+	@include elemAutoHeight(40);
+}
+#content_analog_settings_Label14 {
+		z-index: 5;
+}
+#content_analog_settings_Label14 {
+	& span{
+		color: rgba(255, 255, 255, 1);
+	}
+}
+#content_analog_settings_Label15 {
+	@include elemTop(9);
+}
+#content_analog_settings_Label15 {
+	@include elemLeft(834);
+}
+#content_analog_settings_Label15 {
+	@include elemAutoWidth(41);
+}
+#content_analog_settings_Label15 {
+	@include elemAutoHeight(40);
+}
+#content_analog_settings_Label15 {
+		z-index: 6;
+}
+#content_analog_settings_Label15 {
+	& span{
+		color: rgba(255, 255, 255, 1);
+	}
+}
+#content_analog_settings_Label16 {
+	@include elemTop(9);
+}
+#content_analog_settings_Label16 {
+	@include elemLeft(944);
+}
+#content_analog_settings_Label16 {
+	@include elemAutoWidth(46);
+}
+#content_analog_settings_Label16 {
+	@include elemAutoHeight(40);
+}
+#content_analog_settings_Label16 {
+		z-index: 7;
+}
+#content_analog_settings_Label16 {
+	& span{
+		color: rgba(255, 255, 255, 1);
+	}
+}
+#content_analog_settings_Label17 {
+	@include elemTop(9);
+}
+#content_analog_settings_Label17 {
+	@include elemLeft(1239);
+}
+#content_analog_settings_Label17 {
+	@include elemAutoWidth(56);
+}
+#content_analog_settings_Label17 {
+	@include elemAutoHeight(40);
+}
+#content_analog_settings_Label17 {
+		z-index: 8;
+}
+#content_analog_settings_Label17 {
+	& span{
+		color: rgba(255, 255, 255, 1);
+	}
+}
+#content_analog_settings_Label9 {
+	@include elemTop(9);
+}
+#content_analog_settings_Label9 {
+	@include elemLeft(1144);
+}
+#content_analog_settings_Label9 {
+	@include elemAutoWidth(66);
+}
+#content_analog_settings_Label9 {
+	@include elemAutoHeight(40);
+}
+#content_analog_settings_Label9 {
+		z-index: 9;
+}
+#content_analog_settings_Label9 {
+	& span{
+		color: rgba(255, 255, 255, 1);
+	}
+}
+#content_analog_settings_Label10 {
+	@include elemTop(9);
+}
+#content_analog_settings_Label10 {
+	@include elemLeft(1029);
+}
+#content_analog_settings_Label10 {
+	@include elemAutoWidth(91);
+}
+#content_analog_settings_Label10 {
+	@include elemAutoHeight(40);
+}
+#content_analog_settings_Label10 {
+		z-index: 10;
+}
+#content_analog_settings_Label10 {
+	& span{
+		color: rgba(255, 255, 255, 1);
+	}
+}
+#content_analog_settings_Label19 {
+	@include elemAutoWidth(80);
+}
+#content_analog_settings_Label19 {
+	@include elemTop(9);
+}
+#content_analog_settings_Label19 {
+	@include elemLeft(1334);
+}
+#content_analog_settings_Label19 {
+	@include elemAutoHeight(40);
+}
+#content_analog_settings_Label19 {
+		z-index: 11;
+}
+#content_analog_settings_Label19 {
+	& span{
+		color: rgba(255, 255, 255, 1);
+	}
+}
+#content_analog_settings_Label18 {
+	@include elemTop(125);
+}
+#content_analog_settings_Label18 {
+	@include elemLeft(10);
+}
+#content_analog_settings_Label18 {
+	@include elemAutoWidth(235);
+}
+#content_analog_settings_Label18 {
+	@include elemAutoHeight(40);
+}
+#content_analog_settings_Label18 {
+		z-index: 1;
+}
+#content_analog_settings_Label18 {
+		border-width: 0px 0px 1px 0px;
+}
+#content_analog_settings_Label18 {
+		border-style: solid;
+}
+#content_analog_settings_Label18 {
+	&:before{
+		border-style: solid;
+	}
+}
+#content_analog_settings_Label18 {
+	&:after{
+		border-style: solid;
+	}
+}
+#content_analog_settings_Label18 {
+	@include text-alignment-all('center');
+}
+#content_analog_settings_NumericOutput1 {
+	@include elemAutoHeight(30);
+}
+#content_analog_settings_NumericOutput1 {
+	@include elemTop(75);
+}
+#content_analog_settings_NumericOutput1 {
+	@include elemLeft(265);
+}
+#content_analog_settings_NumericOutput1 {
+	@include elemAutoWidth(85);
+}
+#content_analog_settings_NumericOutput1 {
+		z-index: 2;
+}
+#content_analog_settings_NumericOutput1 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericOutput2 {
+	@include elemAutoHeight(30);
+}
+#content_analog_settings_NumericOutput2 {
+	@include elemTop(75);
+}
+#content_analog_settings_NumericOutput2 {
+	@include elemLeft(485);
+}
+#content_analog_settings_NumericOutput2 {
+	@include elemAutoWidth(85);
+}
+#content_analog_settings_NumericOutput2 {
+		z-index: 3;
+}
+#content_analog_settings_NumericOutput2 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericOutput3 {
+	@include elemAutoHeight(30);
+}
+#content_analog_settings_NumericOutput3 {
+	@include elemTop(75);
+}
+#content_analog_settings_NumericOutput3 {
+	@include elemLeft(375);
+}
+#content_analog_settings_NumericOutput3 {
+	@include elemAutoWidth(85);
+}
+#content_analog_settings_NumericOutput3 {
+		z-index: 4;
+}
+#content_analog_settings_NumericOutput3 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput7 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput7 {
+	@include elemTop(75);
+}
+#content_analog_settings_NumericInput7 {
+	@include elemLeft(595);
+}
+#content_analog_settings_NumericInput7 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput7 {
+		z-index: 5;
+}
+#content_analog_settings_NumericInput7 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_CheckBox1 {
+	@include elemAutoHeight(30);
+}
+#content_analog_settings_CheckBox1 {
+	@include elemTop(70);
+}
+#content_analog_settings_CheckBox1 {
+	@include elemLeft(1165);
+}
+#content_analog_settings_CheckBox1 {
+	@include elemAutoWidth(25);
+}
+#content_analog_settings_CheckBox1 {
+		z-index: 6;
+}
+#content_analog_settings_Image1 {
+	@include elemTop(70);
+}
+#content_analog_settings_Image1 {
+	@include elemLeft(1360);
+}
+#content_analog_settings_Image1 {
+	@include elemAutoWidth(35);
+}
+#content_analog_settings_Image1 {
+	@include elemAutoHeight(35);
+}
+#content_analog_settings_Image1 {
+		z-index: 7;
+}
+#content_analog_settings_NumericInput8 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput8 {
+	@include elemTop(75);
+}
+#content_analog_settings_NumericInput8 {
+	@include elemLeft(705);
+}
+#content_analog_settings_NumericInput8 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput8 {
+		z-index: 8;
+}
+#content_analog_settings_NumericInput8 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput9 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput9 {
+	@include elemTop(75);
+}
+#content_analog_settings_NumericInput9 {
+	@include elemLeft(815);
+}
+#content_analog_settings_NumericInput9 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput9 {
+		z-index: 9;
+}
+#content_analog_settings_NumericInput9 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput10 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput10 {
+	@include elemTop(75);
+}
+#content_analog_settings_NumericInput10 {
+	@include elemLeft(925);
+}
+#content_analog_settings_NumericInput10 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput10 {
+		z-index: 10;
+}
+#content_analog_settings_NumericInput10 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput11 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput11 {
+	@include elemTop(75);
+}
+#content_analog_settings_NumericInput11 {
+	@include elemLeft(1035);
+}
+#content_analog_settings_NumericInput11 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput11 {
+		z-index: 11;
+}
+#content_analog_settings_NumericInput11 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput12 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput12 {
+	@include elemTop(75);
+}
+#content_analog_settings_NumericInput12 {
+	@include elemLeft(1225);
+}
+#content_analog_settings_NumericInput12 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput12 {
+		z-index: 12;
+}
+#content_analog_settings_NumericInput12 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericOutput4 {
+	@include elemAutoHeight(30);
+}
+#content_analog_settings_NumericOutput4 {
+	@include elemTop(130);
+}
+#content_analog_settings_NumericOutput4 {
+	@include elemLeft(265);
+}
+#content_analog_settings_NumericOutput4 {
+	@include elemAutoWidth(85);
+}
+#content_analog_settings_NumericOutput4 {
+		z-index: 13;
+}
+#content_analog_settings_NumericOutput4 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericOutput5 {
+	@include elemAutoHeight(30);
+}
+#content_analog_settings_NumericOutput5 {
+	@include elemTop(185);
+}
+#content_analog_settings_NumericOutput5 {
+	@include elemLeft(265);
+}
+#content_analog_settings_NumericOutput5 {
+	@include elemAutoWidth(85);
+}
+#content_analog_settings_NumericOutput5 {
+		z-index: 14;
+}
+#content_analog_settings_NumericOutput5 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericOutput6 {
+	@include elemAutoHeight(30);
+}
+#content_analog_settings_NumericOutput6 {
+	@include elemTop(240);
+}
+#content_analog_settings_NumericOutput6 {
+	@include elemLeft(265);
+}
+#content_analog_settings_NumericOutput6 {
+	@include elemAutoWidth(85);
+}
+#content_analog_settings_NumericOutput6 {
+		z-index: 15;
+}
+#content_analog_settings_NumericOutput6 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericOutput7 {
+	@include elemAutoHeight(30);
+}
+#content_analog_settings_NumericOutput7 {
+	@include elemTop(295);
+}
+#content_analog_settings_NumericOutput7 {
+	@include elemLeft(265);
+}
+#content_analog_settings_NumericOutput7 {
+	@include elemAutoWidth(85);
+}
+#content_analog_settings_NumericOutput7 {
+		z-index: 16;
+}
+#content_analog_settings_NumericOutput7 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericOutput8 {
+	@include elemAutoHeight(30);
+}
+#content_analog_settings_NumericOutput8 {
+	@include elemTop(350);
+}
+#content_analog_settings_NumericOutput8 {
+	@include elemLeft(265);
+}
+#content_analog_settings_NumericOutput8 {
+	@include elemAutoWidth(85);
+}
+#content_analog_settings_NumericOutput8 {
+		z-index: 17;
+}
+#content_analog_settings_NumericOutput8 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericOutput9 {
+	@include elemAutoHeight(30);
+}
+#content_analog_settings_NumericOutput9 {
+	@include elemTop(405);
+}
+#content_analog_settings_NumericOutput9 {
+	@include elemLeft(265);
+}
+#content_analog_settings_NumericOutput9 {
+	@include elemAutoWidth(85);
+}
+#content_analog_settings_NumericOutput9 {
+		z-index: 18;
+}
+#content_analog_settings_NumericOutput9 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericOutput10 {
+	@include elemAutoHeight(30);
+}
+#content_analog_settings_NumericOutput10 {
+	@include elemTop(460);
+}
+#content_analog_settings_NumericOutput10 {
+	@include elemLeft(265);
+}
+#content_analog_settings_NumericOutput10 {
+	@include elemAutoWidth(85);
+}
+#content_analog_settings_NumericOutput10 {
+		z-index: 19;
+}
+#content_analog_settings_NumericOutput10 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericOutput11 {
+	@include elemAutoHeight(30);
+}
+#content_analog_settings_NumericOutput11 {
+	@include elemTop(515);
+}
+#content_analog_settings_NumericOutput11 {
+	@include elemLeft(265);
+}
+#content_analog_settings_NumericOutput11 {
+	@include elemAutoWidth(85);
+}
+#content_analog_settings_NumericOutput11 {
+		z-index: 20;
+}
+#content_analog_settings_NumericOutput11 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericOutput12 {
+	@include elemAutoHeight(30);
+}
+#content_analog_settings_NumericOutput12 {
+	@include elemTop(570);
+}
+#content_analog_settings_NumericOutput12 {
+	@include elemLeft(265);
+}
+#content_analog_settings_NumericOutput12 {
+	@include elemAutoWidth(85);
+}
+#content_analog_settings_NumericOutput12 {
+		z-index: 21;
+}
+#content_analog_settings_NumericOutput12 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_Label20 {
+	@include elemTop(70);
+}
+#content_analog_settings_Label20 {
+	@include elemLeft(10);
+}
+#content_analog_settings_Label20 {
+	@include elemAutoWidth(235);
+}
+#content_analog_settings_Label20 {
+	@include elemAutoHeight(40);
+}
+#content_analog_settings_Label20 {
+		z-index: 22;
+}
+#content_analog_settings_Label20 {
+		border-width: 0px 0px 1px 0px;
+}
+#content_analog_settings_Label20 {
+		border-style: solid;
+}
+#content_analog_settings_Label20 {
+	&:before{
+		border-style: solid;
+	}
+}
+#content_analog_settings_Label20 {
+	&:after{
+		border-style: solid;
+	}
+}
+#content_analog_settings_Label20 {
+	@include text-alignment-all('center');
+}
+#content_analog_settings_Label21 {
+	@include elemTop(235);
+}
+#content_analog_settings_Label21 {
+	@include elemLeft(10);
+}
+#content_analog_settings_Label21 {
+	@include elemAutoWidth(235);
+}
+#content_analog_settings_Label21 {
+	@include elemAutoHeight(40);
+}
+#content_analog_settings_Label21 {
+		z-index: 23;
+}
+#content_analog_settings_Label21 {
+		border-width: 0px 0px 1px 0px;
+}
+#content_analog_settings_Label21 {
+		border-style: solid;
+}
+#content_analog_settings_Label21 {
+	&:before{
+		border-style: solid;
+	}
+}
+#content_analog_settings_Label21 {
+	&:after{
+		border-style: solid;
+	}
+}
+#content_analog_settings_Label21 {
+	@include text-alignment-all('center');
+}
+#content_analog_settings_Label22 {
+	@include elemTop(180);
+}
+#content_analog_settings_Label22 {
+	@include elemLeft(10);
+}
+#content_analog_settings_Label22 {
+	@include elemAutoWidth(235);
+}
+#content_analog_settings_Label22 {
+	@include elemAutoHeight(40);
+}
+#content_analog_settings_Label22 {
+		z-index: 24;
+}
+#content_analog_settings_Label22 {
+		border-width: 0px 0px 1px 0px;
+}
+#content_analog_settings_Label22 {
+		border-style: solid;
+}
+#content_analog_settings_Label22 {
+	&:before{
+		border-style: solid;
+	}
+}
+#content_analog_settings_Label22 {
+	&:after{
+		border-style: solid;
+	}
+}
+#content_analog_settings_Label22 {
+	@include text-alignment-all('center');
+}
+#content_analog_settings_Label23 {
+	@include elemTop(290);
+}
+#content_analog_settings_Label23 {
+	@include elemLeft(10);
+}
+#content_analog_settings_Label23 {
+	@include elemAutoWidth(235);
+}
+#content_analog_settings_Label23 {
+	@include elemAutoHeight(40);
+}
+#content_analog_settings_Label23 {
+		z-index: 25;
+}
+#content_analog_settings_Label23 {
+		border-width: 0px 0px 1px 0px;
+}
+#content_analog_settings_Label23 {
+		border-style: solid;
+}
+#content_analog_settings_Label23 {
+	&:before{
+		border-style: solid;
+	}
+}
+#content_analog_settings_Label23 {
+	&:after{
+		border-style: solid;
+	}
+}
+#content_analog_settings_Label23 {
+	@include text-alignment-all('center');
+}
+#content_analog_settings_Label24 {
+	@include elemTop(345);
+}
+#content_analog_settings_Label24 {
+	@include elemLeft(10);
+}
+#content_analog_settings_Label24 {
+	@include elemAutoWidth(235);
+}
+#content_analog_settings_Label24 {
+	@include elemAutoHeight(40);
+}
+#content_analog_settings_Label24 {
+		z-index: 26;
+}
+#content_analog_settings_Label24 {
+		border-width: 0px 0px 1px 0px;
+}
+#content_analog_settings_Label24 {
+		border-style: solid;
+}
+#content_analog_settings_Label24 {
+	&:before{
+		border-style: solid;
+	}
+}
+#content_analog_settings_Label24 {
+	&:after{
+		border-style: solid;
+	}
+}
+#content_analog_settings_Label24 {
+	@include text-alignment-all('center');
+}
+#content_analog_settings_Label25 {
+	@include elemTop(400);
+}
+#content_analog_settings_Label25 {
+	@include elemLeft(10);
+}
+#content_analog_settings_Label25 {
+	@include elemAutoWidth(235);
+}
+#content_analog_settings_Label25 {
+	@include elemAutoHeight(40);
+}
+#content_analog_settings_Label25 {
+		z-index: 27;
+}
+#content_analog_settings_Label25 {
+		border-width: 0px 0px 1px 0px;
+}
+#content_analog_settings_Label25 {
+		border-style: solid;
+}
+#content_analog_settings_Label25 {
+	&:before{
+		border-style: solid;
+	}
+}
+#content_analog_settings_Label25 {
+	&:after{
+		border-style: solid;
+	}
+}
+#content_analog_settings_Label25 {
+	@include text-alignment-all('center');
+}
+#content_analog_settings_Label26 {
+	@include elemTop(455);
+}
+#content_analog_settings_Label26 {
+	@include elemLeft(10);
+}
+#content_analog_settings_Label26 {
+	@include elemAutoWidth(235);
+}
+#content_analog_settings_Label26 {
+	@include elemAutoHeight(40);
+}
+#content_analog_settings_Label26 {
+		z-index: 28;
+}
+#content_analog_settings_Label26 {
+		border-width: 0px 0px 1px 0px;
+}
+#content_analog_settings_Label26 {
+		border-style: solid;
+}
+#content_analog_settings_Label26 {
+	&:before{
+		border-style: solid;
+	}
+}
+#content_analog_settings_Label26 {
+	&:after{
+		border-style: solid;
+	}
+}
+#content_analog_settings_Label26 {
+	@include text-alignment-all('center');
+}
+#content_analog_settings_Label27 {
+	@include elemTop(510);
+}
+#content_analog_settings_Label27 {
+	@include elemLeft(10);
+}
+#content_analog_settings_Label27 {
+	@include elemAutoWidth(235);
+}
+#content_analog_settings_Label27 {
+	@include elemAutoHeight(40);
+}
+#content_analog_settings_Label27 {
+		z-index: 29;
+}
+#content_analog_settings_Label27 {
+		border-width: 0px 0px 1px 0px;
+}
+#content_analog_settings_Label27 {
+		border-style: solid;
+}
+#content_analog_settings_Label27 {
+	&:before{
+		border-style: solid;
+	}
+}
+#content_analog_settings_Label27 {
+	&:after{
+		border-style: solid;
+	}
+}
+#content_analog_settings_Label27 {
+	@include text-alignment-all('center');
+}
+#content_analog_settings_Label28 {
+	@include elemTop(565);
+}
+#content_analog_settings_Label28 {
+	@include elemLeft(10);
+}
+#content_analog_settings_Label28 {
+	@include elemAutoWidth(235);
+}
+#content_analog_settings_Label28 {
+	@include elemAutoHeight(40);
+}
+#content_analog_settings_Label28 {
+		z-index: 30;
+}
+#content_analog_settings_Label28 {
+		border-width: 0px 0px 1px 0px;
+}
+#content_analog_settings_Label28 {
+		border-style: solid;
+}
+#content_analog_settings_Label28 {
+	&:before{
+		border-style: solid;
+	}
+}
+#content_analog_settings_Label28 {
+	&:after{
+		border-style: solid;
+	}
+}
+#content_analog_settings_Label28 {
+	@include text-alignment-all('center');
+}
+#content_analog_settings_NumericOutput13 {
+	@include elemAutoHeight(30);
+}
+#content_analog_settings_NumericOutput13 {
+	@include elemTop(130);
+}
+#content_analog_settings_NumericOutput13 {
+	@include elemLeft(375);
+}
+#content_analog_settings_NumericOutput13 {
+	@include elemAutoWidth(85);
+}
+#content_analog_settings_NumericOutput13 {
+		z-index: 31;
+}
+#content_analog_settings_NumericOutput13 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericOutput14 {
+	@include elemAutoHeight(30);
+}
+#content_analog_settings_NumericOutput14 {
+	@include elemTop(185);
+}
+#content_analog_settings_NumericOutput14 {
+	@include elemLeft(375);
+}
+#content_analog_settings_NumericOutput14 {
+	@include elemAutoWidth(85);
+}
+#content_analog_settings_NumericOutput14 {
+		z-index: 32;
+}
+#content_analog_settings_NumericOutput14 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericOutput15 {
+	@include elemAutoHeight(30);
+}
+#content_analog_settings_NumericOutput15 {
+	@include elemTop(240);
+}
+#content_analog_settings_NumericOutput15 {
+	@include elemLeft(375);
+}
+#content_analog_settings_NumericOutput15 {
+	@include elemAutoWidth(85);
+}
+#content_analog_settings_NumericOutput15 {
+		z-index: 33;
+}
+#content_analog_settings_NumericOutput15 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericOutput16 {
+	@include elemAutoHeight(30);
+}
+#content_analog_settings_NumericOutput16 {
+	@include elemTop(295);
+}
+#content_analog_settings_NumericOutput16 {
+	@include elemLeft(375);
+}
+#content_analog_settings_NumericOutput16 {
+	@include elemAutoWidth(85);
+}
+#content_analog_settings_NumericOutput16 {
+		z-index: 34;
+}
+#content_analog_settings_NumericOutput16 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericOutput17 {
+	@include elemAutoHeight(30);
+}
+#content_analog_settings_NumericOutput17 {
+	@include elemTop(350);
+}
+#content_analog_settings_NumericOutput17 {
+	@include elemLeft(375);
+}
+#content_analog_settings_NumericOutput17 {
+	@include elemAutoWidth(85);
+}
+#content_analog_settings_NumericOutput17 {
+		z-index: 35;
+}
+#content_analog_settings_NumericOutput17 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericOutput18 {
+	@include elemAutoHeight(30);
+}
+#content_analog_settings_NumericOutput18 {
+	@include elemTop(405);
+}
+#content_analog_settings_NumericOutput18 {
+	@include elemLeft(375);
+}
+#content_analog_settings_NumericOutput18 {
+	@include elemAutoWidth(85);
+}
+#content_analog_settings_NumericOutput18 {
+		z-index: 36;
+}
+#content_analog_settings_NumericOutput18 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericOutput19 {
+	@include elemAutoHeight(30);
+}
+#content_analog_settings_NumericOutput19 {
+	@include elemTop(460);
+}
+#content_analog_settings_NumericOutput19 {
+	@include elemLeft(375);
+}
+#content_analog_settings_NumericOutput19 {
+	@include elemAutoWidth(85);
+}
+#content_analog_settings_NumericOutput19 {
+		z-index: 37;
+}
+#content_analog_settings_NumericOutput19 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericOutput20 {
+	@include elemAutoHeight(30);
+}
+#content_analog_settings_NumericOutput20 {
+	@include elemTop(515);
+}
+#content_analog_settings_NumericOutput20 {
+	@include elemLeft(375);
+}
+#content_analog_settings_NumericOutput20 {
+	@include elemAutoWidth(85);
+}
+#content_analog_settings_NumericOutput20 {
+		z-index: 38;
+}
+#content_analog_settings_NumericOutput20 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericOutput21 {
+	@include elemAutoHeight(30);
+}
+#content_analog_settings_NumericOutput21 {
+	@include elemTop(570);
+}
+#content_analog_settings_NumericOutput21 {
+	@include elemLeft(375);
+}
+#content_analog_settings_NumericOutput21 {
+	@include elemAutoWidth(85);
+}
+#content_analog_settings_NumericOutput21 {
+		z-index: 39;
+}
+#content_analog_settings_NumericOutput21 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericOutput22 {
+	@include elemAutoHeight(30);
+}
+#content_analog_settings_NumericOutput22 {
+	@include elemTop(130);
+}
+#content_analog_settings_NumericOutput22 {
+	@include elemLeft(485);
+}
+#content_analog_settings_NumericOutput22 {
+	@include elemAutoWidth(85);
+}
+#content_analog_settings_NumericOutput22 {
+		z-index: 40;
+}
+#content_analog_settings_NumericOutput22 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericOutput23 {
+	@include elemAutoHeight(30);
+}
+#content_analog_settings_NumericOutput23 {
+	@include elemTop(185);
+}
+#content_analog_settings_NumericOutput23 {
+	@include elemLeft(485);
+}
+#content_analog_settings_NumericOutput23 {
+	@include elemAutoWidth(85);
+}
+#content_analog_settings_NumericOutput23 {
+		z-index: 41;
+}
+#content_analog_settings_NumericOutput23 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericOutput24 {
+	@include elemAutoHeight(30);
+}
+#content_analog_settings_NumericOutput24 {
+	@include elemTop(240);
+}
+#content_analog_settings_NumericOutput24 {
+	@include elemLeft(485);
+}
+#content_analog_settings_NumericOutput24 {
+	@include elemAutoWidth(85);
+}
+#content_analog_settings_NumericOutput24 {
+		z-index: 42;
+}
+#content_analog_settings_NumericOutput24 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericOutput25 {
+	@include elemAutoHeight(30);
+}
+#content_analog_settings_NumericOutput25 {
+	@include elemTop(295);
+}
+#content_analog_settings_NumericOutput25 {
+	@include elemLeft(485);
+}
+#content_analog_settings_NumericOutput25 {
+	@include elemAutoWidth(85);
+}
+#content_analog_settings_NumericOutput25 {
+		z-index: 43;
+}
+#content_analog_settings_NumericOutput25 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericOutput26 {
+	@include elemAutoHeight(30);
+}
+#content_analog_settings_NumericOutput26 {
+	@include elemTop(350);
+}
+#content_analog_settings_NumericOutput26 {
+	@include elemLeft(485);
+}
+#content_analog_settings_NumericOutput26 {
+	@include elemAutoWidth(85);
+}
+#content_analog_settings_NumericOutput26 {
+		z-index: 44;
+}
+#content_analog_settings_NumericOutput26 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericOutput27 {
+	@include elemAutoHeight(30);
+}
+#content_analog_settings_NumericOutput27 {
+	@include elemTop(405);
+}
+#content_analog_settings_NumericOutput27 {
+	@include elemLeft(485);
+}
+#content_analog_settings_NumericOutput27 {
+	@include elemAutoWidth(85);
+}
+#content_analog_settings_NumericOutput27 {
+		z-index: 45;
+}
+#content_analog_settings_NumericOutput27 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericOutput28 {
+	@include elemAutoHeight(30);
+}
+#content_analog_settings_NumericOutput28 {
+	@include elemTop(460);
+}
+#content_analog_settings_NumericOutput28 {
+	@include elemLeft(485);
+}
+#content_analog_settings_NumericOutput28 {
+	@include elemAutoWidth(85);
+}
+#content_analog_settings_NumericOutput28 {
+		z-index: 46;
+}
+#content_analog_settings_NumericOutput28 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericOutput29 {
+	@include elemAutoHeight(30);
+}
+#content_analog_settings_NumericOutput29 {
+	@include elemTop(515);
+}
+#content_analog_settings_NumericOutput29 {
+	@include elemLeft(485);
+}
+#content_analog_settings_NumericOutput29 {
+	@include elemAutoWidth(85);
+}
+#content_analog_settings_NumericOutput29 {
+		z-index: 47;
+}
+#content_analog_settings_NumericOutput29 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericOutput30 {
+	@include elemAutoHeight(30);
+}
+#content_analog_settings_NumericOutput30 {
+	@include elemTop(570);
+}
+#content_analog_settings_NumericOutput30 {
+	@include elemLeft(485);
+}
+#content_analog_settings_NumericOutput30 {
+	@include elemAutoWidth(85);
+}
+#content_analog_settings_NumericOutput30 {
+		z-index: 48;
+}
+#content_analog_settings_NumericOutput30 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput13 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput13 {
+	@include elemTop(130);
+}
+#content_analog_settings_NumericInput13 {
+	@include elemLeft(595);
+}
+#content_analog_settings_NumericInput13 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput13 {
+		z-index: 49;
+}
+#content_analog_settings_NumericInput13 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput14 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput14 {
+	@include elemTop(185);
+}
+#content_analog_settings_NumericInput14 {
+	@include elemLeft(595);
+}
+#content_analog_settings_NumericInput14 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput14 {
+		z-index: 50;
+}
+#content_analog_settings_NumericInput14 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput15 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput15 {
+	@include elemTop(240);
+}
+#content_analog_settings_NumericInput15 {
+	@include elemLeft(595);
+}
+#content_analog_settings_NumericInput15 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput15 {
+		z-index: 51;
+}
+#content_analog_settings_NumericInput15 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput16 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput16 {
+	@include elemTop(295);
+}
+#content_analog_settings_NumericInput16 {
+	@include elemLeft(595);
+}
+#content_analog_settings_NumericInput16 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput16 {
+		z-index: 52;
+}
+#content_analog_settings_NumericInput16 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput17 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput17 {
+	@include elemTop(350);
+}
+#content_analog_settings_NumericInput17 {
+	@include elemLeft(595);
+}
+#content_analog_settings_NumericInput17 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput17 {
+		z-index: 53;
+}
+#content_analog_settings_NumericInput17 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput18 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput18 {
+	@include elemTop(405);
+}
+#content_analog_settings_NumericInput18 {
+	@include elemLeft(595);
+}
+#content_analog_settings_NumericInput18 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput18 {
+		z-index: 54;
+}
+#content_analog_settings_NumericInput18 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput19 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput19 {
+	@include elemTop(460);
+}
+#content_analog_settings_NumericInput19 {
+	@include elemLeft(595);
+}
+#content_analog_settings_NumericInput19 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput19 {
+		z-index: 55;
+}
+#content_analog_settings_NumericInput19 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput20 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput20 {
+	@include elemTop(515);
+}
+#content_analog_settings_NumericInput20 {
+	@include elemLeft(595);
+}
+#content_analog_settings_NumericInput20 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput20 {
+		z-index: 56;
+}
+#content_analog_settings_NumericInput20 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput21 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput21 {
+	@include elemTop(570);
+}
+#content_analog_settings_NumericInput21 {
+	@include elemLeft(595);
+}
+#content_analog_settings_NumericInput21 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput21 {
+		z-index: 57;
+}
+#content_analog_settings_NumericInput21 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput22 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput22 {
+	@include elemTop(130);
+}
+#content_analog_settings_NumericInput22 {
+	@include elemLeft(705);
+}
+#content_analog_settings_NumericInput22 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput22 {
+		z-index: 58;
+}
+#content_analog_settings_NumericInput22 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput23 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput23 {
+	@include elemTop(185);
+}
+#content_analog_settings_NumericInput23 {
+	@include elemLeft(705);
+}
+#content_analog_settings_NumericInput23 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput23 {
+		z-index: 59;
+}
+#content_analog_settings_NumericInput23 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput24 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput24 {
+	@include elemTop(240);
+}
+#content_analog_settings_NumericInput24 {
+	@include elemLeft(705);
+}
+#content_analog_settings_NumericInput24 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput24 {
+		z-index: 60;
+}
+#content_analog_settings_NumericInput24 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput25 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput25 {
+	@include elemTop(295);
+}
+#content_analog_settings_NumericInput25 {
+	@include elemLeft(705);
+}
+#content_analog_settings_NumericInput25 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput25 {
+		z-index: 61;
+}
+#content_analog_settings_NumericInput25 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput26 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput26 {
+	@include elemTop(350);
+}
+#content_analog_settings_NumericInput26 {
+	@include elemLeft(705);
+}
+#content_analog_settings_NumericInput26 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput26 {
+		z-index: 62;
+}
+#content_analog_settings_NumericInput26 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput27 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput27 {
+	@include elemTop(405);
+}
+#content_analog_settings_NumericInput27 {
+	@include elemLeft(705);
+}
+#content_analog_settings_NumericInput27 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput27 {
+		z-index: 63;
+}
+#content_analog_settings_NumericInput27 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput28 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput28 {
+	@include elemTop(460);
+}
+#content_analog_settings_NumericInput28 {
+	@include elemLeft(705);
+}
+#content_analog_settings_NumericInput28 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput28 {
+		z-index: 64;
+}
+#content_analog_settings_NumericInput28 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput29 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput29 {
+	@include elemTop(515);
+}
+#content_analog_settings_NumericInput29 {
+	@include elemLeft(705);
+}
+#content_analog_settings_NumericInput29 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput29 {
+		z-index: 65;
+}
+#content_analog_settings_NumericInput29 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput30 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput30 {
+	@include elemTop(570);
+}
+#content_analog_settings_NumericInput30 {
+	@include elemLeft(705);
+}
+#content_analog_settings_NumericInput30 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput30 {
+		z-index: 66;
+}
+#content_analog_settings_NumericInput30 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput31 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput31 {
+	@include elemTop(130);
+}
+#content_analog_settings_NumericInput31 {
+	@include elemLeft(815);
+}
+#content_analog_settings_NumericInput31 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput31 {
+		z-index: 67;
+}
+#content_analog_settings_NumericInput31 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput32 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput32 {
+	@include elemTop(185);
+}
+#content_analog_settings_NumericInput32 {
+	@include elemLeft(815);
+}
+#content_analog_settings_NumericInput32 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput32 {
+		z-index: 68;
+}
+#content_analog_settings_NumericInput32 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput33 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput33 {
+	@include elemTop(240);
+}
+#content_analog_settings_NumericInput33 {
+	@include elemLeft(815);
+}
+#content_analog_settings_NumericInput33 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput33 {
+		z-index: 69;
+}
+#content_analog_settings_NumericInput33 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput34 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput34 {
+	@include elemTop(295);
+}
+#content_analog_settings_NumericInput34 {
+	@include elemLeft(815);
+}
+#content_analog_settings_NumericInput34 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput34 {
+		z-index: 70;
+}
+#content_analog_settings_NumericInput34 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput35 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput35 {
+	@include elemTop(350);
+}
+#content_analog_settings_NumericInput35 {
+	@include elemLeft(815);
+}
+#content_analog_settings_NumericInput35 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput35 {
+		z-index: 71;
+}
+#content_analog_settings_NumericInput35 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput36 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput36 {
+	@include elemTop(405);
+}
+#content_analog_settings_NumericInput36 {
+	@include elemLeft(815);
+}
+#content_analog_settings_NumericInput36 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput36 {
+		z-index: 72;
+}
+#content_analog_settings_NumericInput36 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput37 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput37 {
+	@include elemTop(460);
+}
+#content_analog_settings_NumericInput37 {
+	@include elemLeft(815);
+}
+#content_analog_settings_NumericInput37 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput37 {
+		z-index: 73;
+}
+#content_analog_settings_NumericInput37 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput38 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput38 {
+	@include elemTop(515);
+}
+#content_analog_settings_NumericInput38 {
+	@include elemLeft(815);
+}
+#content_analog_settings_NumericInput38 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput38 {
+		z-index: 74;
+}
+#content_analog_settings_NumericInput38 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput39 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput39 {
+	@include elemTop(570);
+}
+#content_analog_settings_NumericInput39 {
+	@include elemLeft(815);
+}
+#content_analog_settings_NumericInput39 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput39 {
+		z-index: 75;
+}
+#content_analog_settings_NumericInput39 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput40 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput40 {
+	@include elemTop(130);
+}
+#content_analog_settings_NumericInput40 {
+	@include elemLeft(925);
+}
+#content_analog_settings_NumericInput40 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput40 {
+		z-index: 76;
+}
+#content_analog_settings_NumericInput40 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput41 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput41 {
+	@include elemTop(185);
+}
+#content_analog_settings_NumericInput41 {
+	@include elemLeft(925);
+}
+#content_analog_settings_NumericInput41 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput41 {
+		z-index: 77;
+}
+#content_analog_settings_NumericInput41 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput42 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput42 {
+	@include elemTop(240);
+}
+#content_analog_settings_NumericInput42 {
+	@include elemLeft(925);
+}
+#content_analog_settings_NumericInput42 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput42 {
+		z-index: 78;
+}
+#content_analog_settings_NumericInput42 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput43 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput43 {
+	@include elemTop(295);
+}
+#content_analog_settings_NumericInput43 {
+	@include elemLeft(925);
+}
+#content_analog_settings_NumericInput43 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput43 {
+		z-index: 79;
+}
+#content_analog_settings_NumericInput43 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput44 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput44 {
+	@include elemTop(350);
+}
+#content_analog_settings_NumericInput44 {
+	@include elemLeft(925);
+}
+#content_analog_settings_NumericInput44 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput44 {
+		z-index: 80;
+}
+#content_analog_settings_NumericInput44 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput45 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput45 {
+	@include elemTop(405);
+}
+#content_analog_settings_NumericInput45 {
+	@include elemLeft(925);
+}
+#content_analog_settings_NumericInput45 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput45 {
+		z-index: 81;
+}
+#content_analog_settings_NumericInput45 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput46 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput46 {
+	@include elemTop(460);
+}
+#content_analog_settings_NumericInput46 {
+	@include elemLeft(925);
+}
+#content_analog_settings_NumericInput46 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput46 {
+		z-index: 82;
+}
+#content_analog_settings_NumericInput46 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput47 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput47 {
+	@include elemTop(515);
+}
+#content_analog_settings_NumericInput47 {
+	@include elemLeft(925);
+}
+#content_analog_settings_NumericInput47 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput47 {
+		z-index: 83;
+}
+#content_analog_settings_NumericInput47 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput48 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput48 {
+	@include elemTop(570);
+}
+#content_analog_settings_NumericInput48 {
+	@include elemLeft(925);
+}
+#content_analog_settings_NumericInput48 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput48 {
+		z-index: 84;
+}
+#content_analog_settings_NumericInput48 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput49 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput49 {
+	@include elemTop(130);
+}
+#content_analog_settings_NumericInput49 {
+	@include elemLeft(1035);
+}
+#content_analog_settings_NumericInput49 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput49 {
+		z-index: 85;
+}
+#content_analog_settings_NumericInput49 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput50 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput50 {
+	@include elemTop(185);
+}
+#content_analog_settings_NumericInput50 {
+	@include elemLeft(1035);
+}
+#content_analog_settings_NumericInput50 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput50 {
+		z-index: 86;
+}
+#content_analog_settings_NumericInput50 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput51 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput51 {
+	@include elemTop(240);
+}
+#content_analog_settings_NumericInput51 {
+	@include elemLeft(1035);
+}
+#content_analog_settings_NumericInput51 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput51 {
+		z-index: 87;
+}
+#content_analog_settings_NumericInput51 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput52 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput52 {
+	@include elemTop(295);
+}
+#content_analog_settings_NumericInput52 {
+	@include elemLeft(1035);
+}
+#content_analog_settings_NumericInput52 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput52 {
+		z-index: 88;
+}
+#content_analog_settings_NumericInput52 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput53 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput53 {
+	@include elemTop(350);
+}
+#content_analog_settings_NumericInput53 {
+	@include elemLeft(1035);
+}
+#content_analog_settings_NumericInput53 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput53 {
+		z-index: 89;
+}
+#content_analog_settings_NumericInput53 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput54 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput54 {
+	@include elemTop(405);
+}
+#content_analog_settings_NumericInput54 {
+	@include elemLeft(1035);
+}
+#content_analog_settings_NumericInput54 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput54 {
+		z-index: 90;
+}
+#content_analog_settings_NumericInput54 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput55 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput55 {
+	@include elemTop(460);
+}
+#content_analog_settings_NumericInput55 {
+	@include elemLeft(1035);
+}
+#content_analog_settings_NumericInput55 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput55 {
+		z-index: 91;
+}
+#content_analog_settings_NumericInput55 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput56 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput56 {
+	@include elemTop(515);
+}
+#content_analog_settings_NumericInput56 {
+	@include elemLeft(1035);
+}
+#content_analog_settings_NumericInput56 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput56 {
+		z-index: 92;
+}
+#content_analog_settings_NumericInput56 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput57 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput57 {
+	@include elemTop(570);
+}
+#content_analog_settings_NumericInput57 {
+	@include elemLeft(1035);
+}
+#content_analog_settings_NumericInput57 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput57 {
+		z-index: 93;
+}
+#content_analog_settings_NumericInput57 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput58 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput58 {
+	@include elemTop(130);
+}
+#content_analog_settings_NumericInput58 {
+	@include elemLeft(1225);
+}
+#content_analog_settings_NumericInput58 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput58 {
+		z-index: 94;
+}
+#content_analog_settings_NumericInput58 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput59 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput59 {
+	@include elemTop(185);
+}
+#content_analog_settings_NumericInput59 {
+	@include elemLeft(1225);
+}
+#content_analog_settings_NumericInput59 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput59 {
+		z-index: 95;
+}
+#content_analog_settings_NumericInput59 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput60 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput60 {
+	@include elemTop(240);
+}
+#content_analog_settings_NumericInput60 {
+	@include elemLeft(1225);
+}
+#content_analog_settings_NumericInput60 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput60 {
+		z-index: 96;
+}
+#content_analog_settings_NumericInput60 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput61 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput61 {
+	@include elemTop(295);
+}
+#content_analog_settings_NumericInput61 {
+	@include elemLeft(1225);
+}
+#content_analog_settings_NumericInput61 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput61 {
+		z-index: 97;
+}
+#content_analog_settings_NumericInput61 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput62 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput62 {
+	@include elemTop(350);
+}
+#content_analog_settings_NumericInput62 {
+	@include elemLeft(1225);
+}
+#content_analog_settings_NumericInput62 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput62 {
+		z-index: 98;
+}
+#content_analog_settings_NumericInput62 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput63 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput63 {
+	@include elemTop(405);
+}
+#content_analog_settings_NumericInput63 {
+	@include elemLeft(1225);
+}
+#content_analog_settings_NumericInput63 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput63 {
+		z-index: 99;
+}
+#content_analog_settings_NumericInput63 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput64 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput64 {
+	@include elemTop(460);
+}
+#content_analog_settings_NumericInput64 {
+	@include elemLeft(1225);
+}
+#content_analog_settings_NumericInput64 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput64 {
+		z-index: 100;
+}
+#content_analog_settings_NumericInput64 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput65 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput65 {
+	@include elemTop(515);
+}
+#content_analog_settings_NumericInput65 {
+	@include elemLeft(1225);
+}
+#content_analog_settings_NumericInput65 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput65 {
+		z-index: 101;
+}
+#content_analog_settings_NumericInput65 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_NumericInput66 {
+	@include elemHeight(30);
+}
+#content_analog_settings_NumericInput66 {
+	@include elemTop(570);
+}
+#content_analog_settings_NumericInput66 {
+	@include elemLeft(1225);
+}
+#content_analog_settings_NumericInput66 {
+	@include elemWidth(85);
+}
+#content_analog_settings_NumericInput66 {
+		z-index: 102;
+}
+#content_analog_settings_NumericInput66 {
+	input{
+		font-size: 15px;
+	}
+}
+#content_analog_settings_CheckBox2 {
+	@include elemAutoHeight(30);
+}
+#content_analog_settings_CheckBox2 {
+	@include elemTop(125);
+}
+#content_analog_settings_CheckBox2 {
+	@include elemLeft(1165);
+}
+#content_analog_settings_CheckBox2 {
+	@include elemAutoWidth(25);
+}
+#content_analog_settings_CheckBox2 {
+		z-index: 103;
+}
+#content_analog_settings_CheckBox3 {
+	@include elemAutoHeight(30);
+}
+#content_analog_settings_CheckBox3 {
+	@include elemTop(180);
+}
+#content_analog_settings_CheckBox3 {
+	@include elemLeft(1165);
+}
+#content_analog_settings_CheckBox3 {
+	@include elemAutoWidth(25);
+}
+#content_analog_settings_CheckBox3 {
+		z-index: 104;
+}
+#content_analog_settings_CheckBox4 {
+	@include elemAutoHeight(30);
+}
+#content_analog_settings_CheckBox4 {
+	@include elemTop(235);
+}
+#content_analog_settings_CheckBox4 {
+	@include elemLeft(1165);
+}
+#content_analog_settings_CheckBox4 {
+	@include elemAutoWidth(25);
+}
+#content_analog_settings_CheckBox4 {
+		z-index: 105;
+}
+#content_analog_settings_CheckBox5 {
+	@include elemAutoHeight(30);
+}
+#content_analog_settings_CheckBox5 {
+	@include elemTop(290);
+}
+#content_analog_settings_CheckBox5 {
+	@include elemLeft(1165);
+}
+#content_analog_settings_CheckBox5 {
+	@include elemAutoWidth(25);
+}
+#content_analog_settings_CheckBox5 {
+		z-index: 106;
+}
+#content_analog_settings_CheckBox6 {
+	@include elemAutoHeight(30);
+}
+#content_analog_settings_CheckBox6 {
+	@include elemTop(345);
+}
+#content_analog_settings_CheckBox6 {
+	@include elemLeft(1165);
+}
+#content_analog_settings_CheckBox6 {
+	@include elemAutoWidth(25);
+}
+#content_analog_settings_CheckBox6 {
+		z-index: 107;
+}
+#content_analog_settings_CheckBox7 {
+	@include elemAutoHeight(30);
+}
+#content_analog_settings_CheckBox7 {
+	@include elemTop(400);
+}
+#content_analog_settings_CheckBox7 {
+	@include elemLeft(1165);
+}
+#content_analog_settings_CheckBox7 {
+	@include elemAutoWidth(25);
+}
+#content_analog_settings_CheckBox7 {
+		z-index: 108;
+}
+#content_analog_settings_CheckBox8 {
+	@include elemAutoHeight(30);
+}
+#content_analog_settings_CheckBox8 {
+	@include elemTop(455);
+}
+#content_analog_settings_CheckBox8 {
+	@include elemLeft(1165);
+}
+#content_analog_settings_CheckBox8 {
+	@include elemAutoWidth(25);
+}
+#content_analog_settings_CheckBox8 {
+		z-index: 109;
+}
+#content_analog_settings_CheckBox9 {
+	@include elemAutoHeight(30);
+}
+#content_analog_settings_CheckBox9 {
+	@include elemTop(510);
+}
+#content_analog_settings_CheckBox9 {
+	@include elemLeft(1165);
+}
+#content_analog_settings_CheckBox9 {
+	@include elemAutoWidth(25);
+}
+#content_analog_settings_CheckBox9 {
+		z-index: 110;
+}
+#content_analog_settings_CheckBox10 {
+	@include elemAutoHeight(30);
+}
+#content_analog_settings_CheckBox10 {
+	@include elemTop(565);
+}
+#content_analog_settings_CheckBox10 {
+	@include elemLeft(1165);
+}
+#content_analog_settings_CheckBox10 {
+	@include elemAutoWidth(25);
+}
+#content_analog_settings_CheckBox10 {
+		z-index: 111;
+}
+#content_analog_settings_Image2 {
+	@include elemTop(125);
+}
+#content_analog_settings_Image2 {
+	@include elemLeft(1360);
+}
+#content_analog_settings_Image2 {
+	@include elemAutoWidth(35);
+}
+#content_analog_settings_Image2 {
+	@include elemAutoHeight(35);
+}
+#content_analog_settings_Image2 {
+		z-index: 112;
+}
+#content_analog_settings_Image3 {
+	@include elemTop(180);
+}
+#content_analog_settings_Image3 {
+	@include elemLeft(1360);
+}
+#content_analog_settings_Image3 {
+	@include elemAutoWidth(35);
+}
+#content_analog_settings_Image3 {
+	@include elemAutoHeight(35);
+}
+#content_analog_settings_Image3 {
+		z-index: 113;
+}
+#content_analog_settings_Image4 {
+	@include elemTop(235);
+}
+#content_analog_settings_Image4 {
+	@include elemLeft(1360);
+}
+#content_analog_settings_Image4 {
+	@include elemAutoWidth(35);
+}
+#content_analog_settings_Image4 {
+	@include elemAutoHeight(35);
+}
+#content_analog_settings_Image4 {
+		z-index: 114;
+}
+#content_analog_settings_Image5 {
+	@include elemTop(290);
+}
+#content_analog_settings_Image5 {
+	@include elemLeft(1360);
+}
+#content_analog_settings_Image5 {
+	@include elemAutoWidth(35);
+}
+#content_analog_settings_Image5 {
+	@include elemAutoHeight(35);
+}
+#content_analog_settings_Image5 {
+		z-index: 115;
+}
+#content_analog_settings_Image6 {
+	@include elemTop(345);
+}
+#content_analog_settings_Image6 {
+	@include elemLeft(1360);
+}
+#content_analog_settings_Image6 {
+	@include elemAutoWidth(35);
+}
+#content_analog_settings_Image6 {
+	@include elemAutoHeight(35);
+}
+#content_analog_settings_Image6 {
+		z-index: 116;
+}
+#content_analog_settings_Image7 {
+	@include elemTop(400);
+}
+#content_analog_settings_Image7 {
+	@include elemLeft(1360);
+}
+#content_analog_settings_Image7 {
+	@include elemAutoWidth(35);
+}
+#content_analog_settings_Image7 {
+	@include elemAutoHeight(35);
+}
+#content_analog_settings_Image7 {
+		z-index: 117;
+}
+#content_analog_settings_Image8 {
+	@include elemTop(455);
+}
+#content_analog_settings_Image8 {
+	@include elemLeft(1360);
+}
+#content_analog_settings_Image8 {
+	@include elemAutoWidth(35);
+}
+#content_analog_settings_Image8 {
+	@include elemAutoHeight(35);
+}
+#content_analog_settings_Image8 {
+		z-index: 118;
+}
+#content_analog_settings_Image9 {
+	@include elemTop(510);
+}
+#content_analog_settings_Image9 {
+	@include elemLeft(1360);
+}
+#content_analog_settings_Image9 {
+	@include elemAutoWidth(35);
+}
+#content_analog_settings_Image9 {
+	@include elemAutoHeight(35);
+}
+#content_analog_settings_Image9 {
+		z-index: 119;
+}
+#content_analog_settings_Image10 {
+	@include elemTop(565);
+}
+#content_analog_settings_Image10 {
+	@include elemLeft(1360);
+}
+#content_analog_settings_Image10 {
+	@include elemAutoWidth(35);
+}
+#content_analog_settings_Image10 {
+	@include elemAutoHeight(35);
+}
+#content_analog_settings_Image10 {
+		z-index: 120;
+}

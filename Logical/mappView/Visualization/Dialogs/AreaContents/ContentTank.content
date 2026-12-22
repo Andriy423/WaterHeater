@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="content_tank" height="600" width="800" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.ProgressBar" id="ProgressBar1" top="220" left="480" width="216" height="265" zIndex="0" orientation="BottomToTop" barColor="rgba(135, 206, 235, 1)" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList2" top="160" left="565" width="40" height="40" zIndex="1" imageList="['MotorStoped.png', 'MWork.png']" imagePrefix="Media/" />
+    <Widget xsi:type="widgets.brease.Image" id="Image1" top="320" left="487" width="201" height="140" zIndex="2" image="Media/svg%20(4).svg" />
+    <Widget xsi:type="widgets.brease.Line" id="Line12" zIndex="3" x1="1138" x2="1138" y1="586" y2="799" lineColor="rgba(0, 0, 0, 1)" lineWidth="3px" opacity="0.5" />
+    <Widget xsi:type="widgets.brease.Line" id="Line13" zIndex="4" x1="1377" x2="1377" y1="855" y2="1068" lineColor="rgba(0, 0, 0, 1)" lineWidth="3px" opacity="0.5" />
+    <Widget xsi:type="widgets.brease.Line" id="Line1" zIndex="5" x1="587" x2="587" y1="435" y2="200" />
+    <Widget xsi:type="widgets.brease.Label" id="Label3" top="110" left="515" width="141" height="36" zIndex="6" text="High level alarm" borderWidth="1px" cornerRadius="0px" backColor="rgba(255, 128, 128, 1)" borderColor="rgba(0, 0, 0, 1)" borderStyle="solid" textAlign="center" fontSize="16px" visible="false" />
+    <Widget xsi:type="widgets.brease.NumericInput" id="NumericInput24" top="480" left="275" zIndex="7" />
+    <Widget xsi:type="widgets.brease.NumericInput" id="NumericInput25" top="480" left="135" zIndex="8" />
+    <Widget xsi:type="widgets.brease.Label" id="Label22" top="390" left="115" width="260" zIndex="9" text="$IAT/tankSettings" textAlign="left" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.Label" id="Label24" top="445" left="125" width="121" zIndex="10" text="$IAT/temperature" textAlign="center" fontSize="18px" />
+    <Widget xsi:type="widgets.brease.Label" id="Label26" top="445" left="275" width="99" zIndex="11" text="$IAT/waterLevel" textAlign="center" fontSize="18px" />
+    <Widget xsi:type="widgets.brease.Label" id="Label1" top="20" left="320" width="140" height="60" zIndex="12" text="$IAT/waterTank" fontSize="24px" />
+    <Widget xsi:type="widgets.brease.GroupBox" id="GroupBox1" top="130" left="135" width="240" height="220" zIndex="13" text="Measurements:" borderWidth="2px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput9" top="47" left="79" width="85" zIndex="0" />
+        <Widget xsi:type="widgets.brease.Label" id="Label6" top="17" left="64" width="121" zIndex="1" text="$IAT/temperature" borderWidth="0px" textAlign="center" fontSize="16px" />
+        <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput2" top="127" left="79" width="85" zIndex="2" />
+        <Widget xsi:type="widgets.brease.Label" id="Label4" top="97" left="19" width="200" zIndex="3" text="$IAT/consumption" borderWidth="0px" textAlign="center" fontSize="16px" />
+        <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle8" top="47" left="79" width="85" height="30" zIndex="4" backColor="rgba(255, 0, 0, 1)" opacity="0.6" />
+        <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle9" top="47" left="79" width="85" height="30" zIndex="5" backColor="rgba(0, 192, 0, 1)" opacity="0.6" />
+      </Widgets>
+    </Widget>
+  </Widgets>
+</Content>

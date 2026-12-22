@@ -1,0 +1,10 @@
+Binaries/
+Diagnosis/
+LastUser.set
+Temp/
+*.set
+*.isopen
+*.log
+*.sublime-workspace
+*.sublime-project
+*RevInfo.var

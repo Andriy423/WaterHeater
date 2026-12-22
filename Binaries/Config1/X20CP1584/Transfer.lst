@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio Version=3.0?>
+<Transfer xmlns="http://br-automation.co.at/AS/Transfer">
+  <OperatingSystem Version="B4.92"/>
+  <Hardware Target="SG4"/>
+  <Operation Delete="Audit.br"/>
+  <Operation Delete="UserManagm.br"/>
+  <Operation Delete="AlarmX.br"/>
+  <Operation Delete="Simulation.br"/>
+  <Operation Delete="MpClamp.br"/>
+  <Operation Delete="LoopCont.br"/>
+  <Operation Delete="MpServer.br"/>
+  <Operation Delete="timer.br"/>
+  <Operation Delete="mvLoader.br"/>
+  <Operation Delete="MpAudit.br"/>
+  <Operation Delete="MpAlarmX.br"/>
+  <Operation Delete="MTBasics.br"/>
+  <Operation Delete="brsystem.br"/>
+  <Operation Delete="arssl.br"/>
+  <Operation Delete="MpUserX.br"/>
+  <Operation Delete="asieccon.br"/>
+  <Operation Delete="arcert.br"/>
+  <Operation Delete="MpBase.br"/>
+  <Operation Delete="astime.br"/>
+  <Operation Delete="aseth.br"/>
+  <Operation Delete="aruser.br"/>
+  <Operation Delete="sys_lib.br"/>
+  <Operation Delete="dataobj.br"/>
+  <Operation Delete="FileIO.br"/>
+  <Operation Delete="ashw.br"/>
+  <Operation Delete="arflatprv.br"/>
+  <Operation Delete="arcoal.br"/>
+  <Operation Download="ashwd.br" Memory="SystemROM"/>
+  <Operation Download="asfw.br" Memory="SystemROM"/>
+  <Operation Download="arconfig.br" Memory="SystemROM"/>
+  <Operation Download="sysconf.br" Memory="SystemROM"/>
+  <Operation Restart="warm"/>
+  <Operation Download="runtime.br" Memory="UserROM"/>
+  <Operation Download="arsvcreg.br" Memory="UserROM"/>
+  <Operation Download="arcoal.br" Memory="UserROM"/>
+  <Operation Download="arflatprv.br" Memory="UserROM"/>
+  <Operation Download="ashw.br" Memory="UserROM"/>
+  <Operation Download="FileIO.br" Memory="UserROM"/>
+  <Operation Download="dataobj.br" Memory="UserROM"/>
+  <Operation Download="sys_lib.br" Memory="UserROM"/>
+  <Operation Download="aruser.br" Memory="UserROM"/>
+  <Operation Download="aseth.br" Memory="UserROM"/>
+  <Operation Download="astime.br" Memory="UserROM"/>
+  <Operation Download="MpBase.br" Memory="UserROM"/>
+  <Operation Download="arcert.br" Memory="UserROM"/>
+  <Operation Download="asieccon.br" Memory="UserROM"/>
+  <Operation Download="MpUserX.br" Memory="UserROM"/>
+  <Operation Restart="warm"/>
+  <Operation Download="FWRules.br" Memory="UserROM"/>
+  <Operation Download="udbdef.br" Memory="UserROM"/>
+  <Operation Download="TCData.br" Memory="SystemROM"/>
+  <Operation Download="User.br" Memory="UserROM"/>
+  <Operation Download="Role.br" Memory="UserROM"/>
+  <Operation Download="iomap.br" Memory="UserROM"/>
+  <Operation Download="ashwac.br" Memory="UserROM"/>
+  <Operation Download="standard.br" Memory="UserROM"/>
+  <Operation Download="trigger.br" Memory="UserROM"/>
+  <Operation Download="Heater.br" Memory="UserROM"/>
+  <Operation Download="MTTypes.br" Memory="UserROM"/>
+  <Operation Download="AlarmCore.br" Memory="UserROM"/>
+  <Operation Download="AlarmHist.br" Memory="UserROM"/>
+  <Operation Download="Config.br" Memory="UserROM"/>
+  <Operation Download="TC.br" Memory="UserROM"/>
+  <Operation Download="TCLang.br" Memory="UserROM"/>
+  <Operation Download="UserX.br" Memory="UserROM"/>
+  <Operation Download="arssl.br" Memory="UserROM"/>
+  <Operation Download="brsystem.br" Memory="UserROM"/>
+  <Operation Download="MTBasics.br" Memory="UserROM"/>
+  <Operation Download="MpAlarmX.br" Memory="UserROM"/>
+  <Operation Download="MpAudit.br" Memory="UserROM"/>
+  <Operation Download="mvLoader.br" Memory="UserROM"/>
+  <Operation Download="timer.br" Memory="UserROM"/>
+  <Operation Download="MpServer.br" Memory="UserROM"/>
+  <Operation Download="LoopCont.br" Memory="UserROM"/>
+  <Operation Download="MpClamp.br" Memory="UserROM"/>
+  <Operation Download="Main.br" Memory="UserROM"/>
+  <Operation Download="Simulation.br" Memory="UserROM"/>
+  <Operation Download="AlarmX.br" Memory="UserROM"/>
+  <Operation Download="UserManagm.br" Memory="UserROM"/>
+  <Operation Download="Audit.br" Memory="UserROM"/>
+</Transfer>

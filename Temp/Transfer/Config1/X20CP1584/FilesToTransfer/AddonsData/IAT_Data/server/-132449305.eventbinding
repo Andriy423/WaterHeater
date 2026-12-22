@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<EventBindingDefinition xmlns="http://www.br-automation.com/iat2014/eventbinding/runtime/v2">
+  <Content id="content_alarm">
+    <EventBinding id="content_alarm.MomentaryPushButton1.Click">
+      <Source type="widgets.brease.MomentaryPushButton.Event" event="Click" refId="content_alarm_MomentaryPushButton1" />
+      <EventHandler>
+        <Action>
+          <Target type="widgets.brease.AlarmList.Action" refId="content_alarm_AlarmList1">
+            <Method type="widgets.brease.AlarmList.Action.AcknowledgeAll" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+  </Content>
+  <Content id="content_alarm">
+    <EventBinding id="content_alarm.MomentaryPushButton2.Click">
+      <Source type="widgets.brease.MomentaryPushButton.Event" event="Click" refId="content_alarm_MomentaryPushButton2" />
+      <EventHandler>
+        <Action>
+          <Target type="widgets.brease.AlarmList.Action" refId="content_alarm_AlarmList1">
+            <Method type="widgets.brease.AlarmList.Action.Acknowledge" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+  </Content>
+  <Content id="content_alarm">
+    <EventBinding id="content_alarm.Button1.Click">
+      <Source type="widgets.brease.Button.Event" event="Click" refId="content_alarm_Button1" />
+      <EventHandler>
+        <Action>
+          <Target type="opcUa.NodeAction" refId="::AlarmX:MpAlarmXHistory_0.Export">
+            <Method type="opcUa.NodeAction.SetValueBool"><Parameter name="value" xsi:type="BOOL" value="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" /></Method>
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+  </Content>
+</EventBindingDefinition>

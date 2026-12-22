@@ -1,0 +1,82 @@
+﻿@import "mixins.scss";
+#content_avalve_steam_NumericOutput8 {
+	@include elemAutoHeight(30);
+}
+#content_avalve_steam_NumericOutput8 {
+	@include elemTop(160);
+}
+#content_avalve_steam_NumericOutput8 {
+	@include elemLeft(160);
+}
+#content_avalve_steam_NumericOutput8 {
+	@include elemAutoWidth(79);
+}
+#content_avalve_steam_NumericOutput8 {
+		z-index: 0;
+}
+#content_avalve_steam_ImageList7 {
+	@include elemTop(60);
+}
+#content_avalve_steam_ImageList7 {
+	@include elemLeft(160);
+}
+#content_avalve_steam_ImageList7 {
+	@include elemWidth(80);
+}
+#content_avalve_steam_ImageList7 {
+	@include elemHeight(60);
+}
+#content_avalve_steam_ImageList7 {
+		z-index: 1;
+}
+#content_avalve_steam_Label1 {
+	@include elemAutoHeight(30);
+}
+#content_avalve_steam_Label1 {
+	@include elemTop(20);
+}
+#content_avalve_steam_Label1 {
+	@include elemLeft(140);
+}
+#content_avalve_steam_Label1 {
+	@include elemAutoWidth(120);
+}
+#content_avalve_steam_Label1 {
+		z-index: 2;
+}
+#content_avalve_steam_Label1 {
+	@include text-alignment-all('center');
+}
+#content_avalve_steam_Label1 {
+		font-size: 20px;
+}
+#content_avalve_steam_MomentaryPushButton1 {
+	@include elemAutoHeight(30);
+}
+#content_avalve_steam_MomentaryPushButton1 {
+	@include elemTop(160);
+}
+#content_avalve_steam_MomentaryPushButton1 {
+	@include elemLeft(240);
+}
+#content_avalve_steam_MomentaryPushButton1 {
+	@include elemAutoWidth(41);
+}
+#content_avalve_steam_MomentaryPushButton1 {
+		z-index: 3;
+}
+#content_avalve_steam_MomentaryPushButton2 {
+	@include elemAutoHeight(30);
+}
+#content_avalve_steam_MomentaryPushButton2 {
+	@include elemTop(160);
+}
+#content_avalve_steam_MomentaryPushButton2 {
+	@include elemLeft(118);
+}
+#content_avalve_steam_MomentaryPushButton2 {
+	@include elemAutoWidth(41);
+}
+#content_avalve_steam_MomentaryPushButton2 {
+		z-index: 4;
+}

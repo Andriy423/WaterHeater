@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="content_header" height="60" width="1920" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.DateTimeOutput" id="DateTimeOutput1" top="0" left="100" width="295" height="70" zIndex="0" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector1" top="20" left="1760" zIndex="1" cornerRadius="5px" />
+    <Widget xsi:type="widgets.brease.AlarmLine" id="AlarmLine1" top="5" left="460" width="800" height="50" zIndex="2" textAlign="left">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem1" width="380" zIndex="0" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem2" width="320" zIndex="1" columnType="timestamp" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem3" width="20" zIndex="2" columnType="state" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.Image" id="Image1" top="15" left="1600" width="45" height="45" zIndex="3" image="Media/outline-account_circle-24px.svg" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo1" top="20" left="1500" width="105" height="40" zIndex="4" textAlign="center" />
+  </Widgets>
+</Content>

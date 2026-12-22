@@ -1,0 +1,157 @@
+#content_header_DateTimeOutput1 {
+  top: 0px;
+  position: absolute;
+}
+
+#content_header_DateTimeOutput1 {
+  left: 100px;
+  position: absolute;
+}
+
+#content_header_DateTimeOutput1 {
+  width: 295px;
+}
+
+#content_header_DateTimeOutput1 {
+  height: 70px;
+}
+
+#content_header_DateTimeOutput1 {
+  z-index: 0;
+}
+
+#content_header_LanguageSelector1.DropDownBoxView {
+  width: 100px;
+}
+
+#content_header_LanguageSelector1.DropDownBoxView {
+  height: 30px;
+}
+
+#content_header_LanguageSelector1 {
+  top: 20px;
+  position: absolute;
+}
+
+#content_header_LanguageSelector1 {
+  left: 1760px;
+  position: absolute;
+}
+
+#content_header_LanguageSelector1 {
+  z-index: 1;
+}
+
+#content_header_LanguageSelector1.DropDownBoxView {
+  border-radius: 5px;
+}
+
+#content_header_LanguageSelector1 > .ItemView {
+  border-radius: 5px;
+}
+
+#content_header_LanguageSelector1_listBoxWrapper > .ListView.Container {
+  border-radius: 5px;
+}
+
+#content_header_AlarmLine1 {
+  top: 5px;
+  position: absolute;
+}
+
+#content_header_AlarmLine1 {
+  left: 460px;
+  position: absolute;
+}
+
+#content_header_AlarmLine1 {
+  width: 800px;
+}
+
+#content_header_AlarmLine1 {
+  height: 50px;
+}
+
+#content_header_AlarmLine1 {
+  z-index: 2;
+}
+
+#content_header_AlarmLine1.breaseAlarmLine .AlarmLineWrapper > div {
+  justify-content: flex-start;
+  text-align: left;
+}
+
+#content_header_AlarmLineItem1 {
+  width: 380px;
+}
+
+#content_header_AlarmLineItem1 {
+  z-index: 0;
+}
+
+#content_header_AlarmLineItem2 {
+  width: 320px;
+}
+
+#content_header_AlarmLineItem2 {
+  z-index: 1;
+}
+
+#content_header_AlarmLineItem3 {
+  width: 20px;
+}
+
+#content_header_AlarmLineItem3 {
+  z-index: 2;
+}
+
+#content_header_Image1 {
+  top: 15px;
+  position: absolute;
+}
+
+#content_header_Image1 {
+  left: 1600px;
+  position: absolute;
+}
+
+#content_header_Image1 {
+  width: 45px;
+}
+
+#content_header_Image1 {
+  height: 45px;
+}
+
+#content_header_Image1 {
+  z-index: 3;
+}
+
+#content_header_LoginInfo1 {
+  top: 20px;
+  position: absolute;
+}
+
+#content_header_LoginInfo1 {
+  left: 1500px;
+  position: absolute;
+}
+
+#content_header_LoginInfo1 {
+  width: 105px;
+}
+
+#content_header_LoginInfo1 {
+  height: 40px;
+}
+
+#content_header_LoginInfo1 {
+  z-index: 4;
+}
+
+#content_header_LoginInfo1 {
+  justify-content: center;
+  text-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+}

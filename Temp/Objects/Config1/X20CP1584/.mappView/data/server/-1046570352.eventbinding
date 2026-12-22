@@ -1,0 +1,123 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<EventBindingDefinition xmlns="http://www.br-automation.com/iat2014/eventbinding/runtime/v2">
+  <Content id="content_analog_settings">
+    <EventBinding id="content_analog_settings.Image1.Click">
+      <Source type="widgets.brease.Image.Event" event="Click" refId="content_analog_settings_Image1" />
+      <EventHandler>
+        <Action>
+          <Target type="clientSystem.Action">
+            <Method type="clientSystem.Action.OpenDialog"><Parameter name="dialogId" xsi:type="ANY_STRING" value="dialog_settings_heater" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" /></Method>
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+  </Content>
+  <Content id="content_analog_settings">
+    <EventBinding id="content_analog_settings.Image2.Click">
+      <Source type="widgets.brease.Image.Event" event="Click" refId="content_analog_settings_Image2" />
+      <EventHandler>
+        <Action>
+          <Target type="clientSystem.Action">
+            <Method type="clientSystem.Action.OpenDialog"><Parameter name="dialogId" xsi:type="ANY_STRING" value="dialog_settings_heater_control" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" /></Method>
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+  </Content>
+  <Content id="content_analog_settings">
+    <EventBinding id="content_analog_settings.Image3.Click">
+      <Source type="widgets.brease.Image.Event" event="Click" refId="content_analog_settings_Image3" />
+      <EventHandler>
+        <Action>
+          <Target type="clientSystem.Action">
+            <Method type="clientSystem.Action.OpenDialog"><Parameter name="dialogId" xsi:type="ANY_STRING" value="dialog_settings_out_temp" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" /></Method>
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+  </Content>
+  <Content id="content_analog_settings">
+    <EventBinding id="content_analog_settings.Image4.Click">
+      <Source type="widgets.brease.Image.Event" event="Click" refId="content_analog_settings_Image4" />
+      <EventHandler>
+        <Action>
+          <Target type="clientSystem.Action">
+            <Method type="clientSystem.Action.OpenDialog"><Parameter name="dialogId" xsi:type="ANY_STRING" value="dialog_settings_tank_temp" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" /></Method>
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+  </Content>
+  <Content id="content_analog_settings">
+    <EventBinding id="content_analog_settings.Image5.Click">
+      <Source type="widgets.brease.Image.Event" event="Click" refId="content_analog_settings_Image5" />
+      <EventHandler>
+        <Action>
+          <Target type="clientSystem.Action">
+            <Method type="clientSystem.Action.OpenDialog"><Parameter name="dialogId" xsi:type="ANY_STRING" value="dialog_settings_out_pressure" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" /></Method>
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+  </Content>
+  <Content id="content_analog_settings">
+    <EventBinding id="content_analog_settings.Image6.Click">
+      <Source type="widgets.brease.Image.Event" event="Click" refId="content_analog_settings_Image6" />
+      <EventHandler>
+        <Action>
+          <Target type="clientSystem.Action">
+            <Method type="clientSystem.Action.OpenDialog"><Parameter name="dialogId" xsi:type="ANY_STRING" value="dialog_settings_tank_level" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" /></Method>
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+  </Content>
+  <Content id="content_analog_settings">
+    <EventBinding id="content_analog_settings.Image7.Click">
+      <Source type="widgets.brease.Image.Event" event="Click" refId="content_analog_settings_Image7" />
+      <EventHandler>
+        <Action>
+          <Target type="clientSystem.Action">
+            <Method type="clientSystem.Action.OpenDialog"><Parameter name="dialogId" xsi:type="ANY_STRING" value="dialog_settings_in_consumption" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" /></Method>
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+  </Content>
+  <Content id="content_analog_settings">
+    <EventBinding id="content_analog_settings.Image8.Click">
+      <Source type="widgets.brease.Image.Event" event="Click" refId="content_analog_settings_Image8" />
+      <EventHandler>
+        <Action>
+          <Target type="clientSystem.Action">
+            <Method type="clientSystem.Action.OpenDialog"><Parameter name="dialogId" xsi:type="ANY_STRING" value="dialog_settings_out_consumption" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" /></Method>
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+  </Content>
+  <Content id="content_analog_settings">
+    <EventBinding id="content_analog_settings.Image9.Click">
+      <Source type="widgets.brease.Image.Event" event="Click" refId="content_analog_settings_Image9" />
+      <EventHandler>
+        <Action>
+          <Target type="clientSystem.Action">
+            <Method type="clientSystem.Action.OpenDialog"><Parameter name="dialogId" xsi:type="ANY_STRING" value="dialog_settings_avalve_water" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" /></Method>
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+  </Content>
+  <Content id="content_analog_settings">
+    <EventBinding id="content_analog_settings.Image10.Click">
+      <Source type="widgets.brease.Image.Event" event="Click" refId="content_analog_settings_Image10" />
+      <EventHandler>
+        <Action>
+          <Target type="clientSystem.Action">
+            <Method type="clientSystem.Action.OpenDialog"><Parameter name="dialogId" xsi:type="ANY_STRING" value="dialog_settings_avalve_steam" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" /></Method>
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+  </Content>
+</EventBindingDefinition>

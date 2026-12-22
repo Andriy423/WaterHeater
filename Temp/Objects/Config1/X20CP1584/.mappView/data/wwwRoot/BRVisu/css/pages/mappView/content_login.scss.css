@@ -1,0 +1,87 @@
+#content_login_UserName {
+  height: 30px;
+}
+
+#content_login_UserName {
+  top: 80px;
+  position: absolute;
+}
+
+#content_login_UserName {
+  left: 100px;
+  position: absolute;
+}
+
+#content_login_UserName {
+  width: 210px;
+}
+
+#content_login_UserName {
+  z-index: 0;
+}
+
+#content_login_LoginButton1 {
+  width: 100px;
+}
+
+#content_login_LoginButton1 {
+  height: 30px;
+}
+
+#content_login_LoginButton1 {
+  top: 180px;
+  position: absolute;
+}
+
+#content_login_LoginButton1 {
+  left: 210px;
+  position: absolute;
+}
+
+#content_login_LoginButton1 {
+  z-index: 1;
+}
+
+#content_login_LogoutButton1 {
+  width: 100px;
+}
+
+#content_login_LogoutButton1 {
+  height: 30px;
+}
+
+#content_login_LogoutButton1 {
+  top: 180px;
+  position: absolute;
+}
+
+#content_login_LogoutButton1 {
+  left: 100px;
+  position: absolute;
+}
+
+#content_login_LogoutButton1 {
+  z-index: 2;
+}
+
+#content_login_Password {
+  height: 30px;
+}
+
+#content_login_Password {
+  top: 125px;
+  position: absolute;
+}
+
+#content_login_Password {
+  left: 100px;
+  position: absolute;
+}
+
+#content_login_Password {
+  width: 210px;
+}
+
+#content_login_Password {
+  z-index: 3;
+}

@@ -1,0 +1,680 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<tmx version="1.4">
+  <header creationtool="B&amp;R Automation Studio" creationtoolversion="4.2" datatype="unknown" segtype="sentence" adminlang="en" srclang="en" o-tmf="TMX">
+    <note>Change the namespace to define where this text module should be located within the logical structure of your texts</note>
+    <prop type="x-BR-TS:Namespace">IAT</prop>
+  </header>
+  <body>
+    <tu tuid="accept">
+      <tuv xml:lang="uk">
+        <seg>Підтвердити</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Accept</seg>
+      </tuv>
+    </tu>
+    <tu tuid="acceptAll">
+      <tuv xml:lang="uk">
+        <seg>Підтвердити все</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Accept all</seg>
+      </tuv>
+    </tu>
+    <tu tuid="action">
+      <tuv xml:lang="uk">
+        <seg>ДІя</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Action</seg>
+      </tuv>
+    </tu>
+    <tu tuid="alarm">
+      <tuv xml:lang="uk">
+        <seg>Аварії</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Alarm</seg>
+      </tuv>
+    </tu>
+    <tu tuid="alarmConsIn">
+      <tuv xml:lang="uk">
+        <seg>Тривога витрати на вході</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>In consumption alarm</seg>
+      </tuv>
+    </tu>
+    <tu tuid="alarmConsOut">
+      <tuv xml:lang="uk">
+        <seg>Тривога витрати на виході</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Out consumption alarm</seg>
+      </tuv>
+    </tu>
+    <tu tuid="alarmEmergency">
+      <tuv xml:lang="uk">
+        <seg>Тривога зупинки живлення</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Emergency stop alarm</seg>
+      </tuv>
+    </tu>
+    <tu tuid="alarmHighLevel">
+      <tuv xml:lang="uk">
+        <seg>Тривога верхнього рівня у баку</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Tank high level alarm</seg>
+      </tuv>
+    </tu>
+    <tu tuid="alarmLevels">
+      <tuv xml:lang="uk">
+        <seg>Рівні тривог</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Alarm levels</seg>
+      </tuv>
+    </tu>
+    <tu tuid="alarmLevelTank">
+      <tuv xml:lang="uk">
+        <seg>Тривога рівня у баку</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Tank level alarm</seg>
+      </tuv>
+    </tu>
+    <tu tuid="alarmMessage">
+      <tuv xml:lang="uk">
+        <seg>Опис події</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Alarm message</seg>
+      </tuv>
+    </tu>
+    <tu tuid="alarmPressure">
+      <tuv xml:lang="uk">
+        <seg>Тривога тиску на виході</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Out pressure alarm</seg>
+      </tuv>
+    </tu>
+    <tu tuid="ctrlValveOut1.v.OutputOpen.Signal.PrepVal">
+      <tuv xml:lang="uk">
+        <seg>One</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>One</seg>
+      </tuv>
+    </tu>
+    <tu tuid="alarmState">
+      <tuv xml:lang="uk">
+        <seg>Стан аварії</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Alarm state</seg>
+      </tuv>
+    </tu>
+    <tu tuid="alarmTempHeater">
+      <tuv xml:lang="uk">
+        <seg>Тривога температури підігрівача</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Heater temperature alarm</seg>
+      </tuv>
+    </tu>
+    <tu tuid="alarmTempOut">
+      <tuv xml:lang="uk">
+        <seg>Тривога температури на виході</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Out temperature alarm</seg>
+      </tuv>
+    </tu>
+    <tu tuid="alarmTempTank">
+      <tuv xml:lang="uk">
+        <seg>Тривога температури у баку</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Tank temperature alarm</seg>
+      </tuv>
+    </tu>
+    <tu tuid="auto">
+      <tuv xml:lang="uk">
+        <seg>Авто</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Auto</seg>
+      </tuv>
+    </tu>
+    <tu tuid="autoControlEnabled">
+      <tuv xml:lang="uk">
+        <seg>Включено автоматичний режим</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Auto control enabled</seg>
+      </tuv>
+    </tu>
+    <tu tuid="automaticMode">
+      <tuv xml:lang="uk">
+        <seg>Автоматичний режим</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Automatic mode</seg>
+      </tuv>
+    </tu>
+    <tu tuid="autoSettings" />
+    <tu tuid="aValveSteam">
+      <tuv xml:lang="uk">
+        <seg>Пар</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Steam</seg>
+      </tuv>
+    </tu>
+    <tu tuid="aValveWater">
+      <tuv xml:lang="uk">
+        <seg>Вода</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Water</seg>
+      </tuv>
+    </tu>
+    <tu tuid="AVSteam">
+      <tuv xml:lang="uk">
+        <seg>AV Пар</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>AV Steam</seg>
+      </tuv>
+    </tu>
+    <tu tuid="AVWater">
+      <tuv xml:lang="uk">
+        <seg>AV Вода</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>AV Water</seg>
+      </tuv>
+    </tu>
+    <tu tuid="closed">
+      <tuv xml:lang="uk">
+        <seg>Закритий</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Closed</seg>
+      </tuv>
+    </tu>
+    <tu tuid="closeHistory">
+      <tuv xml:lang="uk">
+        <seg>Закрити історію</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Close history</seg>
+      </tuv>
+    </tu>
+    <tu tuid="consumption">
+      <tuv xml:lang="uk">
+        <seg>Витрата води</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Water consumption</seg>
+      </tuv>
+    </tu>
+    <tu tuid="controllersSetting">
+      <tuv xml:lang="uk">
+        <seg>Налаштування регуляторів:</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Controllers setting:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="differentiationTime">
+      <tuv xml:lang="uk">
+        <seg>Час диференціювання</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Differentiation time</seg>
+      </tuv>
+    </tu>
+    <tu tuid="energencyStop">
+      <tuv xml:lang="uk">
+        <seg>Зупинка живлення</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Emergency stop</seg>
+      </tuv>
+    </tu>
+    <tu tuid="event">
+      <tuv xml:lang="uk">
+        <seg>Подія</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Event</seg>
+      </tuv>
+    </tu>
+    <tu tuid="export">
+      <tuv xml:lang="uk">
+        <seg>Експорт</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Export</seg>
+      </tuv>
+    </tu>
+    <tu tuid="heater">
+      <tuv xml:lang="uk">
+        <seg>Підігрівач</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Heater</seg>
+      </tuv>
+    </tu>
+    <tu tuid="heaterTemperature">
+      <tuv xml:lang="uk">
+        <seg>Температура підігрівача</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Heater temperature</seg>
+      </tuv>
+    </tu>
+    <tu tuid="history">
+      <tuv xml:lang="uk">
+        <seg>Історичні дані</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Historical data</seg>
+      </tuv>
+    </tu>
+    <tu tuid="integrationTime">
+      <tuv xml:lang="uk">
+        <seg>Час інтегрування</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Integration time</seg>
+      </tuv>
+    </tu>
+    <tu tuid="inWaterTemperature">
+      <tuv xml:lang="uk">
+        <seg>Температура води на вході</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>In water temperature</seg>
+      </tuv>
+    </tu>
+    <tu tuid="level">
+      <tuv xml:lang="uk">
+        <seg>Рівень</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Level</seg>
+      </tuv>
+    </tu>
+    <tu tuid="logIn">
+      <tuv xml:lang="uk">
+        <seg>Увійти</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Log in</seg>
+      </tuv>
+    </tu>
+    <tu tuid="logOut">
+      <tuv xml:lang="uk">
+        <seg>Вийти</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Log out</seg>
+      </tuv>
+    </tu>
+    <tu tuid="main">
+      <tuv xml:lang="uk">
+        <seg>Головна</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Main</seg>
+      </tuv>
+    </tu>
+    <tu tuid="manual">
+      <tuv xml:lang="uk">
+        <seg>Ручний</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Manual</seg>
+      </tuv>
+    </tu>
+    <tu tuid="manualControlEnabled">
+      <tuv xml:lang="uk">
+        <seg>Ручний режим</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Manual control enabled</seg>
+      </tuv>
+    </tu>
+    <tu tuid="maxOut">
+      <tuv xml:lang="uk">
+        <seg>Максимальний вихід</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Max out</seg>
+      </tuv>
+    </tu>
+    <tu tuid="MinOut">
+      <tuv xml:lang="uk">
+        <seg>Мінімальний вихід</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Min out</seg>
+      </tuv>
+    </tu>
+    <tu tuid="newValue">
+      <tuv xml:lang="uk">
+        <seg>Нове значення</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>New value</seg>
+      </tuv>
+    </tu>
+    <tu tuid="oldValue">
+      <tuv xml:lang="uk">
+        <seg>Старе значення</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Old value</seg>
+      </tuv>
+    </tu>
+    <tu tuid="operatingMode">
+      <tuv xml:lang="uk">
+        <seg>Режим роботи:</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Operating mode:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="outWaterTemperature">
+      <tuv xml:lang="uk">
+        <seg>Температура води  на виході</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Out water temperature</seg>
+      </tuv>
+    </tu>
+    <tu tuid="pressure">
+      <tuv xml:lang="uk">
+        <seg>Тиск</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Pressure</seg>
+      </tuv>
+    </tu>
+    <tu tuid="programStop">
+      <tuv xml:lang="uk">
+        <seg>Програма зупинена</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Program stopped</seg>
+      </tuv>
+    </tu>
+    <tu tuid="proportionalityCoefficient">
+      <tuv xml:lang="uk">
+        <seg>Пропорційний коефіцієнт</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Proportionality coefficient</seg>
+      </tuv>
+    </tu>
+    <tu tuid="pump">
+      <tuv xml:lang="uk">
+        <seg>Насос</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Pump</seg>
+      </tuv>
+    </tu>
+    <tu tuid="pumpPressure">
+      <tuv xml:lang="uk">
+        <seg>Тиск в насосі</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Pump pressure</seg>
+      </tuv>
+    </tu>
+    <tu tuid="settings">
+      <tuv xml:lang="uk">
+        <seg>Налаштування</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Settings</seg>
+      </tuv>
+    </tu>
+    <tu tuid="simSetting">
+      <tuv xml:lang="uk">
+        <seg>Налаштування симуляції:</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Simulation settings:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="simSettings">
+      <tuv xml:lang="uk">
+        <seg>Налаштування симуляції:</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Simulation settings:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="simulation">
+      <tuv xml:lang="uk">
+        <seg>Симуляція</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Simulation</seg>
+      </tuv>
+    </tu>
+    <tu tuid="start">
+      <tuv xml:lang="uk">
+        <seg>Пуск</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Start</seg>
+      </tuv>
+    </tu>
+    <tu tuid="startSimulation">
+      <tuv xml:lang="uk">
+        <seg>Включити</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Start simulation</seg>
+      </tuv>
+    </tu>
+    <tu tuid="steamPosition">
+      <tuv xml:lang="uk">
+        <seg>Пара</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Steam AV position</seg>
+      </tuv>
+    </tu>
+    <tu tuid="stop">
+      <tuv xml:lang="uk">
+        <seg>Стоп</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Stop</seg>
+      </tuv>
+    </tu>
+    <tu tuid="stopSimulation">
+      <tuv xml:lang="uk">
+        <seg>Виключити</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Stop simulation</seg>
+      </tuv>
+    </tu>
+    <tu tuid="tankLevel">
+      <tuv xml:lang="uk">
+        <seg>Рівень бака</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Tank level</seg>
+      </tuv>
+    </tu>
+    <tu tuid="tankLevelSignal">
+      <tuv xml:lang="uk">
+        <seg>Сигналізація рівня бака</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Tank level signal</seg>
+      </tuv>
+    </tu>
+    <tu tuid="tankSettings">
+      <tuv xml:lang="uk">
+        <seg>Налаштування бака:</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Tank settings:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="tankTemperature">
+      <tuv xml:lang="uk">
+        <seg>Температура води</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Water temperature</seg>
+      </tuv>
+    </tu>
+    <tu tuid="temperature">
+      <tuv xml:lang="uk">
+        <seg>Температура</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Temperature</seg>
+      </tuv>
+    </tu>
+    <tu tuid="time">
+      <tuv xml:lang="uk">
+        <seg>Час</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Time</seg>
+      </tuv>
+    </tu>
+    <tu tuid="timestamp">
+      <tuv xml:lang="uk">
+        <seg>Час події</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Timestamp</seg>
+      </tuv>
+    </tu>
+    <tu tuid="turnOff">
+      <tuv xml:lang="uk">
+        <seg>Виключити</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Turn off</seg>
+      </tuv>
+    </tu>
+    <tu tuid="turnOn">
+      <tuv xml:lang="uk">
+        <seg>Включити</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Turn on</seg>
+      </tuv>
+    </tu>
+    <tu tuid="update">
+      <tuv xml:lang="uk">
+        <seg>Зберегти</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Update</seg>
+      </tuv>
+    </tu>
+    <tu tuid="userName">
+      <tuv xml:lang="uk">
+        <seg>Ім'я користувача</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>User name</seg>
+      </tuv>
+    </tu>
+    <tu tuid="valve1">
+      <tuv xml:lang="uk">
+        <seg>Клапан 1</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Valve 1</seg>
+      </tuv>
+      <tuv xml:lang="de">
+        <seg>Servus Welt!</seg>
+      </tuv>
+      <tuv xml:lang="fr">
+        <seg>Bonjour tout le monde!</seg>
+      </tuv>
+    </tu>
+    <tu tuid="valve2">
+      <tuv xml:lang="uk">
+        <seg>Клапан 2</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Valve 2</seg>
+      </tuv>
+    </tu>
+    <tu tuid="valve3">
+      <tuv xml:lang="uk">
+        <seg>Клапан 3</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Valve 3</seg>
+      </tuv>
+    </tu>
+    <tu tuid="valve4">
+      <tuv xml:lang="uk">
+        <seg>Клапан 4</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Valve 4</seg>
+      </tuv>
+    </tu>
+    <tu tuid="var">
+      <tuv xml:lang="uk">
+        <seg>Змінна</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Variable</seg>
+      </tuv>
+    </tu>
+    <tu tuid="viewHistory">
+      <tuv xml:lang="uk">
+        <seg>Відкрити історію</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>View history</seg>
+      </tuv>
+    </tu>
+    <tu tuid="waterLevel">
+      <tuv xml:lang="uk">
+        <seg>Рівень води</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Water level</seg>
+      </tuv>
+    </tu>
+    <tu tuid="waterPosition">
+      <tuv xml:lang="uk">
+        <seg>Вода AV позиція</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Water AV position</seg>
+      </tuv>
+    </tu>
+    <tu tuid="waterTank">
+      <tuv xml:lang="uk">
+        <seg>Бак з водою</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Water tank</seg>
+      </tuv>
+    </tu>
+  </body>
+</tmx>

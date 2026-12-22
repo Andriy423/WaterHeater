@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="content_valve2" height="300" width="400" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList5" top="100" left="160" width="80" height="60" zIndex="0" imageList="['Vm_Empty.svg', 'Vm_HalfGreen.svg', 'V_Green.svg', 'V_HalfGreen.svg', 'V_Red.svg']" imagePrefix="Media/" />
+    <Widget xsi:type="widgets.brease.Label" id="Label12" top="60" left="140" width="125" zIndex="1" text="$IAT/valve2" borderWidth="0px" textAlign="center" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton1" top="235" left="90" zIndex="2" text="Open" />
+    <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton2" top="235" left="235" zIndex="3" text="Close" value="true" />
+  </Widgets>
+</Content>

@@ -1,0 +1,12 @@
+void DISignalHandling(void) {};
+void _DISignalHandling(void) {};
+void DOSignalHandling(void) {};
+void _DOSignalHandling(void) {};
+void AISignalHandling(void) {};
+void _AISignalHandling(void) {};
+void MotorCtrl(void) {};
+void _MotorCtrl(void) {};
+void ValveCtrl(void) {};
+void _ValveCtrl(void) {};
+void AValveCtrl(void) {};
+void _AValveCtrl(void) {};

@@ -1,0 +1,549 @@
+﻿@import "mixins.scss";
+#content_settings_GroupBox1 {
+	@include elemTop(5);
+}
+#content_settings_GroupBox1 {
+	@include elemLeft(20);
+}
+#content_settings_GroupBox1 {
+	@include elemWidth(1720);
+}
+#content_settings_GroupBox1 {
+	@include elemHeight(755);
+}
+#content_settings_GroupBox1 {
+		z-index: 0;
+}
+#content_settings_NumericInput23 {
+	@include elemWidth(100);
+}
+#content_settings_NumericInput23 {
+	@include elemHeight(30);
+}
+#content_settings_NumericInput23 {
+	@include elemTop(324);
+}
+#content_settings_NumericInput23 {
+	@include elemLeft(299);
+}
+#content_settings_NumericInput23 {
+		z-index: 0;
+}
+#content_settings_NumericInput25 {
+	@include elemWidth(100);
+}
+#content_settings_NumericInput25 {
+	@include elemHeight(30);
+}
+#content_settings_NumericInput25 {
+	@include elemTop(324);
+}
+#content_settings_NumericInput25 {
+	@include elemLeft(99);
+}
+#content_settings_NumericInput25 {
+		z-index: 1;
+}
+#content_settings_Label22 {
+	@include elemAutoHeight(30);
+}
+#content_settings_Label22 {
+	@include elemTop(214);
+}
+#content_settings_Label22 {
+	@include elemLeft(79);
+}
+#content_settings_Label22 {
+	@include elemAutoWidth(260);
+}
+#content_settings_Label22 {
+		z-index: 2;
+}
+#content_settings_Label22 {
+		border-width: 0px 0px 1px 0px;
+}
+#content_settings_Label22 {
+		border-style: solid;
+}
+#content_settings_Label22 {
+	&:before{
+		border-style: solid;
+	}
+}
+#content_settings_Label22 {
+	&:after{
+		border-style: solid;
+	}
+}
+#content_settings_Label22 {
+	@include text-alignment-all('left');
+}
+#content_settings_Label22 {
+		font-size: 20px;
+}
+#content_settings_Label24 {
+	@include elemAutoHeight(30);
+}
+#content_settings_Label24 {
+	@include elemTop(289);
+}
+#content_settings_Label24 {
+	@include elemLeft(89);
+}
+#content_settings_Label24 {
+	@include elemAutoWidth(121);
+}
+#content_settings_Label24 {
+		z-index: 3;
+}
+#content_settings_Label24 {
+	@include text-alignment-all('center');
+}
+#content_settings_Label24 {
+		font-size: 16px;
+}
+#content_settings_Label25 {
+	@include elemAutoHeight(30);
+}
+#content_settings_Label25 {
+	@include elemTop(289);
+}
+#content_settings_Label25 {
+	@include elemLeft(299);
+}
+#content_settings_Label25 {
+	@include elemAutoWidth(99);
+}
+#content_settings_Label25 {
+		z-index: 4;
+}
+#content_settings_Label25 {
+	@include text-alignment-all('center');
+}
+#content_settings_Label25 {
+		font-size: 16px;
+}
+#content_settings_NumericInput1 {
+	@include elemWidth(100);
+}
+#content_settings_NumericInput1 {
+	@include elemHeight(30);
+}
+#content_settings_NumericInput1 {
+	@include elemTop(134);
+}
+#content_settings_NumericInput1 {
+	@include elemLeft(99);
+}
+#content_settings_NumericInput1 {
+		z-index: 5;
+}
+#content_settings_Label1 {
+	@include elemAutoHeight(30);
+}
+#content_settings_Label1 {
+	@include elemTop(94);
+}
+#content_settings_Label1 {
+	@include elemLeft(79);
+}
+#content_settings_Label1 {
+	@include elemAutoWidth(286);
+}
+#content_settings_Label1 {
+		z-index: 6;
+}
+#content_settings_Label1 {
+		font-size: 16px;
+}
+#content_settings_Label2 {
+	@include elemAutoHeight(30);
+}
+#content_settings_Label2 {
+	@include elemTop(634);
+}
+#content_settings_Label2 {
+	@include elemLeft(79);
+}
+#content_settings_Label2 {
+	@include elemAutoWidth(101);
+}
+#content_settings_Label2 {
+		z-index: 7;
+}
+#content_settings_Label2 {
+		border-width: 0px 0px 1px 0px;
+}
+#content_settings_Label2 {
+		border-style: solid;
+}
+#content_settings_Label2 {
+	&:before{
+		border-style: solid;
+	}
+}
+#content_settings_Label2 {
+	&:after{
+		border-style: solid;
+	}
+}
+#content_settings_Label3 {
+	@include elemAutoHeight(30);
+}
+#content_settings_Label3 {
+	@include elemTop(534);
+}
+#content_settings_Label3 {
+	@include elemLeft(80);
+}
+#content_settings_Label3 {
+	@include elemAutoWidth(100);
+}
+#content_settings_Label3 {
+		z-index: 8;
+}
+#content_settings_Label3 {
+		border-width: 0px 0px 1px 0px;
+}
+#content_settings_Label3 {
+		border-style: solid;
+}
+#content_settings_Label3 {
+	&:before{
+		border-style: solid;
+	}
+}
+#content_settings_Label3 {
+	&:after{
+		border-style: solid;
+	}
+}
+#content_settings_MomentaryPushButton1 {
+	@include elemAutoWidth(100);
+}
+#content_settings_MomentaryPushButton1 {
+	@include elemAutoHeight(30);
+}
+#content_settings_MomentaryPushButton1 {
+	@include elemTop(534);
+}
+#content_settings_MomentaryPushButton1 {
+	@include elemLeft(879);
+}
+#content_settings_MomentaryPushButton1 {
+		z-index: 9;
+}
+#content_settings_MomentaryPushButton2 {
+	@include elemAutoWidth(100);
+}
+#content_settings_MomentaryPushButton2 {
+	@include elemAutoHeight(30);
+}
+#content_settings_MomentaryPushButton2 {
+	@include elemTop(634);
+}
+#content_settings_MomentaryPushButton2 {
+	@include elemLeft(879);
+}
+#content_settings_MomentaryPushButton2 {
+		z-index: 10;
+}
+#content_settings_NumericInput2 {
+	@include elemWidth(100);
+}
+#content_settings_NumericInput2 {
+	@include elemHeight(30);
+}
+#content_settings_NumericInput2 {
+	@include elemTop(634);
+}
+#content_settings_NumericInput2 {
+	@include elemLeft(199);
+}
+#content_settings_NumericInput2 {
+		z-index: 11;
+}
+#content_settings_NumericInput3 {
+	@include elemWidth(100);
+}
+#content_settings_NumericInput3 {
+	@include elemHeight(30);
+}
+#content_settings_NumericInput3 {
+	@include elemTop(634);
+}
+#content_settings_NumericInput3 {
+	@include elemLeft(339);
+}
+#content_settings_NumericInput3 {
+		z-index: 12;
+}
+#content_settings_NumericInput4 {
+	@include elemWidth(100);
+}
+#content_settings_NumericInput4 {
+	@include elemHeight(30);
+}
+#content_settings_NumericInput4 {
+	@include elemTop(634);
+}
+#content_settings_NumericInput4 {
+	@include elemLeft(479);
+}
+#content_settings_NumericInput4 {
+		z-index: 13;
+}
+#content_settings_NumericInput5 {
+	@include elemWidth(100);
+}
+#content_settings_NumericInput5 {
+	@include elemHeight(30);
+}
+#content_settings_NumericInput5 {
+	@include elemTop(634);
+}
+#content_settings_NumericInput5 {
+	@include elemLeft(619);
+}
+#content_settings_NumericInput5 {
+		z-index: 14;
+}
+#content_settings_NumericInput6 {
+	@include elemWidth(100);
+}
+#content_settings_NumericInput6 {
+	@include elemHeight(30);
+}
+#content_settings_NumericInput6 {
+	@include elemTop(634);
+}
+#content_settings_NumericInput6 {
+	@include elemLeft(759);
+}
+#content_settings_NumericInput6 {
+		z-index: 15;
+}
+#content_settings_NumericInput7 {
+	@include elemWidth(100);
+}
+#content_settings_NumericInput7 {
+	@include elemHeight(30);
+}
+#content_settings_NumericInput7 {
+	@include elemTop(534);
+}
+#content_settings_NumericInput7 {
+	@include elemLeft(199);
+}
+#content_settings_NumericInput7 {
+		z-index: 16;
+}
+#content_settings_NumericInput8 {
+	@include elemWidth(100);
+}
+#content_settings_NumericInput8 {
+	@include elemHeight(30);
+}
+#content_settings_NumericInput8 {
+	@include elemTop(534);
+}
+#content_settings_NumericInput8 {
+	@include elemLeft(339);
+}
+#content_settings_NumericInput8 {
+		z-index: 17;
+}
+#content_settings_NumericInput9 {
+	@include elemWidth(100);
+}
+#content_settings_NumericInput9 {
+	@include elemHeight(30);
+}
+#content_settings_NumericInput9 {
+	@include elemTop(534);
+}
+#content_settings_NumericInput9 {
+	@include elemLeft(479);
+}
+#content_settings_NumericInput9 {
+		z-index: 18;
+}
+#content_settings_NumericInput10 {
+	@include elemWidth(100);
+}
+#content_settings_NumericInput10 {
+	@include elemHeight(30);
+}
+#content_settings_NumericInput10 {
+	@include elemTop(534);
+}
+#content_settings_NumericInput10 {
+	@include elemLeft(619);
+}
+#content_settings_NumericInput10 {
+		z-index: 19;
+}
+#content_settings_NumericInput11 {
+	@include elemWidth(100);
+}
+#content_settings_NumericInput11 {
+	@include elemHeight(30);
+}
+#content_settings_NumericInput11 {
+	@include elemTop(534);
+}
+#content_settings_NumericInput11 {
+	@include elemLeft(759);
+}
+#content_settings_NumericInput11 {
+		z-index: 20;
+}
+#content_settings_Label23 {
+	@include elemAutoHeight(30);
+}
+#content_settings_Label23 {
+	@include elemTop(34);
+}
+#content_settings_Label23 {
+	@include elemLeft(79);
+}
+#content_settings_Label23 {
+	@include elemAutoWidth(260);
+}
+#content_settings_Label23 {
+		z-index: 21;
+}
+#content_settings_Label23 {
+		border-width: 0px 0px 1px 0px;
+}
+#content_settings_Label23 {
+		border-style: solid;
+}
+#content_settings_Label23 {
+	&:before{
+		border-style: solid;
+	}
+}
+#content_settings_Label23 {
+	&:after{
+		border-style: solid;
+	}
+}
+#content_settings_Label23 {
+	@include text-alignment-all('left');
+}
+#content_settings_Label23 {
+		font-size: 20px;
+}
+#content_settings_Label26 {
+	@include elemAutoHeight(30);
+}
+#content_settings_Label26 {
+	@include elemTop(414);
+}
+#content_settings_Label26 {
+	@include elemLeft(79);
+}
+#content_settings_Label26 {
+	@include elemAutoWidth(301);
+}
+#content_settings_Label26 {
+		z-index: 22;
+}
+#content_settings_Label26 {
+		border-width: 0px 0px 1px 0px;
+}
+#content_settings_Label26 {
+		border-style: solid;
+}
+#content_settings_Label26 {
+	&:before{
+		border-style: solid;
+	}
+}
+#content_settings_Label26 {
+	&:after{
+		border-style: solid;
+	}
+}
+#content_settings_Label26 {
+	@include text-alignment-all('left');
+}
+#content_settings_Label26 {
+		font-size: 20px;
+}
+#content_settings_Label4 {
+	@include elemTop(474);
+}
+#content_settings_Label4 {
+	@include elemLeft(199);
+}
+#content_settings_Label4 {
+	@include elemAutoWidth(141);
+}
+#content_settings_Label4 {
+	@include elemAutoHeight(44);
+}
+#content_settings_Label4 {
+		z-index: 23;
+}
+#content_settings_Label5 {
+	@include elemTop(474);
+}
+#content_settings_Label5 {
+	@include elemLeft(339);
+}
+#content_settings_Label5 {
+	@include elemAutoWidth(121);
+}
+#content_settings_Label5 {
+	@include elemAutoHeight(46);
+}
+#content_settings_Label5 {
+		z-index: 24;
+}
+#content_settings_Label6 {
+	@include elemTop(474);
+}
+#content_settings_Label6 {
+	@include elemLeft(479);
+}
+#content_settings_Label6 {
+	@include elemAutoWidth(121);
+}
+#content_settings_Label6 {
+	@include elemAutoHeight(46);
+}
+#content_settings_Label6 {
+		z-index: 25;
+}
+#content_settings_Label7 {
+	@include elemTop(474);
+}
+#content_settings_Label7 {
+	@include elemLeft(619);
+}
+#content_settings_Label7 {
+	@include elemAutoWidth(121);
+}
+#content_settings_Label7 {
+	@include elemAutoHeight(46);
+}
+#content_settings_Label7 {
+		z-index: 26;
+}
+#content_settings_Label8 {
+	@include elemTop(474);
+}
+#content_settings_Label8 {
+	@include elemLeft(759);
+}
+#content_settings_Label8 {
+	@include elemAutoWidth(141);
+}
+#content_settings_Label8 {
+	@include elemAutoHeight(46);
+}
+#content_settings_Label8 {
+		z-index: 27;
+}

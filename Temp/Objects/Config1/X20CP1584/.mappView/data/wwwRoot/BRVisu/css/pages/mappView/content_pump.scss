@@ -1,0 +1,210 @@
+﻿@import "mixins.scss";
+#content_pump_ImageList1 {
+	@include elemTop(60);
+}
+#content_pump_ImageList1 {
+	@include elemLeft(265);
+}
+#content_pump_ImageList1 {
+	@include elemWidth(80);
+}
+#content_pump_ImageList1 {
+	@include elemHeight(80);
+}
+#content_pump_ImageList1 {
+		z-index: 0;
+}
+#content_pump_Label1 {
+	@include elemAutoHeight(30);
+}
+#content_pump_Label1 {
+	@include elemTop(20);
+}
+#content_pump_Label1 {
+	@include elemLeft(160);
+}
+#content_pump_Label1 {
+	@include elemAutoWidth(95);
+}
+#content_pump_Label1 {
+		z-index: 1;
+}
+#content_pump_Label1 {
+	@include text-alignment-all('center');
+}
+#content_pump_Label1 {
+		font-size: 20px;
+}
+#content_pump_MomentaryPushButton1 {
+	@include elemAutoWidth(100);
+}
+#content_pump_MomentaryPushButton1 {
+	@include elemAutoHeight(30);
+}
+#content_pump_MomentaryPushButton1 {
+	@include elemTop(220);
+}
+#content_pump_MomentaryPushButton1 {
+	@include elemLeft(260);
+}
+#content_pump_MomentaryPushButton1 {
+		z-index: 2;
+}
+#content_pump_MomentaryPushButton2 {
+	@include elemAutoWidth(100);
+}
+#content_pump_MomentaryPushButton2 {
+	@include elemAutoHeight(30);
+}
+#content_pump_MomentaryPushButton2 {
+	@include elemTop(180);
+}
+#content_pump_MomentaryPushButton2 {
+	@include elemLeft(260);
+}
+#content_pump_MomentaryPushButton2 {
+		z-index: 3;
+}
+#content_pump_GroupBox1 {
+	@include elemTop(60);
+}
+#content_pump_GroupBox1 {
+	@include elemLeft(40);
+}
+#content_pump_GroupBox1 {
+	@include elemWidth(160);
+}
+#content_pump_GroupBox1 {
+	@include elemHeight(200);
+}
+#content_pump_GroupBox1 {
+		z-index: 4;
+}
+#content_pump_GroupBox1 {
+		border-width: 2px;
+}
+#content_pump_GroupBox1 {
+	> .header{
+		border-width: 2px;
+	}
+}
+#content_pump_NumericOutput3 {
+	@include elemAutoHeight(30);
+}
+#content_pump_NumericOutput3 {
+	@include elemTop(127);
+}
+#content_pump_NumericOutput3 {
+	@include elemLeft(39);
+}
+#content_pump_NumericOutput3 {
+	@include elemAutoWidth(85);
+}
+#content_pump_NumericOutput3 {
+		z-index: 0;
+}
+#content_pump_NumericOutput4 {
+	@include elemAutoHeight(30);
+}
+#content_pump_NumericOutput4 {
+	@include elemTop(47);
+}
+#content_pump_NumericOutput4 {
+	@include elemLeft(39);
+}
+#content_pump_NumericOutput4 {
+	@include elemAutoWidth(85);
+}
+#content_pump_NumericOutput4 {
+		z-index: 1;
+}
+#content_pump_Label7 {
+	@include elemAutoHeight(30);
+}
+#content_pump_Label7 {
+	@include elemTop(92);
+}
+#content_pump_Label7 {
+	@include elemLeft(19);
+}
+#content_pump_Label7 {
+	@include elemAutoWidth(121);
+}
+#content_pump_Label7 {
+		z-index: 2;
+}
+#content_pump_Label7 {
+		border-width: 0px;
+}
+#content_pump_Label7 {
+	@include text-alignment-all('center');
+}
+#content_pump_Label7 {
+		font-size: 16px;
+}
+#content_pump_Label8 {
+	@include elemAutoHeight(30);
+}
+#content_pump_Label8 {
+	@include elemTop(12);
+}
+#content_pump_Label8 {
+	@include elemLeft(34);
+}
+#content_pump_Label8 {
+	@include elemAutoWidth(96);
+}
+#content_pump_Label8 {
+		z-index: 3;
+}
+#content_pump_Label8 {
+		border-width: 0px;
+}
+#content_pump_Label8 {
+	@include text-alignment-all('center');
+}
+#content_pump_Label8 {
+		font-size: 16px;
+}
+#content_pump_Rectangle8 {
+	@include elemTop(127);
+}
+#content_pump_Rectangle8 {
+	@include elemLeft(39);
+}
+#content_pump_Rectangle8 {
+	@include elemWidth(85);
+}
+#content_pump_Rectangle8 {
+	@include elemHeight(30);
+}
+#content_pump_Rectangle8 {
+		z-index: 4;
+}
+#content_pump_Rectangle8 {
+		background-color: rgba(255, 0, 0, 1);
+}
+#content_pump_Rectangle8 {
+		opacity: 0.6;
+}
+#content_pump_Rectangle9 {
+	@include elemTop(127);
+}
+#content_pump_Rectangle9 {
+	@include elemLeft(39);
+}
+#content_pump_Rectangle9 {
+	@include elemWidth(85);
+}
+#content_pump_Rectangle9 {
+	@include elemHeight(30);
+}
+#content_pump_Rectangle9 {
+		z-index: 5;
+}
+#content_pump_Rectangle9 {
+		background-color: rgba(0, 192, 0, 1);
+}
+#content_pump_Rectangle9 {
+		opacity: 0.6;
+}

@@ -1,0 +1,11 @@
+VAR
+	mpUserXLogin_0 : MpUserXLogin;
+	guiUserName : STRING[50];
+	guiPassword : STRING[50];
+	btnLogin : BOOL;
+	btnLogout : BOOL;
+	currentUser : STRING[50];
+	currentRole : STRING[50];
+	isUserLoggedIn : BOOL;
+	loginError : BOOL;
+END_VAR

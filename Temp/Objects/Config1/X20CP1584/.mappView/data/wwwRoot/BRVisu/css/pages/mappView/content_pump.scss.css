@@ -1,0 +1,306 @@
+#content_pump_ImageList1 {
+  top: 60px;
+  position: absolute;
+}
+
+#content_pump_ImageList1 {
+  left: 265px;
+  position: absolute;
+}
+
+#content_pump_ImageList1 {
+  width: 80px;
+}
+
+#content_pump_ImageList1 {
+  height: 80px;
+}
+
+#content_pump_ImageList1 {
+  z-index: 0;
+}
+
+#content_pump_Label1 {
+  height: 30px;
+}
+
+#content_pump_Label1 {
+  top: 20px;
+  position: absolute;
+}
+
+#content_pump_Label1 {
+  left: 160px;
+  position: absolute;
+}
+
+#content_pump_Label1 {
+  width: 95px;
+}
+
+#content_pump_Label1 {
+  z-index: 1;
+}
+
+#content_pump_Label1 {
+  justify-content: center;
+  text-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+}
+
+#content_pump_Label1 {
+  font-size: 20px;
+}
+
+#content_pump_MomentaryPushButton1 {
+  width: 100px;
+}
+
+#content_pump_MomentaryPushButton1 {
+  height: 30px;
+}
+
+#content_pump_MomentaryPushButton1 {
+  top: 220px;
+  position: absolute;
+}
+
+#content_pump_MomentaryPushButton1 {
+  left: 260px;
+  position: absolute;
+}
+
+#content_pump_MomentaryPushButton1 {
+  z-index: 2;
+}
+
+#content_pump_MomentaryPushButton2 {
+  width: 100px;
+}
+
+#content_pump_MomentaryPushButton2 {
+  height: 30px;
+}
+
+#content_pump_MomentaryPushButton2 {
+  top: 180px;
+  position: absolute;
+}
+
+#content_pump_MomentaryPushButton2 {
+  left: 260px;
+  position: absolute;
+}
+
+#content_pump_MomentaryPushButton2 {
+  z-index: 3;
+}
+
+#content_pump_GroupBox1 {
+  top: 60px;
+  position: absolute;
+}
+
+#content_pump_GroupBox1 {
+  left: 40px;
+  position: absolute;
+}
+
+#content_pump_GroupBox1 {
+  width: 160px;
+}
+
+#content_pump_GroupBox1 {
+  height: 200px;
+}
+
+#content_pump_GroupBox1 {
+  z-index: 4;
+}
+
+#content_pump_GroupBox1 {
+  border-width: 2px;
+}
+
+#content_pump_GroupBox1 > .header {
+  border-width: 2px;
+}
+
+#content_pump_NumericOutput3 {
+  height: 30px;
+}
+
+#content_pump_NumericOutput3 {
+  top: 127px;
+  position: absolute;
+}
+
+#content_pump_NumericOutput3 {
+  left: 39px;
+  position: absolute;
+}
+
+#content_pump_NumericOutput3 {
+  width: 85px;
+}
+
+#content_pump_NumericOutput3 {
+  z-index: 0;
+}
+
+#content_pump_NumericOutput4 {
+  height: 30px;
+}
+
+#content_pump_NumericOutput4 {
+  top: 47px;
+  position: absolute;
+}
+
+#content_pump_NumericOutput4 {
+  left: 39px;
+  position: absolute;
+}
+
+#content_pump_NumericOutput4 {
+  width: 85px;
+}
+
+#content_pump_NumericOutput4 {
+  z-index: 1;
+}
+
+#content_pump_Label7 {
+  height: 30px;
+}
+
+#content_pump_Label7 {
+  top: 92px;
+  position: absolute;
+}
+
+#content_pump_Label7 {
+  left: 19px;
+  position: absolute;
+}
+
+#content_pump_Label7 {
+  width: 121px;
+}
+
+#content_pump_Label7 {
+  z-index: 2;
+}
+
+#content_pump_Label7 {
+  border-width: 0px;
+}
+
+#content_pump_Label7 {
+  justify-content: center;
+  text-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+}
+
+#content_pump_Label7 {
+  font-size: 16px;
+}
+
+#content_pump_Label8 {
+  height: 30px;
+}
+
+#content_pump_Label8 {
+  top: 12px;
+  position: absolute;
+}
+
+#content_pump_Label8 {
+  left: 34px;
+  position: absolute;
+}
+
+#content_pump_Label8 {
+  width: 96px;
+}
+
+#content_pump_Label8 {
+  z-index: 3;
+}
+
+#content_pump_Label8 {
+  border-width: 0px;
+}
+
+#content_pump_Label8 {
+  justify-content: center;
+  text-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+}
+
+#content_pump_Label8 {
+  font-size: 16px;
+}
+
+#content_pump_Rectangle8 {
+  top: 127px;
+  position: absolute;
+}
+
+#content_pump_Rectangle8 {
+  left: 39px;
+  position: absolute;
+}
+
+#content_pump_Rectangle8 {
+  width: 85px;
+}
+
+#content_pump_Rectangle8 {
+  height: 30px;
+}
+
+#content_pump_Rectangle8 {
+  z-index: 4;
+}
+
+#content_pump_Rectangle8 {
+  background-color: red;
+}
+
+#content_pump_Rectangle8 {
+  opacity: 0.6;
+}
+
+#content_pump_Rectangle9 {
+  top: 127px;
+  position: absolute;
+}
+
+#content_pump_Rectangle9 {
+  left: 39px;
+  position: absolute;
+}
+
+#content_pump_Rectangle9 {
+  width: 85px;
+}
+
+#content_pump_Rectangle9 {
+  height: 30px;
+}
+
+#content_pump_Rectangle9 {
+  z-index: 5;
+}
+
+#content_pump_Rectangle9 {
+  background-color: #00c000;
+}
+
+#content_pump_Rectangle9 {
+  opacity: 0.6;
+}

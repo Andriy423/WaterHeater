@@ -1,0 +1,81 @@
+﻿@import "mixins.scss";
+#content_navigation_NavigationButton1 {
+	@include elemTop(5);
+}
+#content_navigation_NavigationButton1 {
+	@include elemLeft(40);
+}
+#content_navigation_NavigationButton1 {
+	@include elemAutoWidth(460);
+}
+#content_navigation_NavigationButton1 {
+	@include elemAutoHeight(55);
+}
+#content_navigation_NavigationButton1 {
+		z-index: 0;
+}
+#content_navigation_NavigationButton1 {
+	span{
+		font-size: 20px;
+	}
+}
+#content_navigation_NavigationButton2 {
+	@include elemTop(5);
+}
+#content_navigation_NavigationButton2 {
+	@include elemLeft(500);
+}
+#content_navigation_NavigationButton2 {
+	@include elemAutoWidth(460);
+}
+#content_navigation_NavigationButton2 {
+	@include elemAutoHeight(55);
+}
+#content_navigation_NavigationButton2 {
+		z-index: 1;
+}
+#content_navigation_NavigationButton2 {
+	span{
+		font-size: 20px;
+	}
+}
+#content_navigation_NavigationButton4 {
+	@include elemTop(5);
+}
+#content_navigation_NavigationButton4 {
+	@include elemLeft(960);
+}
+#content_navigation_NavigationButton4 {
+	@include elemAutoWidth(460);
+}
+#content_navigation_NavigationButton4 {
+	@include elemAutoHeight(55);
+}
+#content_navigation_NavigationButton4 {
+		z-index: 2;
+}
+#content_navigation_NavigationButton4 {
+	span{
+		font-size: 20px;
+	}
+}
+#content_navigation_NavigationButton5 {
+	@include elemTop(5);
+}
+#content_navigation_NavigationButton5 {
+	@include elemLeft(1420);
+}
+#content_navigation_NavigationButton5 {
+	@include elemAutoWidth(460);
+}
+#content_navigation_NavigationButton5 {
+	@include elemAutoHeight(55);
+}
+#content_navigation_NavigationButton5 {
+		z-index: 3;
+}
+#content_navigation_NavigationButton5 {
+	span{
+		font-size: 20px;
+	}
+}

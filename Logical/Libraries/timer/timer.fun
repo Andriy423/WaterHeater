@@ -1,0 +1,15 @@
+
+{REDUND_ERROR} FUNCTION_BLOCK TON_BREAKER (*TODO: Add your comment here*) (*$GROUP=User,$CAT=User,$GROUPICON=User.png,$CATICON=User.png*)
+	VAR_INPUT
+		IN : BOOL;
+		PT : TIME;
+		STOP : BOOL;
+	END_VAR
+	VAR_OUTPUT
+		Q : BOOL;
+		ET : TIME;
+	END_VAR
+	VAR
+		ton : TON;
+	END_VAR
+END_FUNCTION_BLOCK

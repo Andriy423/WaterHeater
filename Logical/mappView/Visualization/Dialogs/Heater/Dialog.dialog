@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ddef:Dialog xmlns:ddef="http://www.br-automation.com/iat2015/dialogDefinition/v2" id="dialog_heater" layoutRefId="layout_dialog">
+  <Assignments>
+    <Assignment type="Content" baseContentRefId="content_heater" areaRefId="area1" />
+  </Assignments>
+</ddef:Dialog>

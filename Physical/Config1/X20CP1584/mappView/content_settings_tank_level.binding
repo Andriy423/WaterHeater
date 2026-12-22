@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BindingsSet id="content_settings_tank_level_binding" xmlns="http://www.br-automation.com/iat2015/binding/engineering/v2" xmlns:bt="http://www.br-automation.com/iat2015/bindingListTypes/engineering/v2" xmlns:be="http://www.br-automation.com/iat2015/bindingListEmbedded/engineering/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Bindings>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:TempHeater.Signal.LogVal" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_settings_tank_level" widgetRefId="NumericOutput1" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:TempHeater.Config.MaMin" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_settings_tank_level" widgetRefId="NumericInput6" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:TempHeater.Config.MaMax" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_settings_tank_level" widgetRefId="NumericInput5" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:TempHeater.Config.LogMin" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_settings_tank_level" widgetRefId="NumericInput4" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:TempHeater.Config.LogMax" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_settings_tank_level" widgetRefId="NumericInput3" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:TempHeater.Config.RawMin" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_settings_tank_level" widgetRefId="NumericInput2" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:TempHeater.Config.RawMax" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_settings_tank_level" widgetRefId="NumericInput1" attribute="value" />
+</Binding>
+</Bindings>
+</BindingsSet>

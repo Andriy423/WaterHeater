@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BindingsSet id="content_heater_binding" xmlns="http://www.br-automation.com/iat2015/binding/engineering/v2" xmlns:bt="http://www.br-automation.com/iat2015/bindingListTypes/engineering/v2" xmlns:be="http://www.br-automation.com/iat2015/bindingListEmbedded/engineering/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Bindings>
+
+
+
+
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Simulation:rectAlarm[1]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_heater" widgetRefId="Rectangle8" attribute="visible" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Simulation:rectNormal[1]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_heater" widgetRefId="Rectangle7" attribute="visible" />
+</Binding>
+
+
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:Heater.Temp.Signal.LogVal" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_heater" widgetRefId="NumericOutput6" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:Heater.ConsumptionIn.Signal.LogVal" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_heater" widgetRefId="NumericOutput5" attribute="value" />
+</Binding>
+
+</Bindings>
+</BindingsSet>

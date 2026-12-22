@@ -1,0 +1,11 @@
+{
+  global:
+    DISignalHandling;
+    DOSignalHandling;
+    AISignalHandling;
+    MotorCtrl;
+    ValveCtrl;
+    AValveCtrl;
+  local:
+    *;
+ };

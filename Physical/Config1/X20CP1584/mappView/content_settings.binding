@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BindingsSet id="content_settings_binding" xmlns="http://www.br-automation.com/iat2015/binding/engineering/v2" xmlns:bt="http://www.br-automation.com/iat2015/bindingListTypes/engineering/v2" xmlns:be="http://www.br-automation.com/iat2015/bindingListEmbedded/engineering/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Bindings>
+
+
+
+
+	<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:AutoLevelMin" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_settings" widgetRefId="NumericInput23" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:AutoTempMin" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_settings" widgetRefId="NumericInput25" attribute="value" />
+</Binding>
+
+
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:PID_Heater.Update" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_settings" widgetRefId="MomentaryPushButton1" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:PID_Level.Update" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_settings" widgetRefId="MomentaryPushButton2" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:PID_Heater.PIDParameters.IntegrationTime" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_settings" widgetRefId="NumericInput8" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:PID_Heater.PIDParameters.Gain" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_settings" widgetRefId="NumericInput7" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:PID_Heater.PIDParameters.DerivativeTime" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_settings" widgetRefId="NumericInput9" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:PID_Heater.MinOut" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_settings" widgetRefId="NumericInput10" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:PID_Heater.MaxOut" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_settings" widgetRefId="NumericInput11" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:PID_Level.PIDParameters.DerivativeTime" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_settings" widgetRefId="NumericInput4" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:PID_Level.MinOut" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_settings" widgetRefId="NumericInput5" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:PID_Level.MaxOut" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_settings" widgetRefId="NumericInput6" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:PID_Level.PIDParameters.IntegrationTime" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_settings" widgetRefId="NumericInput3" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:PID_Level.PIDParameters.Gain" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_settings" widgetRefId="NumericInput2" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:TempColdWaterIn" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_settings" widgetRefId="NumericInput1" attribute="value" />
+</Binding>
+</Bindings>
+</BindingsSet>

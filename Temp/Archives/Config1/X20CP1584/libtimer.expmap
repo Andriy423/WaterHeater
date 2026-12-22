@@ -1,0 +1,6 @@
+{
+  global:
+    TON_BREAKER;
+  local:
+    *;
+ };

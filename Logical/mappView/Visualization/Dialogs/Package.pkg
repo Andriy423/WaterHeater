@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio FileVersion="4.9"?>
+<Package SubType="DialogsPackage" PackageType="DialogsPackage" xmlns="http://br-automation.co.at/AS/Package">
+  <Objects>
+    <Object Type="Package" Description="AreaContents">AreaContents</Object>
+    <Object Type="Package">Heater</Object>
+    <Object Type="Package">Tank</Object>
+    <Object Type="Package">AValveSteam</Object>
+    <Object Type="Package">AValveWater</Object>
+    <Object Type="Package">Valve1</Object>
+    <Object Type="Package">Valve2</Object>
+    <Object Type="Package">Valve3</Object>
+    <Object Type="Package">Valve4</Object>
+    <Object Type="Package">Pump</Object>
+    <Object Type="Package">Login</Object>
+    <Object Type="Package">SettingsHeater</Object>
+    <Object Type="Package">SettingsHeaterControl</Object>
+    <Object Type="Package">SettingsTankTemp</Object>
+    <Object Type="Package">SetttingsTankLevel</Object>
+    <Object Type="Package">SettingsOutTemp</Object>
+    <Object Type="Package">SettingsOutPressure</Object>
+    <Object Type="Package">SettingsOutConsumption</Object>
+    <Object Type="Package">SettingsInConsumption</Object>
+    <Object Type="Package">SettingsAValveWater</Object>
+    <Object Type="Package">SettingsAValveSteam</Object>
+  </Objects>
+</Package>

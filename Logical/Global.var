@@ -1,0 +1,150 @@
+VAR
+	AllowSteamIn : DOSignalHandling;
+	AllowWaterIn : DOSignalHandling;
+	AutoLevelMax : REAL;
+	AutoLevelMin : REAL;
+	AutoMode : BOOL;
+	AutoTempMax : REAL;
+	AutoTempMin : REAL;
+	AValveColdWaterCtrl : AValveCtrl;
+	AValveColdWaterLess : DOSignalHandling;
+	AValveColdWaterMore : DOSignalHandling;
+	AValveSteamCtrl : AValveCtrl;
+	AValveSteamLess : DOSignalHandling;
+	AValveSteamMore : DOSignalHandling;
+	btnMotorPumpStart : BOOL;
+	btnMotorPumpStop : BOOL;
+	ConsumptionIn : AISignalHandling;
+	ConsumptionOut : AISignalHandling;
+	ctrlAValveSteam : AValveCtrl;
+	ctrlAValveWater : AValveCtrl;
+	ctrlMotorMixer : MotorCtrl;
+	ctrlMotorPump : MotorCtrl;
+	ctrlValveHeater : ValveCtrl;
+	ctrlValveOut1 : ValveCtrl;
+	ctrlValveOut2 : ValveCtrl;
+	ctrlValveOut3 : ValveCtrl;
+	EnableManualLevel : BOOL;
+	EnableManualTemp : BOOL;
+	gMpLinkUserX : MpComIdentType;
+END_VAR
+(*Insert your comment here.*)
+VAR
+	Heater : Heater_typ;
+	HighLevelAlarm : DISignalHandling;
+	instContinServoSteam : LCContinServo;
+	instContinServoWater : LCContinServo;
+	IsSimulation : BOOL;
+	LevelTank : AISignalHandling;
+	LevelTankViz : USINT;
+	ManualLevel : REAL;
+	ManualTempHeater : REAL;
+	MaxLevelAlarmLimit : REAL;
+	MotorMixerCtrl : MotorCtrl;
+	MotorMixerFB : DISignalHandling;
+	MotorMixerRun : DOSignalHandling;
+	MotorPumpCtrl : MotorCtrl;
+	MotorPumpFB : DISignalHandling;
+	MotorPumpRun : DOSignalHandling;
+	OldAutoMode : BOOL;
+	OldEnableManualLevel : BOOL;
+	OldEnableManualTemp : BOOL;
+	OldPosSteamInPrepVal : REAL;
+END_VAR
+(*Insert your comment here.*)
+VAR
+	OldPosWaterInPrepVal : REAL;
+	PosSteamIn : AISignalHandling;
+	PosWaterIn : AISignalHandling;
+	PressureOut : AISignalHandling;
+	Pump : Pump_typ;
+	StartProg : BOOL;
+	Tank : Tank_typ;
+	TempHeater : AISignalHandling;
+	TempHeaterCtrl : AISignalHandling;
+	TempOut : AISignalHandling;
+	TempTank : AISignalHandling;
+	ValveHeaterCtrl : ValveCtrl;
+	ValveHeaterToTankClosed : DISignalHandling;
+END_VAR
+(*----------------------------*)
+VAR
+	ValveHeaterToTankOpen : DOSignalHandling;
+	ValveHeaterToTankOpened : DISignalHandling;
+	ValveOut1Closed : DISignalHandling;
+	ValveOut1Ctrl : ValveCtrl;
+	ValveOut1Open : DOSignalHandling;
+	ValveOut1Opened : DISignalHandling;
+	ValveOut2Closed : DISignalHandling;
+	ValveOut2Ctrl : ValveCtrl;
+	ValveOut2Open : DOSignalHandling;
+	ValveOut2Opened : DISignalHandling;
+	ValveOut3Closed : DISignalHandling;
+	ValveOut3Ctrl : ValveCtrl;
+	ValveOut3Open : DOSignalHandling;
+	ValveOut3Opened : DISignalHandling;
+	PID_Level : MTBasicsPID;
+END_VAR
+(*Insert your comment here.*)
+VAR
+	AutoModInverse : BOOL;
+	btnValveSteamLess : BOOL;
+	btnValveSteamMore : BOOL;
+	btnValveWaterLess : BOOL;
+	btnValveWaterMore : BOOL;
+	dt : REAL;
+	EmergencyStop : BOOL;
+	flowIn : REAL;
+	flowOut : REAL;
+	guiActualPosSteam : REAL;
+	guiActualPosWater : REAL;
+	ManualCmdMotorPump : BOOL;
+	ManualCmdValveHeater : BOOL;
+	ManualCmdValveOut1 : BOOL;
+	ManualCmdValveOut2 : BOOL;
+	ManualCmdValveOut3 : BOOL;
+	ManualPosSteam : REAL;
+	ManualPosWater : REAL;
+	ModuleState : ARRAY[0..6] OF BOOL;
+	OldConsumptionInPrepVal : REAL;
+	OldConsumptionOutPrepVal : REAL;
+	OldLevelTankPrepVal : REAL;
+	OldPressureOutPrepVal : REAL;
+	OldTempHeaterCtrlPrepVal : REAL;
+	OldTempHeaterPrepVal : REAL;
+	OldTempOutPrepVal : REAL;
+	OldTempTankPrepVal : REAL;
+	openOutCount : REAL;
+	PID_Heater : MTBasicsPID;
+	Pressure : INT;
+	rectAlarm : ARRAY[0..5] OF BOOL;
+	rectNormal : ARRAY[0..5] OF BOOL;
+	simLevel : REAL;
+	simPosSteamIn : REAL;
+	simPosWaterIn : REAL;
+	simPressure : REAL;
+	simTempHeater : REAL;
+	simTempHeaterCtrl : REAL;
+	simTempPump : REAL;
+	simTempTank : REAL;
+	steamPower : REAL;
+	targetHeaterTemp : REAL;
+	targetPressure : REAL;
+END_VAR
+(*Insert your comment here.*)
+VAR
+	TempColdWaterIn : REAL;
+	totalVolumeIn : REAL;
+	totalVolumeOut : REAL;
+	V1 : BOOL;
+	v1 : BOOL;
+	V2 : BOOL;
+	v2 : BOOL;
+	v3 : BOOL;
+	valveSpeed : REAL;
+	OpMode : USINT;
+	OutValveMode : USINT;
+	ProgState : ARRAY[0..2] OF BOOL;
+	BtnLock : BOOL;
+	ModLock : USINT;
+END_VAR

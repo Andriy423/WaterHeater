@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?AutomationStudio FileVersion="4.9"?>
+<BR.AS.HardwareTopology>
+  <TimeStamps>
+    <TimeStamp LogicalPath="Config1.Hardware.hw" LastWriteTime="11/22/2026 16:36:09" />
+  </TimeStamps>
+  <Modules>
+    <Module Name="X20CP1584" Type="X20CP1584" X="100" Y="100" />
+    <Module Name="X20BM11c" Type="X20BM11" X="250" Y="100" />
+    <Module Name="X20AT4222" Type="X20AT4222" X="250" Y="100" />
+    <Module Name="X20TB12b" Type="X20TB12" X="250" Y="127" />
+    <Module Name="X20BM11d" Type="X20BM11" X="263" Y="100" />
+    <Module Name="X20AI4322" Type="X20AI4322" X="263" Y="100" />
+    <Module Name="X20TB12c" Type="X20TB12" X="263" Y="127" />
+    <Module Name="X20BM11" Type="X20BM11" X="276" Y="100" />
+    <Module Name="X20AI2322" Type="X20AI2322" X="276" Y="100" />
+    <Module Name="X20TB12" Type="X20TB12" X="276" Y="127" />
+    <Module Name="X20BM11b" Type="X20BM11" X="289" Y="100" />
+    <Module Name="X20DIF371" Type="X20DIF371" X="289" Y="100" />
+    <Module Name="X20TB1F" Type="X20TB1F" X="289" Y="127" />
+    <Module Name="X20BM11a" Type="X20BM11" X="302" Y="100" />
+    <Module Name="X20DO6529" Type="X20DO6529" X="302" Y="100" />
+    <Module Name="X20TB12a" Type="X20TB12" X="302" Y="127" />
+    <Module Name="X20BM11e" Type="X20BM11" X="315" Y="100" />
+    <Module Name="X20DO6529a" Type="X20DO6529" X="315" Y="100" />
+    <Module Name="X20TB12d" Type="X20TB12" X="315" Y="127" />
+    <Module Name="X20BM11f" Type="X20BM11" X="328" Y="100" />
+    <Module Name="X20DO6529b" Type="X20DO6529" X="328" Y="100" />
+    <Module Name="X20TB12e" Type="X20TB12" X="328" Y="127" />
+  </Modules>
+  <Links />
+  <InfoElements />
+</BR.AS.HardwareTopology>

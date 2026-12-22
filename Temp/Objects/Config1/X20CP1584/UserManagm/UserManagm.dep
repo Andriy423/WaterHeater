@@ -1,0 +1,6 @@
+$(AS_PROJECT_PATH)/Logical/Libraries/MpUserX/MpUserX.fun
+$(AS_PROJECT_PATH)/Logical/Libraries/MpBase/MpBase.typ
+$(AS_PROJECT_PATH)/Logical/Libraries/MpUserX/MpUserX.typ
+$(AS_PROJECT_PATH)/Logical/Libraries/MpUserX/MpUserXError.typ
+$(AS_PROJECT_PATH)/Logical/UserManagment/Variables.var
+$(AS_PROJECT_PATH)/Logical/Global.var

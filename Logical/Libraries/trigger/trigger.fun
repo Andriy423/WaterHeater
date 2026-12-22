@@ -1,0 +1,14 @@
+
+{REDUND_ERROR} FUNCTION_BLOCK EDGE_TRIG (*TODO: Add your comment here*) (*$GROUP=User,$CAT=User,$GROUPICON=User.png,$CATICON=User.png*)
+	VAR_INPUT
+		CLK : BOOL;
+	END_VAR
+	VAR_OUTPUT
+		Q : BOOL;
+		Rising : BOOL;
+		Falling : BOOL;
+	END_VAR
+	VAR
+		M : BOOL;
+	END_VAR
+END_FUNCTION_BLOCK

@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio FileVersion="4.9"?>
+<Configuration>
+  <Element ID="gAuditTrail" Type="mpaudittrail">
+    <Group ID="Audit">
+      <Group ID="Events">
+        <Property ID="[0]" Value="19" />
+        <Property ID="[1]" Value="16" />
+        <Property ID="[2]" />
+      </Group>
+      <Selector ID="TextSource">
+        <Property ID="OutputFormat" Value="[%[TIME=%c] ][%dpid] [%old]  [%new]" />
+        <Selector ID="Display" Value="Sep">
+          <Property ID="Format" Value="[%dpid] [%old]  [%new]" />
+        </Selector>
+      </Selector>
+      <Group ID="Export">
+        <Property ID="Encrypt" Value="FALSE" />
+      </Group>
+    </Group>
+    <Group ID="Monitor">
+      <Group ID="0">
+        <Property ID="pv" Value="::EmergencyStop" />
+      </Group>
+      <Group ID="1">
+        <Property ID="pv" Value="::ctrlValveOut3.v.OutputOpen.Signal.PrepVal" />
+      </Group>
+      <Group ID="2">
+        <Property ID="pv" Value="::ctrlValveOut3.v.OutputClose.Signal.PrepVal" />
+      </Group>
+      <Group ID="3">
+        <Property ID="pv" Value="::ctrlValveOut2.v.OutputOpen.Signal.PrepVal" />
+      </Group>
+      <Group ID="4">
+        <Property ID="pv" Value="::ctrlValveOut2.v.OutputClose.Signal.PrepVal" />
+      </Group>
+      <Group ID="5">
+        <Property ID="pv" Value="::ctrlValveOut1.v.OutputOpen.Signal.PrepVal" />
+      </Group>
+      <Group ID="6">
+        <Property ID="pv" Value="::ctrlValveOut1.v.OutputClose.Signal.PrepVal" />
+      </Group>
+      <Group ID="7">
+        <Property ID="pv" Value="::ctrlValveHeater.v.OutputOpen.Signal.PrepVal" />
+      </Group>
+      <Group ID="8">
+        <Property ID="pv" Value="::ctrlValveHeater.v.OutputClose.Signal.PrepVal" />
+      </Group>
+      <Group ID="9">
+        <Property ID="pv" Value="::ProgState[0]" />
+      </Group>
+      <Group ID="10">
+        <Property ID="pv" Value="::ProgState[1]" />
+      </Group>
+      <Group ID="11">
+        <Property ID="pv" Value="::ProgState[2]" />
+      </Group>
+    </Group>
+  </Element>
+</Configuration>

@@ -1,0 +1,5 @@
+$(AS_PROJECT_PATH)/Logical/Libraries/Heater/Heater.fun
+$(AS_PROJECT_PATH)/Logical/Libraries/Heater/AValve.typ
+$(AS_PROJECT_PATH)/Logical/Libraries/Heater/Signals.typ
+$(AS_PROJECT_PATH)/Logical/Libraries/Heater/Valve.typ
+$(AS_PROJECT_PATH)/Logical/Libraries/Heater/Motor.typ

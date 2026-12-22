@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio FileVersion="4.9"?>
+<Package SubType="AreaContentsPackage" PackageType="AreaContentsPackage" xmlns="http://br-automation.co.at/AS/Package">
+  <Objects>
+    <Object Type="File">ContentHeader.content</Object>
+    <Object Type="File">ContentMain.content</Object>
+    <Object Type="File">ContentNavigation.content</Object>
+    <Object Type="File">ContentAlarm.content</Object>
+    <Object Type="File">ContentAlarmHistory.content</Object>
+    <Object Type="File">ContentHistory.content</Object>
+    <Object Type="File">ContentSettingsNavigation.content</Object>
+    <Object Type="File">ContentAnalogSettings.content</Object>
+    <Object Type="File">ContentDigitalSettings.content</Object>
+    <Object Type="File">ContentSettings.content</Object>
+  </Objects>
+</Package>

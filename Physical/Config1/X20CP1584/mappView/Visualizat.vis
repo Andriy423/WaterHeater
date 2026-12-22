@@ -1,0 +1,121 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<vdef:Visualization id="vis_0"  xmlns:vdef="http://www.br-automation.com/iat2015/visualizationDefinition/v2">
+  <StartPage pageRefId="page_main" />
+  <Pages>
+    <Page refId="page_main" />
+    <Page refId="page_alarm" />
+    <Page refId="page_alarm_history" />
+    <Page refId="page_history" />
+    <Page refId="page_settings" />
+    <Page refId="page_analog_settings" />
+    <Page refId="page_digital_settings" />
+  </Pages>
+  <Navigations />
+  <BindingsSets>
+    <BindingsSet refId="content_main_binding" />
+    <BindingsSet refId="content_heater_binding" />
+    <BindingsSet refId="content_tank_binding" />
+    <BindingsSet refId="content_avalve_steam_binding" />
+    <BindingsSet refId="content_avalve_water_binding" />
+    <BindingsSet refId="content_valve1_binding" />
+    <BindingsSet refId="content_valve2_binding" />
+    <BindingsSet refId="content_valve3_binding" />
+    <BindingsSet refId="content_valve4_binding" />
+    <BindingsSet refId="content_pump_binding" />
+    <BindingsSet refId="content_settings_binding" />
+    <BindingsSet refId="content_alarm_binding" />
+    <BindingsSet refId="content_header_binding" />
+    <BindingsSet refId="content_alarm_history_binding" />
+    <BindingsSet refId="content_login_binding" />
+    <BindingsSet refId="content_simulation_binding" />
+    <BindingsSet refId="content_history_binding" />
+    <BindingsSet refId="content_2_binding" />
+    <BindingsSet refId="content_analog_settings_binding" />
+    <BindingsSet refId="content_settings_heater_control_binding" />
+    <BindingsSet refId="content_settings_heater_binding" />
+    <BindingsSet refId="content_settings_tank_temp_binding" />
+    <BindingsSet refId="content_settings_tank_level_binding" />
+    <BindingsSet refId="content_settings_in_consumption_binding" />
+    <BindingsSet refId="content_settings_out_consumption_binding" />
+    <BindingsSet refId="content_settings_out_temp_binding" />
+    <BindingsSet refId="content_settings_out_pressure_binding" />
+    <BindingsSet refId="content_settings_avalve_water_binding" />
+    <BindingsSet refId="content_settings_avalve_steam_binding" />
+    <BindingsSet refId="content_digital_settings_binding" />
+  </BindingsSets>
+  <EventBindingsSets>
+    <EventBindingsSet refId="content_main_eventbinding" />
+    <EventBindingsSet refId="content_alarm_eventbinding" />
+    <EventBindingsSet refId="content_header_eventbinding" />
+    <EventBindingsSet refId="content_alarm_history_eventbinding" />
+    <EventBindingsSet refId="content_history_eventbinding" />
+    <EventBindingsSet refId="content_1_eventbinding" />
+    <EventBindingsSet refId="content_analog_settings_eventbinding" />
+  </EventBindingsSets>
+  <Dialogs>
+    <Dialog refId="dialog_heater" />
+    <Dialog refId="dialog_tank" />
+    <Dialog refId="dialog_avalve_steam" />
+    <Dialog refId="dialog_avalve_water" />
+    <Dialog refId="dialog_valve1" />
+    <Dialog refId="dialog_valve2" />
+    <Dialog refId="dialog_valve3" />
+    <Dialog refId="dialog_valve4" />
+    <Dialog refId="dialog_pump" />
+    <Dialog refId="dialog_login" />
+    <Dialog refId="dialog_settings_heater_control" />
+    <Dialog refId="dialog_settings_tank_temp" />
+    <Dialog refId="dialog_settings_tank_level" />
+    <Dialog refId="dialog_settings_out_temp" />
+    <Dialog refId="dialog_settings_out_pressure" />
+    <Dialog refId="dialog_settings_out_consumption" />
+    <Dialog refId="dialog_settings_in_consumption" />
+    <Dialog refId="dialog_settings_heater" />
+    <Dialog refId="dialog_settings_avalve_water" />
+    <Dialog refId="dialog_settings_avalve_steam" />
+  </Dialogs>
+  <Contents>
+    <Content refId="content_main" />
+    <Content refId="content_heater" />
+    <Content refId="content_tank" />
+    <Content refId="content_avalve_steam" />
+    <Content refId="content_avalve_water" />
+    <Content refId="content_valve1" />
+    <Content refId="content_valve2" />
+    <Content refId="content_valve3" />
+    <Content refId="content_valve4" />
+    <Content refId="content_pump" />
+    <Content refId="content_alarm_history" />
+    <Content refId="content_history" />
+    <Content refId="content_login" />
+    <Content refId="content_alarm" />
+    <Content refId="content_settings_navigation" />
+    <Content refId="content_analog_settings" />
+    <Content refId="content_digital_settings" />
+    <Content refId="content_settings" />
+    <Content refId="content_settings_heater_control" />
+    <Content refId="content_settings_heater" />
+    <Content refId="content_settings_tank_temp" />
+    <Content refId="content_settings_tank_level" />
+    <Content refId="content_settings_in_consumption" />
+    <Content refId="content_settings_out_consumption" />
+    <Content refId="content_settings_out_temp" />
+    <Content refId="content_settings_out_pressure" />
+    <Content refId="content_settings_avalve_water" />
+    <Content refId="content_settings_avalve_steam" />
+  </Contents>
+  <SnippetsSets />
+  <VariablesSets />
+  <ExpressionsSets />
+  <Configurations>
+    <Configuration key="activityCount" value="false" />
+    <Gestures>
+      <!--<SystemGesture1 touchPoints="2" />
+		  <SystemGesture2 touchPoints="2" />
+		  <SystemGesture3 touchPoints="2" />-->
+    </Gestures>
+    <VirtualKeyboards>
+      <!--<InputProcessing onKeyDown="true" />-->
+    </VirtualKeyboards>
+  </Configurations>
+</vdef:Visualization>

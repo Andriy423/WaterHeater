@@ -1,0 +1,73 @@
+﻿@import "mixins.scss";
+#content_history_GroupBox1 {
+	@include elemTop(20);
+}
+#content_history_GroupBox1 {
+	@include elemLeft(20);
+}
+#content_history_GroupBox1 {
+	@include elemWidth(1560);
+}
+#content_history_GroupBox1 {
+	@include elemHeight(740);
+}
+#content_history_GroupBox1 {
+		z-index: 0;
+}
+#content_history_AuditList1 {
+	@include elemTop(119);
+}
+#content_history_AuditList1 {
+	@include elemLeft(179);
+}
+#content_history_AuditList1 {
+	@include elemWidth(1160);
+}
+#content_history_AuditList1 {
+	@include elemHeight(440);
+}
+#content_history_AuditList1 {
+		z-index: 0;
+}
+#content_history_AuditListItem1 {
+	@include elemWidth(340);
+}
+#content_history_AuditListItem1 {
+		z-index: 0;
+}
+#content_history_AuditListItem3 {
+	@include elemWidth(360);
+}
+#content_history_AuditListItem3 {
+		z-index: 1;
+}
+#content_history_AuditListItem4 {
+	@include elemWidth(220);
+}
+#content_history_AuditListItem4 {
+		z-index: 2;
+}
+#content_history_AuditListItem6 {
+	@include elemWidth(220);
+}
+#content_history_AuditListItem6 {
+		z-index: 3;
+}
+#content_history_MomentaryPushButton1 {
+	@include elemAutoWidth(100);
+}
+#content_history_MomentaryPushButton1 {
+	@include elemAutoHeight(30);
+}
+#content_history_MomentaryPushButton1 {
+	@include elemTop(219);
+}
+#content_history_MomentaryPushButton1 {
+	@include elemLeft(1379);
+}
+#content_history_MomentaryPushButton1 {
+		z-index: 1;
+}
+#content_history_MomentaryPushButton1 {
+	@include border-radius(5px);
+}

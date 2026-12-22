@@ -1,0 +1,121 @@
+﻿@import "mixins.scss";
+#content_header_DateTimeOutput1 {
+	@include elemTop(0);
+}
+#content_header_DateTimeOutput1 {
+	@include elemLeft(100);
+}
+#content_header_DateTimeOutput1 {
+	@include elemAutoWidth(295);
+}
+#content_header_DateTimeOutput1 {
+	@include elemAutoHeight(70);
+}
+#content_header_DateTimeOutput1 {
+		z-index: 0;
+}
+#content_header_LanguageSelector1 {
+	&.DropDownBoxView{
+	@include elemWidth(100);
+	}
+}
+#content_header_LanguageSelector1 {
+	&.DropDownBoxView{
+	@include elemHeight(30);
+	}
+}
+#content_header_LanguageSelector1 {
+	@include elemTop(20);
+}
+#content_header_LanguageSelector1 {
+	@include elemLeft(1760);
+}
+#content_header_LanguageSelector1 {
+		z-index: 1;
+}
+#content_header_LanguageSelector1 {
+	&.DropDownBoxView{
+	@include border-radius(5px);
+	}
+}
+#content_header_LanguageSelector1 {
+	& > .ItemView{
+	@include border-radius(5px);
+	}
+}
+#content_header_LanguageSelector1_listBoxWrapper {
+	& > .ListView.Container{
+	@include border-radius(5px);
+	}
+}
+#content_header_AlarmLine1 {
+	@include elemTop(5);
+}
+#content_header_AlarmLine1 {
+	@include elemLeft(460);
+}
+#content_header_AlarmLine1 {
+	@include elemWidth(800);
+}
+#content_header_AlarmLine1 {
+	@include elemHeight(50);
+}
+#content_header_AlarmLine1 {
+		z-index: 2;
+}
+#content_header_AlarmLine1 {
+	&.breaseAlarmLine .AlarmLineWrapper > div{
+	@include text-alignment(left);
+	}
+}
+#content_header_AlarmLineItem1 {
+	@include elemWidth(380);
+}
+#content_header_AlarmLineItem1 {
+		z-index: 0;
+}
+#content_header_AlarmLineItem2 {
+	@include elemWidth(320);
+}
+#content_header_AlarmLineItem2 {
+		z-index: 1;
+}
+#content_header_AlarmLineItem3 {
+	@include elemWidth(20);
+}
+#content_header_AlarmLineItem3 {
+		z-index: 2;
+}
+#content_header_Image1 {
+	@include elemTop(15);
+}
+#content_header_Image1 {
+	@include elemLeft(1600);
+}
+#content_header_Image1 {
+	@include elemAutoWidth(45);
+}
+#content_header_Image1 {
+	@include elemAutoHeight(45);
+}
+#content_header_Image1 {
+		z-index: 3;
+}
+#content_header_LoginInfo1 {
+	@include elemTop(20);
+}
+#content_header_LoginInfo1 {
+	@include elemLeft(1500);
+}
+#content_header_LoginInfo1 {
+	@include elemAutoWidth(105);
+}
+#content_header_LoginInfo1 {
+	@include elemAutoHeight(40);
+}
+#content_header_LoginInfo1 {
+		z-index: 4;
+}
+#content_header_LoginInfo1 {
+	@include text-alignment-all('center');
+}

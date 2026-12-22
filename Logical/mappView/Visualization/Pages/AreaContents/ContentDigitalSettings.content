@@ -1,0 +1,243 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="content_digital_settings" height="1800" width="1770" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.GroupBox" id="GroupBox1" top="0" left="0" width="1740" height="60" zIndex="0" alignment="horizontal" backColor="rgba(81, 94, 101, 1)">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.Label" id="Label1" top="9" left="99" width="70" height="40" zIndex="0" text="Назва" textColor="rgba(255, 255, 255, 1)" />
+        <Widget xsi:type="widgets.brease.Label" id="Label3" top="9" left="284" width="91" height="40" zIndex="1" text="PhysValue" textColor="rgba(255, 255, 255, 1)" />
+        <Widget xsi:type="widgets.brease.Label" id="Label8" top="9" left="449" width="91" height="40" zIndex="2" text="LogValue" textColor="rgba(255, 255, 255, 1)" />
+        <Widget xsi:type="widgets.brease.Label" id="Label17" top="9" left="984" width="56" height="40" zIndex="3" text="М.З." textColor="rgba(255, 255, 255, 1)" />
+        <Widget xsi:type="widgets.brease.Label" id="Label9" top="9" left="849" width="66" height="40" zIndex="4" text="Force" textColor="rgba(255, 255, 255, 1)" />
+        <Widget xsi:type="widgets.brease.Label" id="Label10" top="9" left="704" width="91" height="40" zIndex="5" text="PrepValue" textColor="rgba(255, 255, 255, 1)" />
+        <Widget xsi:type="widgets.brease.Label" id="Label11" top="9" left="584" width="76" height="40" zIndex="6" text="Inverse" textColor="rgba(255, 255, 255, 1)" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput1" top="75" left="290" width="85" zIndex="1" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':2,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':2,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput2" top="75" left="450" width="85" zIndex="2" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':1,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':1,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericInput" id="NumericInput2" top="75" left="970" width="85" zIndex="3" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox1" top="70" left="610" width="25" zIndex="4" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox2" top="70" left="870" width="25" zIndex="5" />
+    <Widget xsi:type="widgets.brease.Label" id="Label2" top="70" left="10" width="235" height="40" zIndex="6" text="V1 керування УВІМК" borderWidth="0px 0px 1px 0px" borderStyle="solid" textAlign="center" />
+    <Widget xsi:type="widgets.brease.Label" id="Label4" top="125" left="10" width="235" height="40" zIndex="7" text="V1 керування ВИМК" borderWidth="0px 0px 1px 0px" borderStyle="solid" textAlign="center" />
+    <Widget xsi:type="widgets.brease.Label" id="Label5" top="180" left="10" width="235" height="40" zIndex="8" text="V2 керування УВІМК" borderWidth="0px 0px 1px 0px" borderStyle="solid" textAlign="center" />
+    <Widget xsi:type="widgets.brease.Label" id="Label6" top="235" left="10" width="235" height="40" zIndex="9" text="V2 керування ВИМК" borderWidth="0px 0px 1px 0px" borderStyle="solid" textAlign="center" />
+    <Widget xsi:type="widgets.brease.Label" id="Label7" top="290" left="10" width="235" height="40" zIndex="10" text="V3 керування УВІМК" borderWidth="0px 0px 1px 0px" borderStyle="solid" textAlign="center" />
+    <Widget xsi:type="widgets.brease.Label" id="Label14" top="345" left="10" width="235" height="40" zIndex="11" text="V3 керування ВИМК" borderWidth="0px 0px 1px 0px" borderStyle="solid" textAlign="center" />
+    <Widget xsi:type="widgets.brease.Label" id="Label15" top="400" left="10" width="235" height="40" zIndex="12" text="V4 керування УВІМК" borderWidth="0px 0px 1px 0px" borderStyle="solid" textAlign="center" />
+    <Widget xsi:type="widgets.brease.Label" id="Label16" top="455" left="10" width="235" height="40" zIndex="13" text="V4 керування ВИМК" borderWidth="0px 0px 1px 0px" borderStyle="solid" textAlign="center" />
+    <Widget xsi:type="widgets.brease.Label" id="Label18" top="510" left="10" width="235" height="40" zIndex="14" text="Насос керування УВІМК" borderWidth="0px 0px 1px 0px" borderStyle="solid" textAlign="center" />
+    <Widget xsi:type="widgets.brease.Label" id="Label19" top="565" left="10" width="235" height="40" zIndex="15" text="Насос керування ВИМК" borderWidth="0px 0px 1px 0px" borderStyle="solid" textAlign="center" />
+    <Widget xsi:type="widgets.brease.Label" id="Label20" top="620" left="10" width="235" height="40" zIndex="16" text="Мішалка керування УВІМК" borderWidth="0px 0px 1px 0px" borderStyle="solid" textAlign="center" />
+    <Widget xsi:type="widgets.brease.Label" id="Label21" top="675" left="10" width="235" height="40" zIndex="17" text="Мішалка керування ВИМК" borderWidth="0px 0px 1px 0px" borderStyle="solid" textAlign="center" />
+    <Widget xsi:type="widgets.brease.GroupBox" id="GroupBox2" top="730" left="0" width="1740" height="60" zIndex="18" alignment="horizontal" backColor="rgba(81, 94, 101, 1)">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.Label" id="Label22" top="9" left="89" width="70" height="40" zIndex="0" text="Назва" textColor="rgba(255, 255, 255, 1)" />
+        <Widget xsi:type="widgets.brease.Label" id="Label23" top="9" left="289" width="91" height="40" zIndex="1" text="PhysValue" textColor="rgba(255, 255, 255, 1)" />
+        <Widget xsi:type="widgets.brease.Label" id="Label24" top="9" left="449" width="91" height="40" zIndex="2" text="LogValue" textColor="rgba(255, 255, 255, 1)" />
+        <Widget xsi:type="widgets.brease.Label" id="Label25" top="9" left="999" width="56" height="40" zIndex="3" text="М.З." textColor="rgba(255, 255, 255, 1)" />
+        <Widget xsi:type="widgets.brease.Label" id="Label26" top="9" left="864" width="66" height="40" zIndex="4" text="Force" textColor="rgba(255, 255, 255, 1)" />
+        <Widget xsi:type="widgets.brease.Label" id="Label27" top="9" left="719" width="91" height="40" zIndex="5" text="PrepValue" textColor="rgba(255, 255, 255, 1)" />
+        <Widget xsi:type="widgets.brease.Label" id="Label28" top="9" left="589" width="76" height="40" zIndex="6" text="Inverse" textColor="rgba(255, 255, 255, 1)" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.Label" id="Label31" top="800" left="10" width="235" height="40" zIndex="19" text="ВМ1 керування БІЛЬШЕ" borderWidth="0px 0px 1px 0px" borderStyle="solid" textAlign="center" />
+    <Widget xsi:type="widgets.brease.Label" id="Label32" top="855" left="10" width="235" height="40" zIndex="20" text="ВМ1 керування МЕНШЕ" borderWidth="0px 0px 1px 0px" borderStyle="solid" textAlign="center" />
+    <Widget xsi:type="widgets.brease.Label" id="Label33" top="910" left="10" width="235" height="40" zIndex="21" text="ВМ2 керування БІЛЬШЕ" borderWidth="0px 0px 1px 0px" borderStyle="solid" textAlign="center" />
+    <Widget xsi:type="widgets.brease.Label" id="Label34" top="965" left="10" width="235" height="40" zIndex="22" text="ВМ2 керування МЕНШЕ" borderWidth="0px 0px 1px 0px" borderStyle="solid" textAlign="center" />
+    <Widget xsi:type="widgets.brease.Label" id="Label35" top="1020" left="10" width="235" height="40" zIndex="23" text="V1 сигналізація УВІМК" borderWidth="0px 0px 1px 0px" borderStyle="solid" textAlign="center" />
+    <Widget xsi:type="widgets.brease.Label" id="Label36" top="1075" left="10" width="235" height="40" zIndex="24" text="V1 сигналізація ВИМК" borderWidth="0px 0px 1px 0px" borderStyle="solid" textAlign="center" />
+    <Widget xsi:type="widgets.brease.Label" id="Label37" top="1130" left="10" width="235" height="40" zIndex="25" text="V2 сигналізація УВІМК" borderWidth="0px 0px 1px 0px" borderStyle="solid" textAlign="center" />
+    <Widget xsi:type="widgets.brease.Label" id="Label38" top="1185" left="10" width="235" height="40" zIndex="26" text="V2 сигналізація ВИМК" borderWidth="0px 0px 1px 0px" borderStyle="solid" textAlign="center" />
+    <Widget xsi:type="widgets.brease.Label" id="Label39" top="1240" left="10" width="235" height="40" zIndex="27" text="V3 сигналізація УВІМК" borderWidth="0px 0px 1px 0px" borderStyle="solid" textAlign="center" />
+    <Widget xsi:type="widgets.brease.Label" id="Label40" top="1295" left="10" width="235" height="40" zIndex="28" text="V3 сигналізація ВИМК" borderWidth="0px 0px 1px 0px" borderStyle="solid" textAlign="center" />
+    <Widget xsi:type="widgets.brease.Label" id="Label41" top="1350" left="10" width="235" height="40" zIndex="29" text="V4 сигналізація УВІМК" borderWidth="0px 0px 1px 0px" borderStyle="solid" textAlign="center" />
+    <Widget xsi:type="widgets.brease.Label" id="Label42" top="1405" left="10" width="235" height="40" zIndex="30" text="V4 сигналізація ВИМК" borderWidth="0px 0px 1px 0px" borderStyle="solid" textAlign="center" />
+    <Widget xsi:type="widgets.brease.GroupBox" id="GroupBox3" top="1460" left="0" width="1740" height="60" zIndex="31" alignment="horizontal" backColor="rgba(81, 94, 101, 1)">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.Label" id="Label43" top="9" left="89" width="70" height="40" zIndex="0" text="Назва" textColor="rgba(255, 255, 255, 1)" />
+        <Widget xsi:type="widgets.brease.Label" id="Label44" top="9" left="289" width="91" height="40" zIndex="1" text="PhysValue" textColor="rgba(255, 255, 255, 1)" />
+        <Widget xsi:type="widgets.brease.Label" id="Label45" top="9" left="449" width="91" height="40" zIndex="2" text="LogValue" textColor="rgba(255, 255, 255, 1)" />
+        <Widget xsi:type="widgets.brease.Label" id="Label46" top="9" left="999" width="56" height="40" zIndex="3" text="М.З." textColor="rgba(255, 255, 255, 1)" />
+        <Widget xsi:type="widgets.brease.Label" id="Label47" top="9" left="864" width="66" height="40" zIndex="4" text="Force" textColor="rgba(255, 255, 255, 1)" />
+        <Widget xsi:type="widgets.brease.Label" id="Label48" top="9" left="719" width="91" height="40" zIndex="5" text="PrepValue" textColor="rgba(255, 255, 255, 1)" />
+        <Widget xsi:type="widgets.brease.Label" id="Label49" top="9" left="589" width="76" height="40" zIndex="6" text="Inverse" textColor="rgba(255, 255, 255, 1)" />
+        <Widget xsi:type="widgets.brease.Label" id="Label50" top="9" left="1144" width="36" height="40" zIndex="7" text="H" textColor="rgba(255, 255, 255, 1)" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.Label" id="Label52" top="1530" left="10" width="235" height="40" zIndex="32" text="Насос сигналізація УВІМК" borderWidth="0px 0px 1px 0px" borderStyle="solid" textAlign="center" />
+    <Widget xsi:type="widgets.brease.Label" id="Label53" top="1585" left="10" width="235" height="40" zIndex="33" text="Насос сигналізація ВИМК" borderWidth="0px 0px 1px 0px" borderStyle="solid" textAlign="center" />
+    <Widget xsi:type="widgets.brease.Label" id="Label54" top="1640" left="10" width="235" height="40" zIndex="34" text="Мішалка сигналізація УВІМК" borderWidth="0px 0px 1px 0px" borderStyle="solid" textAlign="center" />
+    <Widget xsi:type="widgets.brease.Label" id="Label55" top="1695" left="10" width="235" height="40" zIndex="35" text="Мішалка сигналізація ВИМК" borderWidth="0px 0px 1px 0px" borderStyle="solid" textAlign="center" />
+    <Widget xsi:type="widgets.brease.Label" id="Label56" top="1750" left="10" width="235" height="40" zIndex="36" text="Верхній рівень у баку сигналізація" borderWidth="0px 0px 1px 0px" borderStyle="solid" textAlign="center" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput3" top="130" left="290" width="85" zIndex="37" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':2,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':2,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput4" top="130" left="450" width="85" zIndex="38" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':1,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':1,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericInput" id="NumericInput6" top="130" left="970" width="85" zIndex="39" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox3" top="125" left="610" width="25" zIndex="40" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox4" top="125" left="870" width="25" zIndex="41" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput5" top="185" left="290" width="85" zIndex="42" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':2,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':2,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput6" top="185" left="450" width="85" zIndex="43" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':1,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':1,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericInput" id="NumericInput10" top="185" left="970" width="85" zIndex="44" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox5" top="180" left="610" width="25" zIndex="45" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox6" top="180" left="870" width="25" zIndex="46" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput7" top="240" left="290" width="85" zIndex="47" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':2,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':2,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput8" top="240" left="450" width="85" zIndex="48" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':1,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':1,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericInput" id="NumericInput14" top="240" left="970" width="85" zIndex="49" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox7" top="235" left="610" width="25" zIndex="50" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox8" top="235" left="870" width="25" zIndex="51" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput9" top="295" left="290" width="85" zIndex="52" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':2,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':2,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput10" top="295" left="450" width="85" zIndex="53" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':1,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':1,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericInput" id="NumericInput18" top="295" left="970" width="85" zIndex="54" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox9" top="290" left="610" width="25" zIndex="55" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox10" top="290" left="870" width="25" zIndex="56" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput11" top="350" left="290" width="85" zIndex="57" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':2,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':2,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput12" top="350" left="450" width="85" zIndex="58" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':1,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':1,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericInput" id="NumericInput22" top="350" left="970" width="85" zIndex="59" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox11" top="345" left="610" width="25" zIndex="60" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox12" top="345" left="870" width="25" zIndex="61" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput13" top="405" left="290" width="85" zIndex="62" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':2,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':2,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput14" top="405" left="450" width="85" zIndex="63" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':1,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':1,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericInput" id="NumericInput26" top="405" left="970" width="85" zIndex="64" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox13" top="400" left="610" width="25" zIndex="65" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox14" top="400" left="870" width="25" zIndex="66" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput15" top="460" left="290" width="85" zIndex="67" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':2,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':2,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput16" top="460" left="450" width="85" zIndex="68" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':1,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':1,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericInput" id="NumericInput30" top="460" left="970" width="85" zIndex="69" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox15" top="455" left="610" width="25" zIndex="70" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox16" top="455" left="870" width="25" zIndex="71" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput17" top="515" left="290" width="85" zIndex="72" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':2,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':2,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput18" top="515" left="450" width="85" zIndex="73" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':1,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':1,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericInput" id="NumericInput34" top="515" left="970" width="85" zIndex="74" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox17" top="510" left="610" width="25" zIndex="75" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox18" top="510" left="870" width="25" zIndex="76" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput19" top="570" left="290" width="85" zIndex="77" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':2,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':2,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput20" top="570" left="450" width="85" zIndex="78" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':1,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':1,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericInput" id="NumericInput38" top="570" left="970" width="85" zIndex="79" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox19" top="565" left="610" width="25" zIndex="80" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox20" top="565" left="870" width="25" zIndex="81" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput21" top="625" left="290" width="85" zIndex="82" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':2,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':2,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput22" top="625" left="450" width="85" zIndex="83" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':1,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':1,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericInput" id="NumericInput42" top="625" left="970" width="85" zIndex="84" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox21" top="620" left="610" width="25" zIndex="85" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox22" top="620" left="870" width="25" zIndex="86" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput23" top="680" left="290" width="85" zIndex="87" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':2,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':2,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput24" top="680" left="450" width="85" zIndex="88" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':1,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':1,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericInput" id="NumericInput46" top="680" left="970" width="85" zIndex="89" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox23" top="675" left="610" width="25" zIndex="90" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox24" top="675" left="870" width="25" zIndex="91" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput25" top="805" left="290" width="85" zIndex="92" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':2,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':2,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput26" top="805" left="450" width="85" zIndex="93" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':1,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':1,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericInput" id="NumericInput50" top="805" left="970" width="85" zIndex="94" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox25" top="800" left="610" width="25" zIndex="95" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox26" top="800" left="870" width="25" zIndex="96" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput27" top="860" left="290" width="85" zIndex="97" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':2,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':2,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput28" top="860" left="450" width="85" zIndex="98" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':1,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':1,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericInput" id="NumericInput54" top="860" left="970" width="85" zIndex="99" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox27" top="855" left="610" width="25" zIndex="100" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox28" top="855" left="870" width="25" zIndex="101" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput29" top="915" left="290" width="85" zIndex="102" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':2,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':2,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput30" top="915" left="450" width="85" zIndex="103" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':1,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':1,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericInput" id="NumericInput58" top="915" left="970" width="85" zIndex="104" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox29" top="910" left="610" width="25" zIndex="105" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox30" top="910" left="870" width="25" zIndex="106" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput31" top="970" left="290" width="85" zIndex="107" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':2,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':2,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput32" top="970" left="450" width="85" zIndex="108" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':1,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':1,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericInput" id="NumericInput62" top="970" left="970" width="85" zIndex="109" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox31" top="965" left="610" width="25" zIndex="110" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox32" top="965" left="870" width="25" zIndex="111" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput33" top="1025" left="290" width="85" zIndex="112" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':2,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':2,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput34" top="1025" left="450" width="85" zIndex="113" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':1,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':1,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericInput" id="NumericInput66" top="1025" left="970" width="85" zIndex="114" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox33" top="1020" left="610" width="25" zIndex="115" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox34" top="1020" left="870" width="25" zIndex="116" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput35" top="1080" left="290" width="85" zIndex="117" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':2,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':2,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput36" top="1080" left="450" width="85" zIndex="118" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':1,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':1,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericInput" id="NumericInput70" top="1080" left="970" width="85" zIndex="119" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox35" top="1075" left="610" width="25" zIndex="120" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox36" top="1075" left="870" width="25" zIndex="121" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput37" top="1135" left="290" width="85" zIndex="122" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':2,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':2,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput38" top="1135" left="450" width="85" zIndex="123" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':1,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':1,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericInput" id="NumericInput74" top="1135" left="970" width="85" zIndex="124" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox37" top="1130" left="610" width="25" zIndex="125" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox38" top="1130" left="870" width="25" zIndex="126" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput39" top="1190" left="290" width="85" zIndex="127" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':2,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':2,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput40" top="1190" left="450" width="85" zIndex="128" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':1,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':1,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericInput" id="NumericInput78" top="1190" left="970" width="85" zIndex="129" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox39" top="1185" left="610" width="25" zIndex="130" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox40" top="1185" left="870" width="25" zIndex="131" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput41" top="1245" left="290" width="85" zIndex="132" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':2,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':2,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput42" top="1245" left="450" width="85" zIndex="133" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':1,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':1,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericInput" id="NumericInput82" top="1245" left="970" width="85" zIndex="134" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox41" top="1240" left="610" width="25" zIndex="135" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox42" top="1240" left="870" width="25" zIndex="136" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput43" top="1300" left="290" width="85" zIndex="137" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':2,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':2,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput44" top="1300" left="450" width="85" zIndex="138" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':1,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':1,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericInput" id="NumericInput86" top="1300" left="970" width="85" zIndex="139" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox43" top="1295" left="610" width="25" zIndex="140" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox44" top="1295" left="870" width="25" zIndex="141" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput45" top="1355" left="290" width="85" zIndex="142" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':2,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':2,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput46" top="1355" left="450" width="85" zIndex="143" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':1,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':1,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericInput" id="NumericInput90" top="1355" left="970" width="85" zIndex="144" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox45" top="1350" left="610" width="25" zIndex="145" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox46" top="1350" left="870" width="25" zIndex="146" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput47" top="1410" left="290" width="85" zIndex="147" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':2,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':2,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput48" top="1410" left="450" width="85" zIndex="148" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':1,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':1,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericInput" id="NumericInput94" top="1410" left="970" width="85" zIndex="149" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox47" top="1405" left="610" width="25" zIndex="150" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox48" top="1405" left="870" width="25" zIndex="151" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput49" top="1535" left="290" width="85" zIndex="152" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':2,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':2,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput50" top="1535" left="450" width="85" zIndex="153" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':1,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':1,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericInput" id="NumericInput98" top="1535" left="970" width="85" zIndex="154" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox49" top="1530" left="610" width="25" zIndex="155" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox50" top="1530" left="870" width="25" zIndex="156" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput51" top="1590" left="290" width="85" zIndex="157" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':2,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':2,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput52" top="1590" left="450" width="85" zIndex="158" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':1,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':1,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericInput" id="NumericInput102" top="1590" left="970" width="85" zIndex="159" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox51" top="1585" left="610" width="25" zIndex="160" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox52" top="1585" left="870" width="25" zIndex="161" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput53" top="1645" left="290" width="85" zIndex="162" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':2,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':2,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput54" top="1645" left="450" width="85" zIndex="163" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':1,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':1,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericInput" id="NumericInput106" top="1645" left="970" width="85" zIndex="164" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox53" top="1640" left="610" width="25" zIndex="165" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox54" top="1640" left="870" width="25" zIndex="166" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput55" top="1700" left="290" width="85" zIndex="167" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':2,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':2,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput56" top="1700" left="450" width="85" zIndex="168" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':1,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':1,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericInput" id="NumericInput110" top="1700" left="970" width="85" zIndex="169" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox55" top="1695" left="610" width="25" zIndex="170" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox56" top="1695" left="870" width="25" zIndex="171" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput57" top="1755" left="290" width="85" zIndex="172" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':2,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':2,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput58" top="1755" left="450" width="85" zIndex="173" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':1,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':1,'minimumIntegerDigits':1}}" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.NumericInput" id="NumericInput114" top="1755" left="970" width="85" zIndex="174" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox57" top="1750" left="610" width="25" zIndex="175" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox58" top="1750" left="870" width="25" zIndex="176" />
+    <Widget xsi:type="widgets.brease.NumericInput" id="NumericInput116" top="1755" left="1130" width="85" zIndex="177" fontSize="15px" />
+    <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton1" top="75" left="705" width="85" zIndex="178" mouseDownText="1" text="0" fontSize="15px" checkedBackColor="rgba(128, 255, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton2" top="130" left="705" width="85" zIndex="179" mouseDownText="1" text="0" fontSize="15px" checkedBackColor="rgba(128, 255, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton3" top="185" left="705" width="85" zIndex="180" mouseDownText="1" text="0" fontSize="15px" checkedBackColor="rgba(128, 255, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton4" top="240" left="705" width="85" zIndex="181" mouseDownText="1" text="0" fontSize="15px" checkedBackColor="rgba(128, 255, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton5" top="295" left="705" width="85" zIndex="182" mouseDownText="1" text="0" fontSize="15px" checkedBackColor="rgba(128, 255, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton6" top="350" left="705" width="85" zIndex="183" mouseDownText="1" text="0" fontSize="15px" checkedBackColor="rgba(128, 255, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton7" top="405" left="705" width="85" zIndex="184" mouseDownText="1" text="0" fontSize="15px" checkedBackColor="rgba(128, 255, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton8" top="460" left="705" width="85" zIndex="185" mouseDownText="1" text="0" fontSize="15px" checkedBackColor="rgba(128, 255, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton9" top="515" left="705" width="85" zIndex="186" mouseDownText="1" text="0" fontSize="15px" checkedBackColor="rgba(128, 255, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton10" top="570" left="705" width="85" zIndex="187" mouseDownText="1" text="0" fontSize="15px" checkedBackColor="rgba(128, 255, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton11" top="625" left="705" width="85" zIndex="188" mouseDownText="1" text="0" fontSize="15px" checkedBackColor="rgba(128, 255, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton12" top="680" left="705" width="85" zIndex="189" mouseDownText="1" text="0" fontSize="15px" checkedBackColor="rgba(128, 255, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton13" top="805" left="705" width="85" zIndex="190" mouseDownText="1" text="0" fontSize="15px" checkedBackColor="rgba(128, 255, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton14" top="860" left="705" width="85" zIndex="191" mouseDownText="1" text="0" fontSize="15px" checkedBackColor="rgba(128, 255, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton15" top="915" left="705" width="85" zIndex="192" mouseDownText="1" text="0" fontSize="15px" checkedBackColor="rgba(128, 255, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton16" top="970" left="705" width="85" zIndex="193" mouseDownText="1" text="0" fontSize="15px" checkedBackColor="rgba(128, 255, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton17" top="1025" left="705" width="85" zIndex="194" mouseDownText="1" text="0" fontSize="15px" checkedBackColor="rgba(128, 255, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton18" top="1080" left="705" width="85" zIndex="195" mouseDownText="1" text="0" fontSize="15px" checkedBackColor="rgba(128, 255, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton19" top="1135" left="705" width="85" zIndex="196" mouseDownText="1" text="0" fontSize="15px" checkedBackColor="rgba(128, 255, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton20" top="1190" left="705" width="85" zIndex="197" mouseDownText="1" text="0" fontSize="15px" checkedBackColor="rgba(128, 255, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton21" top="1245" left="705" width="85" zIndex="198" mouseDownText="1" text="0" fontSize="15px" checkedBackColor="rgba(128, 255, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton22" top="1300" left="705" width="85" zIndex="199" mouseDownText="1" text="0" fontSize="15px" checkedBackColor="rgba(128, 255, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton23" top="1355" left="705" width="85" zIndex="200" mouseDownText="1" text="0" fontSize="15px" checkedBackColor="rgba(128, 255, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton24" top="1410" left="705" width="85" zIndex="201" mouseDownText="1" text="0" fontSize="15px" checkedBackColor="rgba(128, 255, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton25" top="1535" left="705" width="85" zIndex="202" mouseDownText="1" text="0" fontSize="15px" checkedBackColor="rgba(128, 255, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton26" top="1590" left="705" width="85" zIndex="203" mouseDownText="1" text="0" fontSize="15px" checkedBackColor="rgba(128, 255, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton27" top="1645" left="705" width="85" zIndex="204" mouseDownText="1" text="0" fontSize="15px" checkedBackColor="rgba(128, 255, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton28" top="1700" left="705" width="85" zIndex="205" mouseDownText="1" text="0" fontSize="15px" checkedBackColor="rgba(128, 255, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton29" top="1755" left="705" width="85" zIndex="206" mouseDownText="1" text="0" fontSize="15px" checkedBackColor="rgba(128, 255, 128, 1)" />
+  </Widgets>
+</Content>

@@ -1,0 +1,6 @@
+$(AS_PROJECT_PATH)/Logical/Libraries/MpAudit/MpAudit.fun
+$(AS_PROJECT_PATH)/Logical/Libraries/MpBase/MpBase.typ
+$(AS_PROJECT_PATH)/Logical/Libraries/MpAudit/MpAuditError.typ
+$(AS_PROJECT_PATH)/Logical/Libraries/MpAudit/MpAudit.typ
+$(AS_PROJECT_PATH)/Logical/Audit/Variables.var
+$(AS_PROJECT_PATH)/Physical/Config1/X20CP1584/mappServices/Config.mpaudittrail

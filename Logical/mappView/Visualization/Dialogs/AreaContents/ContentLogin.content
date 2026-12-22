@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="content_login" height="300" width="400" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.TextInput" id="UserName" top="80" left="100" width="210" zIndex="0" placeholder="$IAT/userName" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton1" top="180" left="210" zIndex="1" text="$IAT/logIn" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton1" top="180" left="100" zIndex="2" text="$IAT/logOut" />
+    <Widget xsi:type="widgets.brease.Password" id="Password" top="125" left="100" width="210" zIndex="3" placeholder="*****" />
+  </Widgets>
+</Content>

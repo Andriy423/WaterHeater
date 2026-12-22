@@ -1,0 +1,119 @@
+#content_alarm_history_GroupBox1 {
+  top: 20px;
+  position: absolute;
+}
+
+#content_alarm_history_GroupBox1 {
+  left: 20px;
+  position: absolute;
+}
+
+#content_alarm_history_GroupBox1 {
+  width: 1560px;
+}
+
+#content_alarm_history_GroupBox1 {
+  height: 740px;
+}
+
+#content_alarm_history_GroupBox1 {
+  z-index: 0;
+}
+
+#content_alarm_history_AlarmHistory1 {
+  top: 47px;
+  position: absolute;
+}
+
+#content_alarm_history_AlarmHistory1 {
+  left: 120px;
+  position: absolute;
+}
+
+#content_alarm_history_AlarmHistory1 {
+  width: 1300px;
+}
+
+#content_alarm_history_AlarmHistory1 {
+  height: 570px;
+}
+
+#content_alarm_history_AlarmHistory1 {
+  z-index: 0;
+}
+
+#content_alarm_history_AlarmHistoryItem1 {
+  width: 300px;
+}
+
+#content_alarm_history_AlarmHistoryItem1 {
+  z-index: 0;
+}
+
+#content_alarm_history_AlarmHistoryItem2 {
+  width: 300px;
+}
+
+#content_alarm_history_AlarmHistoryItem2 {
+  z-index: 1;
+}
+
+#content_alarm_history_AlarmHistoryItem3 {
+  width: 300px;
+}
+
+#content_alarm_history_AlarmHistoryItem3 {
+  z-index: 2;
+}
+
+#content_alarm_history_NavigationButton1 {
+  height: 30px;
+}
+
+#content_alarm_history_NavigationButton1 {
+  top: 300px;
+  position: absolute;
+}
+
+#content_alarm_history_NavigationButton1 {
+  left: 1259px;
+  position: absolute;
+}
+
+#content_alarm_history_NavigationButton1 {
+  width: 121px;
+}
+
+#content_alarm_history_NavigationButton1 {
+  z-index: 1;
+}
+
+#content_alarm_history_NavigationButton1 {
+  border-radius: 5px;
+}
+
+#content_alarm_history_Button1 {
+  height: 30px;
+}
+
+#content_alarm_history_Button1 {
+  top: 400px;
+  position: absolute;
+}
+
+#content_alarm_history_Button1 {
+  left: 1259px;
+  position: absolute;
+}
+
+#content_alarm_history_Button1 {
+  width: 121px;
+}
+
+#content_alarm_history_Button1 {
+  z-index: 2;
+}
+
+#content_alarm_history_Button1 {
+  border-radius: 5px;
+}

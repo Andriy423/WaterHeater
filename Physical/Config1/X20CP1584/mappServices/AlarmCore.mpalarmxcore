@@ -1,0 +1,227 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio FileVersion="4.9"?>
+<Configuration>
+  <Element ID="gAlarmXCore" Type="mpalarmxcore">
+    <Group ID="mapp.AlarmX.Core">
+      <Group ID="BySeverity">
+        <Group ID="[0]">
+          <Property ID="Severity" Value="1" />
+          <Selector ID="[0]" Value="Reaction" />
+        </Group>
+      </Group>
+      <Group ID="Default">
+        <Selector ID="[0]" Value="Reaction" />
+      </Group>
+    </Group>
+    <Group ID="mapp.AlarmX.Core.Configuration">
+      <Group ID="[0]">
+        <Property ID="Name" Value="Alarm HeaterTemp" />
+        <Property ID="Message" Value="{$IAT/alarmTempHeater}" />
+        <Property ID="Code" Value="6666" />
+        <Selector ID="Behavior" Value="LevelMonitoring">
+          <Group ID="Monitoring">
+            <Property ID="MonitoredPV" Value="::Heater.Temp.Signal.LogVal" />
+            <Selector ID="LowLimitEnable" Value="Dynamic">
+              <Property ID="LimitPV" Value="::Heater.Temp.Config.L" />
+              <Property ID="LimitText" Value="Low temperature" />
+              <Selector ID="LowLowLimitEnable" Value="Dynamic">
+                <Property ID="LimitPV" Value="::Heater.Temp.Config.LL" />
+                <Property ID="LimitText" Value="Very low temperature" />
+              </Selector>
+            </Selector>
+            <Selector ID="HighLimitEnable" Value="Dynamic">
+              <Property ID="LimitPV" Value="::Heater.Temp.Config.H" />
+              <Property ID="LimitText" Value="High temperature" />
+              <Selector ID="HighHighLimitEnable" Value="Dynamic">
+                <Property ID="LimitPV" Value="::Heater.Temp.Config.HH" />
+                <Property ID="LimitText" Value="Very high temperature" />
+              </Selector>
+            </Selector>
+          </Group>
+        </Selector>
+      </Group>
+      <Group ID="[1]">
+        <Property ID="Name" Value="Alarm TankTemp" />
+        <Property ID="Message" Value="{$IAT/alarmTempTank}" />
+        <Property ID="Code" Value="6555" />
+        <Selector ID="Behavior" Value="LevelMonitoring">
+          <Group ID="Monitoring">
+            <Property ID="MonitoredPV" Value="::Tank.Temp.Signal.LogVal" />
+            <Selector ID="LowLimitEnable" Value="Dynamic">
+              <Property ID="LimitPV" Value="::Tank.Temp.Config.L" />
+              <Property ID="LimitText" Value="Low temperature" />
+              <Selector ID="LowLowLimitEnable" Value="Dynamic">
+                <Property ID="LimitPV" Value="::Tank.Temp.Config.LL" />
+                <Property ID="LimitText" Value="Very low temperature" />
+              </Selector>
+            </Selector>
+            <Selector ID="HighLimitEnable" Value="Dynamic">
+              <Property ID="LimitPV" Value="::TempTank.Config.H" />
+              <Property ID="LimitText" Value="High temperature" />
+              <Selector ID="HighHighLimitEnable" Value="Dynamic">
+                <Property ID="LimitPV" Value="::Tank.Temp.Config.HH" />
+                <Property ID="LimitText" Value="Very high temperature" />
+              </Selector>
+            </Selector>
+          </Group>
+        </Selector>
+      </Group>
+      <Group ID="[2]">
+        <Property ID="Name" Value="Alarm OutTemp" />
+        <Property ID="Message" Value="{$IAT/alarmTempOut}" />
+        <Property ID="Code" Value="6444" />
+        <Selector ID="Behavior" Value="LevelMonitoring">
+          <Group ID="Monitoring">
+            <Property ID="MonitoredPV" Value="::Pump.TempOut.Signal.LogVal" />
+            <Selector ID="LowLimitEnable" Value="Dynamic">
+              <Property ID="LimitPV" Value="::Pump.TempOut.Config.L" />
+              <Property ID="LimitText" Value="Low temperature" />
+              <Selector ID="LowLowLimitEnable" Value="Dynamic">
+                <Property ID="LimitPV" Value="::Pump.TempOut.Config.LL" />
+                <Property ID="LimitText" Value="Very low temperature" />
+              </Selector>
+            </Selector>
+            <Selector ID="HighLimitEnable" Value="Dynamic">
+              <Property ID="LimitPV" Value="::Pump.TempOut.Config.H" />
+              <Property ID="LimitText" Value="High temperature" />
+              <Selector ID="HighHighLimitEnable" Value="Dynamic">
+                <Property ID="LimitPV" Value="::Pump.TempOut.Config.HH" />
+                <Property ID="LimitText" Value="Very high temperature" />
+              </Selector>
+            </Selector>
+          </Group>
+        </Selector>
+      </Group>
+      <Group ID="[3]">
+        <Property ID="Name" Value="Alarm TankLevel" />
+        <Property ID="Message" Value="{$IAT/alarmLevelTank}" />
+        <Property ID="Code" Value="6333" />
+        <Selector ID="Behavior" Value="LevelMonitoring">
+          <Group ID="Monitoring">
+            <Property ID="MonitoredPV" Value="::Tank.Level.Signal.LogVal" />
+            <Selector ID="LowLimitEnable" Value="Dynamic">
+              <Property ID="LimitPV" Value="::Tank.Level.Config.L" />
+              <Selector ID="LowLowLimitEnable" Value="Dynamic">
+                <Property ID="LimitPV" Value="::Tank.Level.Config.LL" />
+                <Property ID="LimitText" Value="Very low" />
+              </Selector>
+            </Selector>
+            <Selector ID="HighLimitEnable" Value="Dynamic">
+              <Property ID="LimitPV" Value="::Tank.Level.Config.H" />
+              <Selector ID="HighHighLimitEnable" Value="Dynamic">
+                <Property ID="LimitPV" Value="::Tank.Level.Config.HH" />
+                <Property ID="LimitText" Value="Very high" />
+              </Selector>
+            </Selector>
+          </Group>
+        </Selector>
+      </Group>
+      <Group ID="[4]">
+        <Property ID="Name" Value="Alarm OutPressure" />
+        <Property ID="Message" Value="{$IAT/alarmPressure}" />
+        <Property ID="Code" Value="6222" />
+        <Selector ID="Behavior" Value="LevelMonitoring">
+          <Group ID="Monitoring">
+            <Property ID="MonitoredPV" Value="::Pump.PressureOut.Signal.LogVal" />
+            <Selector ID="LowLimitEnable" Value="Dynamic">
+              <Property ID="LimitPV" Value="::Pump.PressureOut.Config.L" />
+              <Selector ID="LowLowLimitEnable" Value="Dynamic">
+                <Property ID="LimitPV" Value="::Pump.PressureOut.Config.LL" />
+                <Property ID="LimitText" Value="Very low" />
+              </Selector>
+            </Selector>
+            <Selector ID="HighLimitEnable" Value="Dynamic">
+              <Property ID="LimitPV" Value="::Pump.PressureOut.Config.H" />
+              <Selector ID="HighHighLimitEnable" Value="Dynamic">
+                <Property ID="LimitPV" Value="::Pump.PressureOut.Config.HH" />
+                <Property ID="LimitText" Value="Very high" />
+              </Selector>
+            </Selector>
+          </Group>
+        </Selector>
+      </Group>
+      <Group ID="[5]">
+        <Property ID="Name" Value="Alarm HighTankLevel" />
+        <Property ID="Message" Value="{$IAT/alarmHighLevel}" />
+        <Property ID="Code" Value="6111" />
+        <Selector ID="Behavior" Value="LevelMonitoring">
+          <Group ID="Monitoring">
+            <Property ID="MonitoredPV" Value="::Tank.Level.Signal.LogVal" />
+            <Selector ID="HighLimitEnable" Value="Dynamic">
+              <Property ID="LimitPV" Value="::MaxLevelAlarmLimit" />
+            </Selector>
+          </Group>
+        </Selector>
+      </Group>
+      <Group ID="[6]">
+        <Property ID="Name" Value="Alarm HighTankLevel(test)" />
+        <Property ID="Message" Value="{$IAT/}" />
+        <Selector ID="Behavior" Value="DiscreteValueMonitoring" />
+      </Group>
+      <Group ID="[7]">
+        <Property ID="Name" Value="Alarm InConsumption" />
+        <Property ID="Message" Value="{$IAT/alarmConsIn}" />
+        <Selector ID="Behavior" Value="LevelMonitoring">
+          <Group ID="Monitoring">
+            <Property ID="MonitoredPV" Value="::Heater.ConsumptionIn.Signal.LogVal" />
+            <Selector ID="LowLimitEnable" Value="Dynamic">
+              <Property ID="LimitPV" Value="::Heater.ConsumptionIn.Config.L" />
+              <Selector ID="LowLowLimitEnable" Value="Dynamic">
+                <Property ID="LimitPV" Value="::Heater.ConsumptionIn.Config.LL" />
+                <Property ID="LimitText" Value="Very low" />
+              </Selector>
+            </Selector>
+            <Selector ID="HighLimitEnable" Value="Dynamic">
+              <Property ID="LimitPV" Value="::Heater.ConsumptionIn.Config.H" />
+              <Selector ID="HighHighLimitEnable" Value="Dynamic">
+                <Property ID="LimitPV" Value="::Heater.ConsumptionIn.Config.HH" />
+                <Property ID="LimitText" Value="Very high" />
+              </Selector>
+            </Selector>
+          </Group>
+        </Selector>
+      </Group>
+      <Group ID="[8]">
+        <Property ID="Name" Value="Alarm OutConsumption" />
+        <Property ID="Message" Value="{$IAT/alarmConsOut}" />
+        <Selector ID="Behavior" Value="LevelMonitoring">
+          <Group ID="Monitoring">
+            <Property ID="MonitoredPV" Value="::Pump.ConsumptionOut.Signal.LogVal" />
+            <Selector ID="LowLimitEnable" Value="Dynamic">
+              <Property ID="LimitPV" Value="::Pump.ConsumptionOut.Config.L" />
+              <Selector ID="LowLowLimitEnable" Value="Dynamic">
+                <Property ID="LimitPV" Value="::Heater.ConsumptionIn.Config.LL" />
+                <Property ID="LimitText" Value="Very low" />
+              </Selector>
+            </Selector>
+            <Selector ID="HighLimitEnable" Value="Dynamic">
+              <Property ID="LimitPV" Value="::Pump.ConsumptionOut.Config.H" />
+              <Selector ID="HighHighLimitEnable" Value="Dynamic">
+                <Property ID="LimitPV" Value="::Pump.ConsumptionOut.Config.HH" />
+                <Property ID="LimitText" Value="Very high" />
+              </Selector>
+            </Selector>
+          </Group>
+        </Selector>
+      </Group>
+      <Group ID="[9]">
+        <Property ID="Name" Value="Alarm EmergencyStop" />
+        <Property ID="Message" Value="{$IAT/alarmEmergency}" />
+        <Selector ID="Behavior" Value="DiscreteValueMonitoring">
+          <Group ID="Monitoring">
+            <Property ID="MonitoredPV" Value="::EmergencyStop" />
+            <Group ID="TriggerValues">
+              <Property ID="[0]" Value="1" />
+            </Group>
+          </Group>
+        </Selector>
+      </Group>
+    </Group>
+    <Group ID="mapp.AlarmX.Core.Categories">
+      <Group ID="[0]">
+        <Property ID="Name" Value="Alarm" />
+      </Group>
+    </Group>
+  </Element>
+  <Element ID="gAlarmXCore_1" Type="mpalarmxcore" />
+</Configuration>

@@ -1,0 +1,11 @@
+$(AS_PROJECT_PATH)/Logical/Libraries/Heater/Heater.fun
+$(AS_PROJECT_PATH)/Logical/Libraries/Heater/Signals.typ
+$(AS_PROJECT_PATH)/Logical/Libraries/Heater/AValve.typ
+$(AS_PROJECT_PATH)/Logical/Libraries/MTBasics/MTBasics.fun
+$(AS_PROJECT_PATH)/Logical/Libraries/MTTypes/MTTypes.typ
+$(AS_PROJECT_PATH)/Logical/Libraries/MTBasics/MTBasics.typ
+$(AS_PROJECT_PATH)/Logical/Libraries/Heater/Motor.typ
+$(AS_PROJECT_PATH)/Logical/Libraries/Heater/Valve.typ
+$(AS_PROJECT_PATH)/Logical/Global.var
+$(AS_PROJECT_PATH)/Logical/Simulation/Variables.var
+$(AS_PROJECT_PATH)/Logical/Global.typ

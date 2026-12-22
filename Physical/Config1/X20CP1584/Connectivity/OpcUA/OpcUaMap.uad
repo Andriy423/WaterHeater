@@ -1,0 +1,1145 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio FileVersion="4.9"?>
+<OpcUaSource FileVersion="8" ArVersion="B4.92">
+  <Aliases>
+    <ACLAliases />
+    <EURangeViolationAliases />
+    <EURangesAliases />
+    <EngineeringUnitAliases />
+  </Aliases>
+  <DefaultView>
+    <Module Name="&lt;Default&gt;">
+      <GlobalVariables Name="Global Variables">
+        <Variable Name="LevelTank">
+          <Variable Name="Signal">
+            <Variable Name="PrepVal" />
+            <Variable Name="LogVal" />
+            <Variable Name="PhysVal" />
+            <Variable Name="Force" />
+            <Variable Name="MaVal" />
+          </Variable>
+          <Variable Name="Config">
+            <Variable Name="HH" />
+            <Variable Name="H" />
+            <Variable Name="L" />
+            <Variable Name="LL" />
+            <Variable Name="LogMin" />
+            <Variable Name="LogMax" />
+            <Variable Name="RawMin" />
+            <Variable Name="RawMax" />
+            <Variable Name="MaMin" />
+            <Variable Name="MaMax" />
+          </Variable>
+        </Variable>
+        <Variable Name="HighLevelAlarm">
+          <Variable Name="Signal">
+            <Variable Name="PrepVal" />
+            <Variable Name="LogVal" />
+            <Variable Name="PhysVal" />
+            <Variable Name="Force" />
+          </Variable>
+          <Variable Name="Config">
+            <Variable Name="Inverse" />
+          </Variable>
+        </Variable>
+        <Variable Name="TempTank">
+          <Variable Name="Signal">
+            <Variable Name="PrepVal" />
+            <Variable Name="LogVal" />
+            <Variable Name="PhysVal" />
+            <Variable Name="Force" />
+            <Variable Name="MaVal" />
+          </Variable>
+          <Variable Name="Config">
+            <Variable Name="HH" />
+            <Variable Name="H" />
+            <Variable Name="L" />
+            <Variable Name="LL" />
+            <Variable Name="LogMin" />
+            <Variable Name="LogMax" />
+            <Variable Name="RawMin" />
+            <Variable Name="RawMax" />
+            <Variable Name="MaMin" />
+            <Variable Name="MaMax" />
+          </Variable>
+        </Variable>
+        <Variable Name="PressureOut">
+          <Variable Name="Signal">
+            <Variable Name="PrepVal" />
+            <Variable Name="LogVal" />
+            <Variable Name="PhysVal" />
+            <Variable Name="Force" />
+            <Variable Name="MaVal" />
+          </Variable>
+          <Variable Name="Config">
+            <Variable Name="HH" />
+            <Variable Name="H" />
+            <Variable Name="L" />
+            <Variable Name="LL" />
+            <Variable Name="LogMin" />
+            <Variable Name="LogMax" />
+            <Variable Name="RawMin" />
+            <Variable Name="RawMax" />
+            <Variable Name="MaMin" />
+            <Variable Name="MaMax" />
+          </Variable>
+        </Variable>
+        <Variable Name="TempOut">
+          <Variable Name="Signal">
+            <Variable Name="PrepVal" />
+            <Variable Name="LogVal" />
+            <Variable Name="PhysVal" />
+            <Variable Name="Force" />
+            <Variable Name="MaVal" />
+          </Variable>
+          <Variable Name="Config">
+            <Variable Name="HH" />
+            <Variable Name="H" />
+            <Variable Name="L" />
+            <Variable Name="LL" />
+            <Variable Name="LogMin" />
+            <Variable Name="LogMax" />
+            <Variable Name="RawMin" />
+            <Variable Name="RawMax" />
+            <Variable Name="MaMin" />
+            <Variable Name="MaMax" />
+          </Variable>
+        </Variable>
+        <Variable Name="TempHeater">
+          <Variable Name="Signal">
+            <Variable Name="PrepVal" />
+            <Variable Name="LogVal" />
+            <Variable Name="PhysVal" />
+            <Variable Name="Force" />
+            <Variable Name="MaVal" />
+          </Variable>
+          <Variable Name="Config">
+            <Variable Name="HH" />
+            <Variable Name="H" />
+            <Variable Name="L" />
+            <Variable Name="LL" />
+            <Variable Name="LogMin" />
+            <Variable Name="LogMax" />
+            <Variable Name="RawMin" />
+            <Variable Name="RawMax" />
+            <Variable Name="MaMin" />
+            <Variable Name="MaMax" />
+          </Variable>
+        </Variable>
+        <Variable Name="ConsumptionIn">
+          <Variable Name="Signal">
+            <Variable Name="PrepVal" />
+            <Variable Name="LogVal" />
+            <Variable Name="PhysVal" />
+            <Variable Name="Force" />
+            <Variable Name="MaVal" />
+          </Variable>
+          <Variable Name="Config">
+            <Variable Name="LogMin" />
+            <Variable Name="LogMax" />
+            <Variable Name="HH" />
+            <Variable Name="H" />
+            <Variable Name="L" />
+            <Variable Name="LL" />
+            <Variable Name="RawMin" />
+            <Variable Name="RawMax" />
+            <Variable Name="MaMin" />
+            <Variable Name="MaMax" />
+          </Variable>
+        </Variable>
+        <Variable Name="ConsumptionOut">
+          <Variable Name="Signal">
+            <Variable Name="PrepVal" />
+            <Variable Name="LogVal" />
+            <Variable Name="PhysVal" />
+            <Variable Name="Force" />
+            <Variable Name="MaVal" />
+          </Variable>
+          <Variable Name="Config">
+            <Variable Name="LogMin" />
+            <Variable Name="LogMax" />
+            <Variable Name="HH" />
+            <Variable Name="H" />
+            <Variable Name="L" />
+            <Variable Name="LL" />
+            <Variable Name="RawMin" />
+            <Variable Name="RawMax" />
+            <Variable Name="MaMin" />
+            <Variable Name="MaMax" />
+          </Variable>
+        </Variable>
+        <Variable Name="AValveColdWaterLess">
+          <Variable Name="Signal">
+            <Variable Name="PrepVal" />
+            <Variable Name="LogVal" />
+          </Variable>
+        </Variable>
+        <Variable Name="AValveColdWaterMore">
+          <Variable Name="Signal">
+            <Variable Name="PrepVal" />
+            <Variable Name="LogVal" />
+          </Variable>
+        </Variable>
+        <Variable Name="AValveSteamLess">
+          <Variable Name="Signal">
+            <Variable Name="PrepVal" />
+            <Variable Name="LogVal" />
+          </Variable>
+        </Variable>
+        <Variable Name="AValveSteamMore">
+          <Variable Name="Signal">
+            <Variable Name="PrepVal" />
+            <Variable Name="LogVal" />
+          </Variable>
+        </Variable>
+        <Variable AuditEvents="True" Name="IsSimulation" />
+        <Variable Name="MotorMixerFB" />
+        <Variable Name="MotorMixerRun">
+          <Variable Name="Signal">
+            <Variable Name="PrepVal" />
+            <Variable Name="LogVal" />
+          </Variable>
+        </Variable>
+        <Variable Name="MotorPumpFB" />
+        <Variable Name="ValveHeaterToTankClosed" />
+        <Variable Name="ValveHeaterToTankOpen">
+          <Variable Name="Signal">
+            <Variable Name="PrepVal" />
+            <Variable Name="LogVal" />
+            <Variable Name="PhysVal" />
+            <Variable Name="Force" />
+          </Variable>
+          <Variable Name="Config">
+            <Variable Name="Inverse" />
+          </Variable>
+        </Variable>
+        <Variable Name="ValveHeaterToTankOpened" />
+        <Variable Name="ValveOut1Closed" />
+        <Variable Name="ValveOut1Open">
+          <Variable Name="Signal">
+            <Variable Name="PrepVal" />
+            <Variable Name="LogVal" />
+          </Variable>
+        </Variable>
+        <Variable Name="ValveOut1Opened">
+          <Variable Name="Signal">
+            <Variable Name="LogVal" />
+          </Variable>
+        </Variable>
+        <Variable Name="ValveOut2Closed">
+          <Variable Name="Signal">
+            <Variable Name="LogVal" />
+          </Variable>
+        </Variable>
+        <Variable Name="ValveOut2Open">
+          <Variable Name="Signal">
+            <Variable Name="PrepVal" />
+            <Variable Name="LogVal" />
+          </Variable>
+        </Variable>
+        <Variable Name="ValveOut2Opened" />
+        <Variable Name="ValveOut3Closed" />
+        <Variable Name="ValveOut3Open">
+          <Variable Name="Signal">
+            <Variable Name="PrepVal" />
+            <Variable Name="LogVal" />
+          </Variable>
+        </Variable>
+        <Variable Name="ValveOut3Opened" />
+        <Variable Name="LevelTankViz" />
+        <Variable Name="AutoMode" />
+        <Variable Name="ManualTempHeater" />
+        <Variable Name="ManualLevel" />
+        <Variable Name="EnableManualLevel" />
+        <Variable Name="EnableManualTemp" />
+        <Variable Name="AllowSteamIn">
+          <Variable Name="Config">
+            <Variable Name="Inverse" />
+          </Variable>
+          <Variable Name="Signal">
+            <Variable Name="PrepVal" />
+            <Variable Name="LogVal" />
+          </Variable>
+        </Variable>
+        <Variable Name="AllowWaterIn">
+          <Variable Name="Config">
+            <Variable Name="Inverse" />
+          </Variable>
+          <Variable Name="Signal">
+            <Variable Name="PrepVal" />
+            <Variable Name="LogVal" />
+          </Variable>
+        </Variable>
+        <Variable Name="MaxLevelAlarmLimit" />
+        <Variable Name="MotorPumpRun">
+          <Variable Name="Signal">
+            <Variable Name="PrepVal" />
+            <Variable Name="LogVal" />
+          </Variable>
+        </Variable>
+        <Variable Name="ctrlValveHeater">
+          <Variable Name="v">
+            <Variable Name="OutputOpen">
+              <Variable Name="Signal">
+                <Variable Name="LogVal" />
+                <Variable Name="PhysVal" />
+                <Variable Name="PrepVal" />
+                <Variable Name="Force" />
+              </Variable>
+              <Variable Name="Config">
+                <Variable Name="Inverse" />
+              </Variable>
+            </Variable>
+            <Variable Name="State" />
+            <Variable Name="InputOpened">
+              <Variable Name="Signal">
+                <Variable Name="LogVal" />
+                <Variable Name="PhysVal" />
+                <Variable Name="PrepVal" />
+                <Variable Name="Force" />
+              </Variable>
+              <Variable Name="Config">
+                <Variable Name="Inverse" />
+              </Variable>
+            </Variable>
+            <Variable Name="InputClosed">
+              <Variable Name="Signal">
+                <Variable Name="LogVal" />
+                <Variable Name="PhysVal" />
+                <Variable Name="PrepVal" />
+                <Variable Name="Force" />
+              </Variable>
+              <Variable Name="Config">
+                <Variable Name="Inverse" />
+              </Variable>
+            </Variable>
+            <Variable Name="OutputClose">
+              <Variable Name="Signal">
+                <Variable Name="LogVal" />
+                <Variable Name="PhysVal" />
+                <Variable Name="PrepVal" />
+                <Variable Name="Force" />
+              </Variable>
+              <Variable Name="Config">
+                <Variable Name="Inverse" />
+              </Variable>
+            </Variable>
+          </Variable>
+        </Variable>
+        <Variable Name="ctrlValveOut1">
+          <Variable Name="v">
+            <Variable Name="OutputOpen">
+              <Variable Name="Signal">
+                <Variable Name="LogVal" />
+                <Variable Name="PhysVal" />
+                <Variable Name="PrepVal" />
+                <Variable Name="Force" />
+              </Variable>
+              <Variable Name="Config">
+                <Variable Name="Inverse" />
+              </Variable>
+            </Variable>
+            <Variable Name="State" />
+            <Variable Name="InputOpened">
+              <Variable Name="Signal">
+                <Variable Name="LogVal" />
+                <Variable Name="PhysVal" />
+                <Variable Name="PrepVal" />
+                <Variable Name="Force" />
+              </Variable>
+              <Variable Name="Config">
+                <Variable Name="Inverse" />
+              </Variable>
+            </Variable>
+            <Variable Name="InputClosed">
+              <Variable Name="Signal">
+                <Variable Name="LogVal" />
+                <Variable Name="PhysVal" />
+                <Variable Name="PrepVal" />
+                <Variable Name="Force" />
+              </Variable>
+              <Variable Name="Config">
+                <Variable Name="Inverse" />
+              </Variable>
+            </Variable>
+            <Variable Name="OutputClose">
+              <Variable Name="Signal">
+                <Variable Name="LogVal" />
+                <Variable Name="PhysVal" />
+                <Variable Name="PrepVal" />
+                <Variable Name="Force" />
+              </Variable>
+              <Variable Name="Config">
+                <Variable Name="Inverse" />
+              </Variable>
+            </Variable>
+          </Variable>
+        </Variable>
+        <Variable Name="ctrlValveOut2">
+          <Variable Name="v">
+            <Variable Name="OutputOpen">
+              <Variable Name="Signal">
+                <Variable Name="LogVal" />
+                <Variable Name="PhysVal" />
+                <Variable Name="PrepVal" />
+                <Variable Name="Force" />
+              </Variable>
+              <Variable Name="Config">
+                <Variable Name="Inverse" />
+              </Variable>
+            </Variable>
+            <Variable Name="State" />
+            <Variable Name="InputOpened">
+              <Variable Name="Signal">
+                <Variable Name="LogVal" />
+                <Variable Name="PhysVal" />
+                <Variable Name="PrepVal" />
+                <Variable Name="Force" />
+              </Variable>
+              <Variable Name="Config">
+                <Variable Name="Inverse" />
+              </Variable>
+            </Variable>
+            <Variable Name="InputClosed">
+              <Variable Name="Signal">
+                <Variable Name="LogVal" />
+                <Variable Name="PhysVal" />
+                <Variable Name="PrepVal" />
+                <Variable Name="Force" />
+              </Variable>
+              <Variable Name="Config">
+                <Variable Name="Inverse" />
+              </Variable>
+            </Variable>
+            <Variable Name="OutputClose">
+              <Variable Name="Signal">
+                <Variable Name="LogVal" />
+                <Variable Name="PhysVal" />
+                <Variable Name="PrepVal" />
+                <Variable Name="Force" />
+              </Variable>
+              <Variable Name="Config">
+                <Variable Name="Inverse" />
+              </Variable>
+            </Variable>
+          </Variable>
+        </Variable>
+        <Variable Name="ctrlValveOut3">
+          <Variable Name="v">
+            <Variable Name="OutputOpen">
+              <Variable Name="Signal">
+                <Variable Name="LogVal" />
+                <Variable Name="PhysVal" />
+                <Variable AuditEvents="True" Name="PrepVal" />
+                <Variable Name="Force" />
+              </Variable>
+              <Variable Name="Config">
+                <Variable Name="Inverse" />
+              </Variable>
+            </Variable>
+            <Variable Name="State" />
+            <Variable Name="InputOpened">
+              <Variable Name="Signal">
+                <Variable Name="LogVal" />
+                <Variable Name="PhysVal" />
+                <Variable Name="PrepVal" />
+                <Variable Name="Force" />
+              </Variable>
+              <Variable Name="Config">
+                <Variable Name="Inverse" />
+              </Variable>
+            </Variable>
+            <Variable Name="InputClosed">
+              <Variable Name="Signal">
+                <Variable Name="LogVal" />
+                <Variable Name="PhysVal" />
+                <Variable Name="PrepVal" />
+                <Variable Name="Force" />
+              </Variable>
+              <Variable Name="Config">
+                <Variable Name="Inverse" />
+              </Variable>
+            </Variable>
+            <Variable Name="OutputClose">
+              <Variable Name="Signal">
+                <Variable Name="LogVal" />
+                <Variable Name="PhysVal" />
+                <Variable Name="PrepVal" />
+                <Variable Name="Force" />
+              </Variable>
+              <Variable Name="Config">
+                <Variable Name="Inverse" />
+              </Variable>
+            </Variable>
+          </Variable>
+        </Variable>
+        <Variable Name="ctrlMotorMixer">
+          <Variable Name="m">
+            <Variable Name="State" />
+            <Variable Name="OutputRun">
+              <Variable Name="Config">
+                <Variable Name="Inverse" />
+              </Variable>
+              <Variable Name="Signal">
+                <Variable Name="LogVal" />
+                <Variable Name="PhysVal" />
+                <Variable Name="PrepVal" />
+                <Variable Name="Force" />
+              </Variable>
+            </Variable>
+            <Variable Name="OutputStop">
+              <Variable Name="Config">
+                <Variable Name="Inverse" />
+              </Variable>
+              <Variable Name="Signal">
+                <Variable Name="LogVal" />
+                <Variable Name="PhysVal" />
+                <Variable Name="PrepVal" />
+                <Variable Name="Force" />
+              </Variable>
+            </Variable>
+            <Variable Name="InputStopped">
+              <Variable Name="Config">
+                <Variable Name="Inverse" />
+              </Variable>
+              <Variable Name="Signal">
+                <Variable Name="LogVal" />
+                <Variable Name="PhysVal" />
+                <Variable Name="PrepVal" />
+                <Variable Name="Force" />
+              </Variable>
+            </Variable>
+            <Variable Name="InputWork">
+              <Variable Name="Config">
+                <Variable Name="Inverse" />
+              </Variable>
+              <Variable Name="Signal">
+                <Variable Name="LogVal" />
+                <Variable Name="PhysVal" />
+                <Variable Name="PrepVal" />
+                <Variable Name="Force" />
+              </Variable>
+            </Variable>
+            <Variable Name="InputAlarm" />
+          </Variable>
+        </Variable>
+        <Variable Name="ctrlMotorPump">
+          <Variable Name="m">
+            <Variable Name="State" />
+            <Variable Name="OutputRun">
+              <Variable Name="Config">
+                <Variable Name="Inverse" />
+              </Variable>
+              <Variable Name="Signal">
+                <Variable Name="LogVal" />
+                <Variable Name="PhysVal" />
+                <Variable Name="PrepVal" />
+                <Variable Name="Force" />
+              </Variable>
+            </Variable>
+            <Variable Name="OutputStop">
+              <Variable Name="Config">
+                <Variable Name="Inverse" />
+              </Variable>
+              <Variable Name="Signal">
+                <Variable Name="LogVal" />
+                <Variable Name="PhysVal" />
+                <Variable Name="PrepVal" />
+                <Variable Name="Force" />
+              </Variable>
+            </Variable>
+            <Variable Name="InputStopped">
+              <Variable Name="Config">
+                <Variable Name="Inverse" />
+              </Variable>
+              <Variable Name="Signal">
+                <Variable Name="LogVal" />
+                <Variable Name="PhysVal" />
+                <Variable Name="PrepVal" />
+                <Variable Name="Force" />
+              </Variable>
+            </Variable>
+            <Variable Name="InputWork">
+              <Variable Name="Config">
+                <Variable Name="Inverse" />
+              </Variable>
+              <Variable Name="Signal">
+                <Variable Name="LogVal" />
+                <Variable Name="PhysVal" />
+                <Variable Name="PrepVal" />
+                <Variable Name="Force" />
+              </Variable>
+            </Variable>
+          </Variable>
+        </Variable>
+        <Variable Name="AutoLevelMax" />
+        <Variable Name="AutoLevelMin" />
+        <Variable Name="AutoTempMax" />
+        <Variable Name="AutoTempMin" />
+        <Variable Name="TempHeaterCtrl">
+          <Variable Name="Signal">
+            <Variable Name="LogVal" />
+            <Variable Name="PhysVal" />
+            <Variable Name="PrepVal" />
+            <Variable Name="Force" />
+            <Variable Name="MaVal" />
+          </Variable>
+          <Variable Name="Config">
+            <Variable Name="LogMin" />
+            <Variable Name="LogMax" />
+            <Variable Name="HH" />
+            <Variable Name="H" />
+            <Variable Name="L" />
+            <Variable Name="LL" />
+            <Variable Name="RawMin" />
+            <Variable Name="RawMax" />
+            <Variable Name="MaMin" />
+            <Variable Name="MaMax" />
+          </Variable>
+        </Variable>
+        <Variable Name="ctrlAValveSteam">
+          <Variable Name="av">
+            <Variable Name="CurrentPosition" />
+            <Variable Name="OutputMore">
+              <Variable Name="Signal">
+                <Variable Name="LogVal" />
+                <Variable Name="PhysVal" />
+                <Variable Name="PrepVal" />
+                <Variable Name="Force" />
+              </Variable>
+              <Variable Name="Config">
+                <Variable Name="Inverse" />
+              </Variable>
+            </Variable>
+            <Variable Name="OutputLess">
+              <Variable Name="Signal">
+                <Variable Name="LogVal" />
+                <Variable Name="PhysVal" />
+                <Variable Name="PrepVal" />
+                <Variable Name="Force" />
+              </Variable>
+              <Variable Name="Config">
+                <Variable Name="Inverse" />
+              </Variable>
+            </Variable>
+            <Variable Name="State" />
+          </Variable>
+        </Variable>
+        <Variable Name="ctrlAValveWater">
+          <Variable Name="av">
+            <Variable Name="CurrentPosition" />
+            <Variable Name="OutputMore">
+              <Variable Name="Signal">
+                <Variable Name="LogVal" />
+                <Variable Name="PhysVal" />
+                <Variable Name="PrepVal" />
+                <Variable Name="Force" />
+              </Variable>
+              <Variable Name="Config">
+                <Variable Name="Inverse" />
+              </Variable>
+            </Variable>
+            <Variable Name="OutputLess">
+              <Variable Name="Signal">
+                <Variable Name="LogVal" />
+                <Variable Name="PhysVal" />
+                <Variable Name="PrepVal" />
+                <Variable Name="Force" />
+              </Variable>
+              <Variable Name="Config">
+                <Variable Name="Inverse" />
+              </Variable>
+            </Variable>
+            <Variable Name="State" />
+          </Variable>
+        </Variable>
+        <Variable Name="btnMotorPumpStart" />
+        <Variable Name="btnMotorPumpStop" />
+        <Variable Name="PosSteamIn">
+          <Variable Name="Signal">
+            <Variable Name="LogVal" />
+            <Variable Name="PhysVal" />
+            <Variable Name="PrepVal" />
+            <Variable Name="Force" />
+            <Variable Name="MaVal" />
+          </Variable>
+          <Variable Name="Config">
+            <Variable Name="LogMin" />
+            <Variable Name="LogMax" />
+            <Variable Name="HH" />
+            <Variable Name="H" />
+            <Variable Name="L" />
+            <Variable Name="LL" />
+            <Variable Name="RawMin" />
+            <Variable Name="RawMax" />
+            <Variable Name="MaMin" />
+            <Variable Name="MaMax" />
+          </Variable>
+        </Variable>
+        <Variable Name="PosWaterIn">
+          <Variable Name="Signal">
+            <Variable Name="LogVal" />
+            <Variable Name="PhysVal" />
+            <Variable Name="PrepVal" />
+            <Variable Name="Force" />
+            <Variable Name="MaVal" />
+          </Variable>
+          <Variable Name="Config">
+            <Variable Name="LogMin" />
+            <Variable Name="LogMax" />
+            <Variable Name="HH" />
+            <Variable Name="H" />
+            <Variable Name="L" />
+            <Variable Name="LL" />
+            <Variable Name="RawMin" />
+            <Variable Name="RawMax" />
+            <Variable Name="MaMin" />
+            <Variable Name="MaMax" />
+          </Variable>
+        </Variable>
+        <Variable Name="Heater">
+          <Variable Name="Temp">
+            <Variable Name="Signal">
+              <Variable Name="LogVal" />
+              <Variable Name="PhysVal" />
+              <Variable Name="PrepVal" />
+              <Variable Name="Force" />
+              <Variable Name="MaVal" />
+            </Variable>
+            <Variable Name="Config">
+              <Variable Name="HH" />
+              <Variable Name="H" />
+              <Variable Name="L" />
+              <Variable Name="LL" />
+            </Variable>
+          </Variable>
+          <Variable Name="ConsumptionIn">
+            <Variable Name="Signal">
+              <Variable Name="LogVal" />
+              <Variable Name="PhysVal" />
+              <Variable Name="PrepVal" />
+              <Variable Name="Force" />
+              <Variable Name="MaVal" />
+            </Variable>
+            <Variable Name="Config">
+              <Variable Name="HH" />
+              <Variable Name="H" />
+              <Variable Name="L" />
+              <Variable Name="LL" />
+            </Variable>
+          </Variable>
+          <Variable Name="TempCtrl">
+            <Variable Name="Signal">
+              <Variable Name="LogVal" />
+              <Variable Name="PhysVal" />
+              <Variable Name="PrepVal" />
+              <Variable Name="Force" />
+              <Variable Name="MaVal" />
+            </Variable>
+            <Variable Name="Config">
+              <Variable Name="HH" />
+              <Variable Name="H" />
+              <Variable Name="L" />
+              <Variable Name="LL" />
+            </Variable>
+          </Variable>
+        </Variable>
+        <Variable Name="Tank">
+          <Variable Name="LevelViz" />
+          <Variable Name="Temp">
+            <Variable Name="Signal">
+              <Variable Name="LogVal" />
+              <Variable Name="PhysVal" />
+              <Variable Name="PrepVal" />
+              <Variable Name="Force" />
+              <Variable Name="MaVal" />
+            </Variable>
+            <Variable Name="Config">
+              <Variable Name="HH" />
+              <Variable Name="H" />
+              <Variable Name="L" />
+              <Variable Name="LL" />
+            </Variable>
+          </Variable>
+          <Variable Name="Level">
+            <Variable Name="Signal">
+              <Variable Name="LogVal" />
+              <Variable Name="PhysVal" />
+              <Variable Name="PrepVal" />
+              <Variable Name="Force" />
+              <Variable Name="MaVal" />
+            </Variable>
+            <Variable Name="Config">
+              <Variable Name="HH" />
+              <Variable Name="H" />
+              <Variable Name="L" />
+              <Variable Name="LL" />
+            </Variable>
+          </Variable>
+          <Variable Name="HighLevelAlarm">
+            <Variable Name="Signal">
+              <Variable Name="LogVal" />
+              <Variable Name="PhysVal" />
+              <Variable Name="PrepVal" />
+              <Variable Name="Force" />
+            </Variable>
+            <Variable Name="Config">
+              <Variable Name="Inverse" />
+            </Variable>
+          </Variable>
+          <Variable Name="CtrlMotorMixer">
+            <Variable Name="m">
+              <Variable Name="InputWork">
+                <Variable Name="Signal">
+                  <Variable Name="LogVal" />
+                  <Variable Name="PhysVal" />
+                  <Variable Name="PrepVal" />
+                  <Variable Name="Force" />
+                </Variable>
+                <Variable Name="Config">
+                  <Variable Name="Inverse" />
+                </Variable>
+              </Variable>
+              <Variable Name="InputStopped">
+                <Variable Name="Signal">
+                  <Variable Name="LogVal" />
+                  <Variable Name="PhysVal" />
+                  <Variable Name="PrepVal" />
+                  <Variable Name="Force" />
+                </Variable>
+                <Variable Name="Config">
+                  <Variable Name="Inverse" />
+                </Variable>
+              </Variable>
+              <Variable Name="OutputStop">
+                <Variable Name="Signal">
+                  <Variable Name="LogVal" />
+                  <Variable Name="PhysVal" />
+                  <Variable Name="PrepVal" />
+                  <Variable Name="Force" />
+                </Variable>
+                <Variable Name="Config">
+                  <Variable Name="Inverse" />
+                </Variable>
+              </Variable>
+              <Variable Name="OutputRun">
+                <Variable Name="Signal">
+                  <Variable Name="LogVal" />
+                  <Variable Name="PhysVal" />
+                  <Variable Name="PrepVal" />
+                  <Variable Name="Force" />
+                </Variable>
+                <Variable Name="Config">
+                  <Variable Name="Inverse" />
+                </Variable>
+              </Variable>
+            </Variable>
+          </Variable>
+        </Variable>
+        <Variable Name="Pump">
+          <Variable Name="TempOut">
+            <Variable Name="Signal">
+              <Variable Name="LogVal" />
+              <Variable Name="PhysVal" />
+              <Variable Name="PrepVal" />
+              <Variable Name="Force" />
+              <Variable Name="MaVal" />
+            </Variable>
+            <Variable Name="Config">
+              <Variable Name="HH" />
+              <Variable Name="H" />
+              <Variable Name="L" />
+              <Variable Name="LL" />
+            </Variable>
+          </Variable>
+          <Variable Name="PressureOut">
+            <Variable Name="Signal">
+              <Variable Name="LogVal" />
+              <Variable Name="PhysVal" />
+              <Variable Name="PrepVal" />
+              <Variable Name="Force" />
+              <Variable Name="MaVal" />
+            </Variable>
+            <Variable Name="Config">
+              <Variable Name="HH" />
+              <Variable Name="H" />
+              <Variable Name="L" />
+              <Variable Name="LL" />
+            </Variable>
+          </Variable>
+          <Variable Name="ConsumptionOut">
+            <Variable Name="Signal">
+              <Variable Name="LogVal" />
+              <Variable Name="PhysVal" />
+              <Variable Name="PrepVal" />
+              <Variable Name="Force" />
+              <Variable Name="MaVal" />
+            </Variable>
+            <Variable Name="Config">
+              <Variable Name="HH" />
+              <Variable Name="H" />
+              <Variable Name="L" />
+              <Variable Name="LL" />
+            </Variable>
+          </Variable>
+          <Variable Name="CtrlMotor">
+            <Variable Name="m">
+              <Variable Name="InputWork">
+                <Variable Name="Signal">
+                  <Variable Name="PhysVal" />
+                  <Variable Name="LogVal" />
+                  <Variable Name="PrepVal" />
+                  <Variable Name="Force" />
+                </Variable>
+                <Variable Name="Config">
+                  <Variable Name="Inverse" />
+                </Variable>
+              </Variable>
+              <Variable Name="InputStopped">
+                <Variable Name="Signal">
+                  <Variable Name="LogVal" />
+                  <Variable Name="PhysVal" />
+                  <Variable Name="PrepVal" />
+                  <Variable Name="Force" />
+                </Variable>
+                <Variable Name="Config">
+                  <Variable Name="Inverse" />
+                </Variable>
+              </Variable>
+              <Variable Name="OutputStop">
+                <Variable Name="Signal">
+                  <Variable Name="LogVal" />
+                  <Variable Name="PhysVal" />
+                  <Variable Name="PrepVal" />
+                  <Variable Name="Force" />
+                </Variable>
+                <Variable Name="Config">
+                  <Variable Name="Inverse" />
+                </Variable>
+              </Variable>
+              <Variable Name="OutputRun">
+                <Variable Name="Signal">
+                  <Variable Name="LogVal" />
+                  <Variable Name="PhysVal" />
+                  <Variable Name="PrepVal" />
+                  <Variable Name="Force" />
+                </Variable>
+                <Variable Name="Config">
+                  <Variable Name="Inverse" />
+                </Variable>
+              </Variable>
+              <Variable Name="State" />
+            </Variable>
+          </Variable>
+        </Variable>
+        <Variable AuditEvents="True" Name="StartProg" />
+        <Variable Name="rectAlarm" EnableArrayElements="True" />
+        <Variable Name="simLevel" />
+        <Variable Name="simPosSteamIn" />
+        <Variable Name="simPosWaterIn" />
+        <Variable Name="simPressure" />
+        <Variable Name="simTempHeater" />
+        <Variable Name="simTempHeaterCtrl" />
+        <Variable Name="simTempPump" />
+        <Variable Name="simTempTank" />
+        <Variable Name="OldAutoMode" />
+        <Variable Name="OldConsumptionInPrepVal" />
+        <Variable Name="OldConsumptionOutPrepVal" />
+        <Variable Name="OldEnableManualLevel" />
+        <Variable Name="OldEnableManualTemp" />
+        <Variable Name="OldLevelTankPrepVal" />
+        <Variable Name="OldPosSteamInPrepVal" />
+        <Variable Name="OldPosWaterInPrepVal" />
+        <Variable Name="OldPressureOutPrepVal" />
+        <Variable Name="OldTempHeaterCtrlPrepVal" />
+        <Variable Name="OldTempHeaterPrepVal" />
+        <Variable Name="OldTempOutPrepVal" />
+        <Variable Name="OldTempTankPrepVal" />
+        <Variable Name="openOutCount" />
+        <Variable Name="ManualCmdMotorPump" />
+        <Variable Name="ManualCmdValveHeater" />
+        <Variable Name="ManualCmdValveOut1" />
+        <Variable Name="ManualCmdValveOut2" />
+        <Variable Name="ManualCmdValveOut3" />
+        <Variable Name="AutoModInverse" />
+        <Variable Name="btnValveSteamLess" />
+        <Variable Name="btnValveSteamMore" />
+        <Variable Name="btnValveWaterLess" />
+        <Variable Name="btnValveWaterMore" />
+        <Variable Name="flowIn" />
+        <Variable Name="flowOut" />
+        <Variable Name="dt" />
+        <Variable AuditEvents="True" Name="EmergencyStop" />
+        <Variable Name="guiActualPosSteam" />
+        <Variable Name="guiActualPosWater" />
+        <Variable Name="ManualPosSteam" />
+        <Variable Name="ManualPosWater" />
+        <Variable Name="rectNormal" EnableArrayElements="True" />
+        <Variable Name="OpMode" />
+        <Variable Name="OutValveMode" />
+        <Variable Name="ProgState" EnableArrayElements="True">
+          <Variable AuditEvents="True" Name="ProgState[1]" />
+        </Variable>
+        <Variable Name="PID_Heater">
+          <Variable Name="Enable" />
+          <Variable Name="PIDParameters">
+            <Variable Name="Gain" />
+            <Variable Name="IntegrationTime" />
+            <Variable Name="DerivativeTime" />
+            <Variable Name="FilterTime" />
+          </Variable>
+          <Variable Name="MinOut" />
+          <Variable Name="MaxOut" />
+          <Variable Name="Invert" />
+          <Variable Name="Update" />
+          <Variable Name="SetValue" />
+          <Variable Name="ActValue" />
+          <Variable Name="IntegrationPartPresetValue" />
+          <Variable Name="SetIntegrationPart" />
+          <Variable Name="HoldOut" />
+          <Variable Name="TrackingValue" />
+          <Variable Name="EnableTracking" />
+          <Variable Name="HoldIntegration" />
+          <Variable Name="Busy" />
+          <Variable Name="Active" />
+          <Variable Name="Error" />
+          <Variable Name="StatusID" />
+          <Variable Name="UpdateDone" />
+          <Variable Name="Out" />
+          <Variable Name="ControlError" />
+          <Variable Name="ProportionalPart" />
+          <Variable Name="IntegrationPart" />
+          <Variable Name="DerivativePart" />
+          <Variable Name="TrackingActive" />
+          <Variable Name="IntegrationStatus" />
+          <Variable Name="SystemReference" />
+          <Variable Name="Internal">
+            <Variable Name="CycleTime" />
+            <Variable Name="ParametersValid" />
+            <Variable Name="PIDParameters">
+              <Variable Name="Gain" />
+              <Variable Name="IntegrationTime" />
+              <Variable Name="DerivativeTime" />
+              <Variable Name="FilterTime" />
+            </Variable>
+            <Variable Name="MinOut" />
+            <Variable Name="MaxOut" />
+            <Variable Name="Invert" />
+            <Variable Name="ControlError" />
+            <Variable Name="ControlErrorOld" />
+            <Variable Name="Out" />
+            <Variable Name="HoldIntegration" />
+            <Variable Name="IntegrationPartPresetValue" />
+            <Variable Name="SetIntegrationPart" />
+            <Variable Name="SetIntegrationPartOld" />
+            <Variable Name="EnableTrackingOld" />
+            <Variable Name="PID_StatusID" />
+            <Variable Name="UpdateOld" />
+            <Variable Name="EnableOld" />
+            <Variable Name="EnableDone" />
+            <Variable Name="DisabledBusy" />
+            <Variable Name="CounterOld" />
+            <Variable Name="SysRefParaNew" />
+            <Variable Name="SystemReference">
+              <Variable Name="Communication" />
+              <Variable Name="Numerator" />
+              <Variable Name="Denominator" />
+              <Variable Name="SampleTime" />
+              <Variable Name="CheckID" />
+            </Variable>
+          </Variable>
+        </Variable>
+        <Variable Name="PID_Level">
+          <Variable Name="Enable" />
+          <Variable Name="PIDParameters">
+            <Variable Name="Gain" />
+            <Variable Name="IntegrationTime" />
+            <Variable Name="DerivativeTime" />
+            <Variable Name="FilterTime" />
+          </Variable>
+          <Variable Name="MinOut" />
+          <Variable Name="MaxOut" />
+          <Variable Name="Invert" />
+          <Variable Name="Update" />
+          <Variable Name="SetValue" />
+          <Variable Name="ActValue" />
+          <Variable Name="IntegrationPartPresetValue" />
+          <Variable Name="SetIntegrationPart" />
+          <Variable Name="HoldOut" />
+          <Variable Name="TrackingValue" />
+          <Variable Name="EnableTracking" />
+          <Variable Name="HoldIntegration" />
+          <Variable Name="Busy" />
+          <Variable Name="Active" />
+          <Variable Name="Error" />
+          <Variable Name="StatusID" />
+          <Variable Name="UpdateDone" />
+          <Variable Name="Out" />
+          <Variable Name="ControlError" />
+          <Variable Name="ProportionalPart" />
+          <Variable Name="IntegrationPart" />
+          <Variable Name="DerivativePart" />
+          <Variable Name="TrackingActive" />
+          <Variable Name="IntegrationStatus" />
+          <Variable Name="SystemReference" />
+          <Variable Name="Internal">
+            <Variable Name="CycleTime" />
+            <Variable Name="ParametersValid" />
+            <Variable Name="PIDParameters">
+              <Variable Name="Gain" />
+              <Variable Name="IntegrationTime" />
+              <Variable Name="DerivativeTime" />
+              <Variable Name="FilterTime" />
+            </Variable>
+            <Variable Name="MinOut" />
+            <Variable Name="MaxOut" />
+            <Variable Name="Invert" />
+            <Variable Name="ControlError" />
+            <Variable Name="ControlErrorOld" />
+            <Variable Name="Out" />
+            <Variable Name="HoldIntegration" />
+            <Variable Name="IntegrationPartPresetValue" />
+            <Variable Name="SetIntegrationPart" />
+            <Variable Name="SetIntegrationPartOld" />
+            <Variable Name="EnableTrackingOld" />
+            <Variable Name="PID_StatusID" />
+            <Variable Name="UpdateOld" />
+            <Variable Name="EnableOld" />
+            <Variable Name="EnableDone" />
+            <Variable Name="DisabledBusy" />
+            <Variable Name="CounterOld" />
+            <Variable Name="SysRefParaNew" />
+            <Variable Name="SystemReference">
+              <Variable Name="Numerator" />
+              <Variable Name="Denominator" />
+              <Variable Name="SampleTime" />
+              <Variable Name="CheckID" />
+              <Variable Name="Communication">
+                <Variable Name="ID" />
+                <Variable Name="Valid" />
+                <Variable Name="Counter" />
+              </Variable>
+            </Variable>
+          </Variable>
+        </Variable>
+        <Variable Name="BtnLock" />
+        <Variable Name="TempColdWaterIn" />
+        <Variable Name="ModLock" />
+      </GlobalVariables>
+      <Task Name="Simulation" />
+      <Task Name="AlarmX">
+        <Variable Name="MpAlarmXHistory_0">
+          <Variable Name="Export" />
+        </Variable>
+        <Variable Name="MpAlarmXHistory_1">
+          <Variable Name="Export" />
+        </Variable>
+      </Task>
+      <Task Name="Audit">
+        <Variable Name="FB_Audit">
+          <Variable Name="Export" />
+        </Variable>
+      </Task>
+    </Module>
+  </DefaultView>
+</OpcUaSource>

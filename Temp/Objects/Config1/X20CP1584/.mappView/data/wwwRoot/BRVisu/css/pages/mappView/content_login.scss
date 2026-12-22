@@ -1,0 +1,61 @@
+﻿@import "mixins.scss";
+#content_login_UserName {
+	@include elemHeight(30);
+}
+#content_login_UserName {
+	@include elemTop(80);
+}
+#content_login_UserName {
+	@include elemLeft(100);
+}
+#content_login_UserName {
+	@include elemWidth(210);
+}
+#content_login_UserName {
+		z-index: 0;
+}
+#content_login_LoginButton1 {
+	@include elemAutoWidth(100);
+}
+#content_login_LoginButton1 {
+	@include elemAutoHeight(30);
+}
+#content_login_LoginButton1 {
+	@include elemTop(180);
+}
+#content_login_LoginButton1 {
+	@include elemLeft(210);
+}
+#content_login_LoginButton1 {
+		z-index: 1;
+}
+#content_login_LogoutButton1 {
+	@include elemAutoWidth(100);
+}
+#content_login_LogoutButton1 {
+	@include elemAutoHeight(30);
+}
+#content_login_LogoutButton1 {
+	@include elemTop(180);
+}
+#content_login_LogoutButton1 {
+	@include elemLeft(100);
+}
+#content_login_LogoutButton1 {
+		z-index: 2;
+}
+#content_login_Password {
+	@include elemHeight(30);
+}
+#content_login_Password {
+	@include elemTop(125);
+}
+#content_login_Password {
+	@include elemLeft(100);
+}
+#content_login_Password {
+	@include elemWidth(210);
+}
+#content_login_Password {
+		z-index: 3;
+}

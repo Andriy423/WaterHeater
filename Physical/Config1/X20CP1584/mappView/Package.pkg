@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio FileVersion="4.9"?>
+<Package SubType="mappViewControl" PackageType="mappViewControl" xmlns="http://br-automation.co.at/AS/Package">
+  <Objects>
+    <Object Type="File">Config.mappviewcfg</Object>
+    <Object Type="File">Visualizat.vis</Object>
+    <Object Type="File">content_main.binding</Object>
+    <Object Type="File">content_main.eventbinding</Object>
+    <Object Type="File">content_valve4.binding</Object>
+    <Object Type="File">content_valve1.binding</Object>
+    <Object Type="File">content_valve2.binding</Object>
+    <Object Type="File">content_valve3.binding</Object>
+    <Object Type="File">content_pump.binding</Object>
+    <Object Type="File">content_avalve_steam.binding</Object>
+    <Object Type="File">content_avalve_water.binding</Object>
+    <Object Type="File">content_tank.binding</Object>
+    <Object Type="File">content_heater.binding</Object>
+    <Object Type="File">content_settings.binding</Object>
+    <Object Type="File">content_alarm.binding</Object>
+    <Object Type="File">content_alarm.eventbinding</Object>
+    <Object Type="File">content_header.binding</Object>
+    <Object Type="File">content_header.eventbinding</Object>
+    <Object Type="File">content_alarm_history.binding</Object>
+    <Object Type="File">content_login.binding</Object>
+    <Object Type="File">content_simulation.binding</Object>
+    <Object Type="File">content_alarm_history.eventbinding</Object>
+    <Object Type="File">content_history.binding</Object>
+    <Object Type="File">content_history.eventbinding</Object>
+    <Object Type="File">content_1.eventbinding</Object>
+    <Object Type="File">content_2.binding</Object>
+    <Object Type="File">content_analog_settings.eventbinding</Object>
+    <Object Type="File">content_analog_settings.binding</Object>
+    <Object Type="File">content_settings_heater_control.binding</Object>
+    <Object Type="File">content_settings_heater.binding</Object>
+    <Object Type="File">content_settings_tank_temp.binding</Object>
+    <Object Type="File">content_settings_tank_level.binding</Object>
+    <Object Type="File">content_settings_in_consumption.binding</Object>
+    <Object Type="File">content_settings_out_consumption.binding</Object>
+    <Object Type="File">content_settings_out_temp.binding</Object>
+    <Object Type="File">content_settings_out_pressure.binding</Object>
+    <Object Type="File">content_settings_avalve_water.binding</Object>
+    <Object Type="File">content_settings_avalve_steam.binding</Object>
+    <Object Type="File">content_digital_settings.binding</Object>
+  </Objects>
+</Package>

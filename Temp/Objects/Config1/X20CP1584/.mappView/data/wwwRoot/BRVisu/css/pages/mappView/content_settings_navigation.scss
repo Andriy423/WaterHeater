@@ -1,0 +1,55 @@
+﻿@import "mixins.scss";
+#content_settings_navigation_NavigationButton2 {
+	@include elemTop(90);
+}
+#content_settings_navigation_NavigationButton2 {
+	@include elemLeft(10);
+}
+#content_settings_navigation_NavigationButton2 {
+	@include elemAutoWidth(140);
+}
+#content_settings_navigation_NavigationButton2 {
+	@include elemAutoHeight(83);
+}
+#content_settings_navigation_NavigationButton2 {
+		z-index: 0;
+}
+#content_settings_navigation_NavigationButton2 {
+	@include border-radius(5px);
+}
+#content_settings_navigation_NavigationButton3 {
+	@include elemTop(180);
+}
+#content_settings_navigation_NavigationButton3 {
+	@include elemLeft(10);
+}
+#content_settings_navigation_NavigationButton3 {
+	@include elemAutoWidth(140);
+}
+#content_settings_navigation_NavigationButton3 {
+	@include elemAutoHeight(83);
+}
+#content_settings_navigation_NavigationButton3 {
+		z-index: 1;
+}
+#content_settings_navigation_NavigationButton3 {
+	@include border-radius(5px);
+}
+#content_settings_navigation_NavigationButton1 {
+	@include elemTop(0);
+}
+#content_settings_navigation_NavigationButton1 {
+	@include elemLeft(10);
+}
+#content_settings_navigation_NavigationButton1 {
+	@include elemAutoWidth(140);
+}
+#content_settings_navigation_NavigationButton1 {
+	@include elemAutoHeight(83);
+}
+#content_settings_navigation_NavigationButton1 {
+		z-index: 2;
+}
+#content_settings_navigation_NavigationButton1 {
+	@include border-radius(5px);
+}

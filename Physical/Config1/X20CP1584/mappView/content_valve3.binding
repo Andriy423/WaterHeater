@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BindingsSet id="content_valve3_binding" xmlns="http://www.br-automation.com/iat2015/binding/engineering/v2" xmlns:bt="http://www.br-automation.com/iat2015/bindingListTypes/engineering/v2" xmlns:be="http://www.br-automation.com/iat2015/bindingListEmbedded/engineering/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Bindings>
+
+
+
+
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:ctrlValveOut2.v.State" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_valve3" widgetRefId="ImageList3" attribute="selectedIndex" />
+</Binding>
+
+
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:ctrlValveOut2.v.OutputClose.Signal.PrepVal" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_valve3" widgetRefId="ToggleButton2" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:ctrlValveOut2.v.OutputOpen.Signal.PrepVal" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_valve3" widgetRefId="ToggleButton1" attribute="value" />
+</Binding>
+</Bindings>
+</BindingsSet>

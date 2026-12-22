@@ -1,0 +1,70 @@
+﻿@import "mixins.scss";
+#content_valve2_ImageList5 {
+	@include elemTop(100);
+}
+#content_valve2_ImageList5 {
+	@include elemLeft(160);
+}
+#content_valve2_ImageList5 {
+	@include elemWidth(80);
+}
+#content_valve2_ImageList5 {
+	@include elemHeight(60);
+}
+#content_valve2_ImageList5 {
+		z-index: 0;
+}
+#content_valve2_Label12 {
+	@include elemAutoHeight(30);
+}
+#content_valve2_Label12 {
+	@include elemTop(60);
+}
+#content_valve2_Label12 {
+	@include elemLeft(140);
+}
+#content_valve2_Label12 {
+	@include elemAutoWidth(125);
+}
+#content_valve2_Label12 {
+		z-index: 1;
+}
+#content_valve2_Label12 {
+		border-width: 0px;
+}
+#content_valve2_Label12 {
+	@include text-alignment-all('center');
+}
+#content_valve2_Label12 {
+		font-size: 20px;
+}
+#content_valve2_ToggleButton1 {
+	@include elemAutoWidth(100);
+}
+#content_valve2_ToggleButton1 {
+	@include elemAutoHeight(30);
+}
+#content_valve2_ToggleButton1 {
+	@include elemTop(235);
+}
+#content_valve2_ToggleButton1 {
+	@include elemLeft(90);
+}
+#content_valve2_ToggleButton1 {
+		z-index: 2;
+}
+#content_valve2_ToggleButton2 {
+	@include elemAutoWidth(100);
+}
+#content_valve2_ToggleButton2 {
+	@include elemAutoHeight(30);
+}
+#content_valve2_ToggleButton2 {
+	@include elemTop(235);
+}
+#content_valve2_ToggleButton2 {
+	@include elemLeft(235);
+}
+#content_valve2_ToggleButton2 {
+		z-index: 3;
+}

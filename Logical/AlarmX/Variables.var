@@ -1,0 +1,12 @@
+VAR
+	QueryDelay : TON := (PT:=T#1s);
+	MpAlarmXCore_0 : MpAlarmXCore;
+	MpAlarmXHistory_0 : MpAlarmXHistory;
+	MpAlarmXQuery_0 : MpAlarmXQuery;
+	NotAcknowledgedAlarms : ARRAY[0..99] OF STRING[100];
+	LanguageCode : STRING[20];
+	MpAlarmXCore_1 : MpAlarmXCore;
+	MpAlarmXHistory_1 : MpAlarmXHistory;
+	MpAlarmXQuery_1 : MpAlarmXQuery;
+	QueryDelay_1 : TON := (PT:=T#1s);
+END_VAR

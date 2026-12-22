@@ -1,0 +1,105 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<EventBindingSet id="content_analog_settings_eventbinding" xmlns="http://www.br-automation.com/iat2014/eventbinding/v2" xmlns:types="http://www.br-automation.com/iat2015/widgetTypes/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Bindings>
+    <EventBinding id="content_analog_settings.Image1.Click">
+      <Source xsi:type="widgets.brease.Image.Event" contentRefId="content_analog_settings" widgetRefId="Image1" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="clientSystem.Action">
+            <Method xsi:type="clientSystem.Action.OpenDialog" dialogId="dialog_settings_heater" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_analog_settings.Image2.Click">
+      <Source xsi:type="widgets.brease.Image.Event" contentRefId="content_analog_settings" widgetRefId="Image2" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="clientSystem.Action">
+            <Method xsi:type="clientSystem.Action.OpenDialog" dialogId="dialog_settings_heater_control" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_analog_settings.Image3.Click">
+      <Source xsi:type="widgets.brease.Image.Event" contentRefId="content_analog_settings" widgetRefId="Image3" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="clientSystem.Action">
+            <Method xsi:type="clientSystem.Action.OpenDialog" dialogId="dialog_settings_out_temp" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_analog_settings.Image4.Click">
+      <Source xsi:type="widgets.brease.Image.Event" contentRefId="content_analog_settings" widgetRefId="Image4" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="clientSystem.Action">
+            <Method xsi:type="clientSystem.Action.OpenDialog" dialogId="dialog_settings_tank_temp" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_analog_settings.Image5.Click">
+      <Source xsi:type="widgets.brease.Image.Event" contentRefId="content_analog_settings" widgetRefId="Image5" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="clientSystem.Action">
+            <Method xsi:type="clientSystem.Action.OpenDialog" dialogId="dialog_settings_out_pressure" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_analog_settings.Image6.Click">
+      <Source xsi:type="widgets.brease.Image.Event" contentRefId="content_analog_settings" widgetRefId="Image6" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="clientSystem.Action">
+            <Method xsi:type="clientSystem.Action.OpenDialog" dialogId="dialog_settings_tank_level" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_analog_settings.Image7.Click">
+      <Source xsi:type="widgets.brease.Image.Event" contentRefId="content_analog_settings" widgetRefId="Image7" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="clientSystem.Action">
+            <Method xsi:type="clientSystem.Action.OpenDialog" dialogId="dialog_settings_in_consumption" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_analog_settings.Image8.Click">
+      <Source xsi:type="widgets.brease.Image.Event" contentRefId="content_analog_settings" widgetRefId="Image8" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="clientSystem.Action">
+            <Method xsi:type="clientSystem.Action.OpenDialog" dialogId="dialog_settings_out_consumption" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_analog_settings.Image9.Click">
+      <Source xsi:type="widgets.brease.Image.Event" contentRefId="content_analog_settings" widgetRefId="Image9" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="clientSystem.Action">
+            <Method xsi:type="clientSystem.Action.OpenDialog" dialogId="dialog_settings_avalve_water" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_analog_settings.Image10.Click">
+      <Source xsi:type="widgets.brease.Image.Event" contentRefId="content_analog_settings" widgetRefId="Image10" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="clientSystem.Action">
+            <Method xsi:type="clientSystem.Action.OpenDialog" dialogId="dialog_settings_avalve_steam" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+  </Bindings>
+</EventBindingSet>

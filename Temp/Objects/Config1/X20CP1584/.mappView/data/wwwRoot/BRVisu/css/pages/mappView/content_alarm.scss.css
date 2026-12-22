@@ -1,0 +1,171 @@
+#content_alarm_GroupBox1 {
+  top: 20px;
+  position: absolute;
+}
+
+#content_alarm_GroupBox1 {
+  left: 20px;
+  position: absolute;
+}
+
+#content_alarm_GroupBox1 {
+  width: 1560px;
+}
+
+#content_alarm_GroupBox1 {
+  height: 740px;
+}
+
+#content_alarm_GroupBox1 {
+  z-index: 0;
+}
+
+#content_alarm_Button1 {
+  height: 30px;
+}
+
+#content_alarm_Button1 {
+  top: 400px;
+  position: absolute;
+}
+
+#content_alarm_Button1 {
+  left: 1259px;
+  position: absolute;
+}
+
+#content_alarm_Button1 {
+  width: 121px;
+}
+
+#content_alarm_Button1 {
+  z-index: 4;
+}
+
+#content_alarm_Button1 {
+  border-radius: 5px;
+}
+
+#content_alarm_AlarmList1 {
+  top: 47px;
+  position: absolute;
+}
+
+#content_alarm_AlarmList1 {
+  left: 120px;
+  position: absolute;
+}
+
+#content_alarm_AlarmList1 {
+  width: 1300px;
+}
+
+#content_alarm_AlarmList1 {
+  height: 570px;
+}
+
+#content_alarm_AlarmList1 {
+  z-index: 0;
+}
+
+#content_alarm_AlarmListItem1 {
+  width: 300px;
+}
+
+#content_alarm_AlarmListItem1 {
+  z-index: 0;
+}
+
+#content_alarm_AlarmListItem2 {
+  width: 300px;
+}
+
+#content_alarm_AlarmListItem2 {
+  z-index: 1;
+}
+
+#content_alarm_AlarmListItem3 {
+  width: 300px;
+}
+
+#content_alarm_AlarmListItem3 {
+  z-index: 2;
+}
+
+#content_alarm_MomentaryPushButton1 {
+  height: 30px;
+}
+
+#content_alarm_MomentaryPushButton1 {
+  top: 200px;
+  position: absolute;
+}
+
+#content_alarm_MomentaryPushButton1 {
+  left: 1259px;
+  position: absolute;
+}
+
+#content_alarm_MomentaryPushButton1 {
+  width: 121px;
+}
+
+#content_alarm_MomentaryPushButton1 {
+  z-index: 1;
+}
+
+#content_alarm_MomentaryPushButton1 {
+  border-radius: 5px;
+}
+
+#content_alarm_MomentaryPushButton2 {
+  height: 30px;
+}
+
+#content_alarm_MomentaryPushButton2 {
+  top: 150px;
+  position: absolute;
+}
+
+#content_alarm_MomentaryPushButton2 {
+  left: 1259px;
+  position: absolute;
+}
+
+#content_alarm_MomentaryPushButton2 {
+  width: 121px;
+}
+
+#content_alarm_MomentaryPushButton2 {
+  z-index: 2;
+}
+
+#content_alarm_MomentaryPushButton2 {
+  border-radius: 5px;
+}
+
+#content_alarm_NavigationButton1 {
+  height: 30px;
+}
+
+#content_alarm_NavigationButton1 {
+  top: 300px;
+  position: absolute;
+}
+
+#content_alarm_NavigationButton1 {
+  left: 1259px;
+  position: absolute;
+}
+
+#content_alarm_NavigationButton1 {
+  width: 121px;
+}
+
+#content_alarm_NavigationButton1 {
+  z-index: 3;
+}
+
+#content_alarm_NavigationButton1 {
+  border-radius: 5px;
+}

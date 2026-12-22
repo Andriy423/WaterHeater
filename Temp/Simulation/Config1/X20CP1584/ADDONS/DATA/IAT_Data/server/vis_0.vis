@@ -1,0 +1,121 @@
+
+<vdef:Visualization id="vis_0" xmlns:vdef="http://www.br-automation.com/iat2015/visualizationDefinition/v2">
+  <StartPage pageRefId="page_main" />
+  <Pages>
+    <Page refId="page_main" />
+    <Page refId="page_alarm" />
+    <Page refId="page_alarm_history" />
+    <Page refId="page_history" />
+    <Page refId="page_settings" />
+    <Page refId="page_analog_settings" />
+    <Page refId="page_digital_settings" />
+  </Pages>
+  <Navigations />
+  <BindingsSets>
+    <BindingsSet refId="-1521072277" />
+    <BindingsSet refId="1168164559" />
+    <BindingsSet refId="448305378" />
+    <BindingsSet refId="216828230" />
+    <BindingsSet refId="-1425919785" />
+    <BindingsSet refId="-553879919" />
+    <BindingsSet refId="3900834" />
+    <BindingsSet refId="-1381580217" />
+    <BindingsSet refId="-30103680" />
+    <BindingsSet refId="1301583360" />
+    <BindingsSet refId="289014769" />
+    <BindingsSet refId="1172833783" />
+    <BindingsSet refId="-288335073" />
+    <BindingsSet refId="480456492" />
+    <BindingsSet refId="-433397049" />
+    <BindingsSet refId="-1716278369" />
+    <BindingsSet refId="-200725662" />
+    <BindingsSet refId="-1285506712" />
+    <BindingsSet refId="-1213632926" />
+    <BindingsSet refId="2026007509" />
+    <BindingsSet refId="-2122410771" />
+    <BindingsSet refId="-1910034667" />
+    <BindingsSet refId="-924519565" />
+    <BindingsSet refId="-258871813" />
+    <BindingsSet refId="1220634684" />
+    <BindingsSet refId="-1515611901" />
+    <BindingsSet refId="590566918" />
+    <BindingsSet refId="950543773" />
+    <BindingsSet refId="1640211896" />
+    <BindingsSet refId="-237422414" />
+  </BindingsSets>
+  <EventBindingsSets>
+    <EventBindingsSet refId="1663785035" />
+    <EventBindingsSet refId="-132449305" />
+    <EventBindingsSet refId="-1180450905" />
+    <EventBindingsSet refId="-1698819582" />
+    <EventBindingsSet refId="-1792842212" />
+    <EventBindingsSet refId="-611679951" />
+    <EventBindingsSet refId="-1046570352" />
+  </EventBindingsSets>
+  <Dialogs>
+    <Dialog refId="dialog_heater" />
+    <Dialog refId="dialog_tank" />
+    <Dialog refId="dialog_avalve_steam" />
+    <Dialog refId="dialog_avalve_water" />
+    <Dialog refId="dialog_valve1" />
+    <Dialog refId="dialog_valve2" />
+    <Dialog refId="dialog_valve3" />
+    <Dialog refId="dialog_valve4" />
+    <Dialog refId="dialog_pump" />
+    <Dialog refId="dialog_login" />
+    <Dialog refId="dialog_settings_heater_control" />
+    <Dialog refId="dialog_settings_tank_temp" />
+    <Dialog refId="dialog_settings_tank_level" />
+    <Dialog refId="dialog_settings_out_temp" />
+    <Dialog refId="dialog_settings_out_pressure" />
+    <Dialog refId="dialog_settings_out_consumption" />
+    <Dialog refId="dialog_settings_in_consumption" />
+    <Dialog refId="dialog_settings_heater" />
+    <Dialog refId="dialog_settings_avalve_water" />
+    <Dialog refId="dialog_settings_avalve_steam" />
+  </Dialogs>
+  <Contents>
+    <Content refId="content_main" />
+    <Content refId="content_heater" />
+    <Content refId="content_tank" />
+    <Content refId="content_avalve_steam" />
+    <Content refId="content_avalve_water" />
+    <Content refId="content_valve1" />
+    <Content refId="content_valve2" />
+    <Content refId="content_valve3" />
+    <Content refId="content_valve4" />
+    <Content refId="content_pump" />
+    <Content refId="content_alarm_history" />
+    <Content refId="content_history" />
+    <Content refId="content_login" />
+    <Content refId="content_alarm" />
+    <Content refId="content_settings_navigation" />
+    <Content refId="content_analog_settings" />
+    <Content refId="content_digital_settings" />
+    <Content refId="content_settings" />
+    <Content refId="content_settings_heater_control" />
+    <Content refId="content_settings_heater" />
+    <Content refId="content_settings_tank_temp" />
+    <Content refId="content_settings_tank_level" />
+    <Content refId="content_settings_in_consumption" />
+    <Content refId="content_settings_out_consumption" />
+    <Content refId="content_settings_out_temp" />
+    <Content refId="content_settings_out_pressure" />
+    <Content refId="content_settings_avalve_water" />
+    <Content refId="content_settings_avalve_steam" />
+  </Contents>
+  <SnippetsSets />
+  <VariablesSets />
+  <ExpressionsSets />
+  <Configurations>
+    <Configuration key="activityCount" value="false" />
+    <Gestures>
+      <!--<SystemGesture1 touchPoints="2" />
+		  <SystemGesture2 touchPoints="2" />
+		  <SystemGesture3 touchPoints="2" />-->
+    </Gestures>
+    <VirtualKeyboards>
+      <!--<InputProcessing onKeyDown="true" />-->
+    </VirtualKeyboards>
+  </Configurations>
+</vdef:Visualization>

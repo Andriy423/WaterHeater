@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio FileVersion="4.9"?>
+<Package SubType="PagesPackage" PackageType="PagesPackage" xmlns="http://br-automation.co.at/AS/Package">
+  <Objects>
+    <Object Type="Package" Description="AreaContents">AreaContents</Object>
+    <Object Type="Package">PageMain</Object>
+    <Object Type="Package">PageAlarm</Object>
+    <Object Type="Package">PageAlarmHistory</Object>
+    <Object Type="Package">PageHistory</Object>
+    <Object Type="Package">PageSettings</Object>
+    <Object Type="Package">PageAnalogSettings</Object>
+    <Object Type="Package">PageDigitalSetings</Object>
+  </Objects>
+</Package>

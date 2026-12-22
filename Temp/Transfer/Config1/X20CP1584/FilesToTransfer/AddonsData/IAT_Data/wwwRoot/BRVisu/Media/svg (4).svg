@@ -1,0 +1,10 @@
+<svg width="200" height="200" xmlns="http://www.w3.org/2000/svg">
+ <g>
+  <title>Layer 1</title>
+  <ellipse stroke="#000" ry="13.5" rx="47" id="svg_1" cy="310.1" cx="328.99999" fill="#000000" opacity="0.5"/>
+  <path id="svg_7" d="m423.99999,324.6c-25.96685,0 -47,-6.26519 -47,-14c0,-7.73481 21.03315,-14 47,-14c25.96685,0 47,6.26519 47,14c0,7.73481 -21.03315,14 -47,14z" stroke="#000" fill="#000000" opacity="0.5"/>
+  <ellipse opacity="0.5" fill="#000000" cx="59.59997" cy="113.1" id="svg_2" rx="40" ry="11.5" stroke="#000"/>
+  <ellipse opacity="0.5" fill="#000000" cx="140.59997" cy="113.1" id="svg_4" rx="40" ry="11.5" stroke="#000"/>
+ </g>
+
+</svg>

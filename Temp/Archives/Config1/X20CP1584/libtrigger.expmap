@@ -1,0 +1,6 @@
+{
+  global:
+    EDGE_TRIG;
+  local:
+    *;
+ };

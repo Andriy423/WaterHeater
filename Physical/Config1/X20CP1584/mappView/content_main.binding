@@ -1,0 +1,237 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BindingsSet id="content_main_binding" xmlns="http://www.br-automation.com/iat2015/binding/engineering/v2" xmlns:bt="http://www.br-automation.com/iat2015/bindingListTypes/engineering/v2" xmlns:be="http://www.br-automation.com/iat2015/bindingListEmbedded/engineering/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<Bindings>
+
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+		
+		
+		
+		
+		
+
+
+
+		
+		
+		
+		
+		
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:ctrlValveHeater.v.State" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList6" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:ctrlValveOut2.v.State" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList4" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:ctrlValveOut1.v.State" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList3" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:ctrlValveOut3.v.State" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList5" attribute="selectedIndex" />
+</Binding>
+
+
+
+
+
+
+
+
+
+
+
+
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:Heater.Temp.Signal.LogVal" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="NumericOutput6" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:Tank.LevelViz" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ProgressBar1" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:Tank.Temp.Signal.LogVal" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="NumericOutput9" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:Pump.TempOut.Signal.LogVal" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="NumericOutput3" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:Tank.HighLevelAlarm.Signal.LogVal" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="Label3" attribute="visible" />
+</Binding>
+
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:MotorMixerRun.Signal.LogVal" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList2" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:EmergencyStop" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ToggleButton3" attribute="value" />
+</Binding>
+
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:rectNormal[2]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="Rectangle7" attribute="visible" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:rectAlarm[2]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="Rectangle6" attribute="visible" />
+</Binding>
+
+
+
+
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:Pump.CtrlMotor.m.State" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList1" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:simPosSteamIn" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="NumericOutput8" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:simPosWaterIn" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="NumericOutput7" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:Heater.ConsumptionIn.Signal.LogVal" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="NumericOutput5" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:Pump.ConsumptionOut.Signal.LogVal" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="NumericOutput2" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:Pump.PressureOut.Signal.LogVal" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="NumericOutput4" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:OpMode" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ButtonBar1" attribute="selectedIndex" />
+</Binding>
+
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:rectNormal[3]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="Rectangle22" attribute="visible" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:rectAlarm[3]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="Rectangle21" attribute="visible" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:rectNormal[4]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="Rectangle24" attribute="visible" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:rectAlarm[4]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="Rectangle23" attribute="visible" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:rectAlarm[5]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="Rectangle19" attribute="visible" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:rectNormal[5]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="Rectangle20" attribute="visible" />
+</Binding>
+
+
+
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:ctrlAValveWater.av.State" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList8" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:ctrlAValveSteam.av.State" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList7" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:OpMode" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="DropDownBox1" attribute="selectedIndex" />
+</Binding>
+
+
+
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:ModLock" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ToggleButton6" attribute="enable" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:ModLock" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ToggleButton5" attribute="enable" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:rectNormal[1]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="Rectangle4" attribute="visible" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:rectAlarm[1]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="Rectangle3" attribute="visible" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:rectAlarm[0]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="Rectangle5" attribute="visible" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:rectNormal[0]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="Rectangle8" attribute="visible" />
+</Binding>
+</Bindings>
+</BindingsSet>
