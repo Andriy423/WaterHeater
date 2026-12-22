@@ -58,7 +58,7 @@
 					<File Name="-237422414.binding" Size="91940" HashValue="C6BC6A30ABB538C75507F4BB3F1ACBB1" ProjectDependent="1"/>
 					<File Name="-258871813.binding" Size="5146" HashValue="16A64DA1F530D088A50824AA7688D5DC" ProjectDependent="1"/>
 					<File Name="-288335073.binding" Size="492" HashValue="F752EF3139AD86CFB86AD36311EDDFD7" ProjectDependent="1"/>
-					<File Name="-30103680.binding" Size="3524" HashValue="2BEDAD2772C173DBB7AF7D73A65A88E2" ProjectDependent="1"/>
+					<File Name="-30103680.binding" Size="2010" HashValue="0928C7E059E6A41EFE5E3E4FCE19F00E" ProjectDependent="1"/>
 					<File Name="-433397049.binding" Size="868" HashValue="212BB6B76D263F6685D54758000A1C95" ProjectDependent="1"/>
 					<File Name="-553879919.binding" Size="2736" HashValue="738115405C8FA737C6B735AA8A011DBA" ProjectDependent="1"/>
 					<File Name="-611679951.eventbinding" Size="138" HashValue="D663B1D65D9EFA72DD6B79CEB92E1A4A" ProjectDependent="1"/>
@@ -72,7 +72,7 @@
 					<File Name="2026007509.binding" Size="5159" HashValue="A691BF8CDB0A300E61FF0D814579E6EC" ProjectDependent="1"/>
 					<File Name="216828230.binding" Size="2730" HashValue="6900BA8860952327DD1B01D2D99535E4" ProjectDependent="1"/>
 					<File Name="289014769.binding" Size="10874" HashValue="2EA813314652E5CFDAB3B1755FCC1B72" ProjectDependent="1"/>
-					<File Name="3900834.binding" Size="2726" HashValue="02C30A740360EA5D2CE0EA68749D338A" ProjectDependent="1"/>
+					<File Name="3900834.binding" Size="2632" HashValue="253538ECD899E7B8FFED897BA2EAFB11" ProjectDependent="1"/>
 					<File Name="448305378.binding" Size="4077" HashValue="EB81FF2EE30C30E0AD4E2FF45E17F2A7" ProjectDependent="1"/>
 					<File Name="480456492.binding" Size="512" HashValue="86603B5284E34A6707D4BD8D31811B00" ProjectDependent="1"/>
 					<File Name="590566918.binding" Size="5080" HashValue="C73AAAD9DF616273BE637DB6BF9BE68A" ProjectDependent="1"/>
@@ -632,7 +632,7 @@
 						</Folder>
 						<Folder Name="release" ProjectDependent="1">
 							<File Name="brease.js" Size="1267045" HashValue="4FCDE038ADE47F6C9CD4D9CC489BFD5A" ProjectDependent="1"/>
-							<File Name="brease_core.min.css" Size="545399" HashValue="3F88B4142ECC130C9E8406B4BAFE7F8F" ProjectDependent="1"/>
+							<File Name="brease_core.min.css" Size="545180" HashValue="6B589FA03D5DCF73CB81BC1E30B7F646" ProjectDependent="1"/>
 						</Folder>
 						<Folder Name="system" ProjectDependent="1">
 							<Folder Name="brease" ProjectDependent="1">
@@ -2458,7 +2458,7 @@
 							<File Name="content_valve1.html" Size="1377" HashValue="B29F6B770E7238A259557387C30B0F91" ProjectDependent="1"/>
 							<File Name="content_valve2.html" Size="1377" HashValue="4A195EBBEC38D5A2B30B313029FB84DD" ProjectDependent="1"/>
 							<File Name="content_valve3.html" Size="1377" HashValue="C44C425D7DE3803B07A9FF53E5BD2A78" ProjectDependent="1"/>
-							<File Name="content_valve4.html" Size="2066" HashValue="8C311B3F7DAE51911B2787EEEAF5E1A2" ProjectDependent="1"/>
+							<File Name="content_valve4.html" Size="1377" HashValue="F60DB882A3599F692D0BAD673D1319CF" ProjectDependent="1"/>
 						</Folder>
 					</Folder>
 					<Folder Name="server" ProjectDependent="1">
@@ -2532,12 +2532,12 @@
 					</Folder>
 				</Folder>
 			</Folder>
-			<Folder Name="OPCUA" ProjectDependent="1">
-				<Folder Name="NodeSet" ProjectDependent="1" IsGroup="1">
-					<Folder Name="Generated" ProjectDependent="1" IsGroup="1">
-						<File Name="OpcUaMap.uar.gz" Size="2280" HashValue="9F267A745564CA0B40ED467CD54B2CBC" ProjectDependent="1"/>
+			<Folder Name="OPCUA" ProjectDependent="1" IsGroup="1">
+				<Folder Name="NodeSet" ProjectDependent="1">
+					<Folder Name="Generated" ProjectDependent="1">
+						<File Name="OpcUaMap.uar.gz" Size="2279" HashValue="AFA174BB680C0E1FE926C5289BF56E51" ProjectDependent="1"/>
 					</Folder>
-					<Folder Name="Vendor" ProjectDependent="1" IsGroup="1">
+					<Folder Name="Vendor" ProjectDependent="1">
 						<File Name="plc.aprol.uanodeset" Size="6712" HashValue="08ADF5B15D3AF0566E164F0E4D4FB418" ProjectDependent="1"/>
 						<File Name="plc.br.pv.uanodeset" Size="7103" HashValue="682E7CDF6F09940F70D6CA1CC158D516" ProjectDependent="1"/>
 						<File Name="plc.plcopen.pv.uanodeset" Size="19824" HashValue="0ACC12204AA326E4FC509E697ACBB201" ProjectDependent="1"/>

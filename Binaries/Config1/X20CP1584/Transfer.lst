@@ -14,6 +14,7 @@
   <Operation Delete="mvLoader.br"/>
   <Operation Delete="MpAudit.br"/>
   <Operation Delete="MpAlarmX.br"/>
+  <Operation Delete="Heater.br"/>
   <Operation Delete="MTBasics.br"/>
   <Operation Delete="brsystem.br"/>
   <Operation Delete="arssl.br"/>
@@ -60,7 +61,6 @@
   <Operation Download="ashwac.br" Memory="UserROM"/>
   <Operation Download="standard.br" Memory="UserROM"/>
   <Operation Download="trigger.br" Memory="UserROM"/>
-  <Operation Download="Heater.br" Memory="UserROM"/>
   <Operation Download="MTTypes.br" Memory="UserROM"/>
   <Operation Download="AlarmCore.br" Memory="UserROM"/>
   <Operation Download="AlarmHist.br" Memory="UserROM"/>
@@ -71,6 +71,7 @@
   <Operation Download="arssl.br" Memory="UserROM"/>
   <Operation Download="brsystem.br" Memory="UserROM"/>
   <Operation Download="MTBasics.br" Memory="UserROM"/>
+  <Operation Download="Heater.br" Memory="UserROM"/>
   <Operation Download="MpAlarmX.br" Memory="UserROM"/>
   <Operation Download="MpAudit.br" Memory="UserROM"/>
   <Operation Download="mvLoader.br" Memory="UserROM"/>

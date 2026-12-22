@@ -1,5 +1,6 @@
 $(AS_PROJECT_PATH)/Logical/Global.var
 $(AS_PROJECT_PATH)/Logical/Libraries/Heater/Valve.typ
+$(AS_PROJECT_PATH)/Logical/Libraries/standard/standard.fun
 $(AS_PROJECT_PATH)/Logical/Libraries/Heater/Signals.typ
 $(AS_PROJECT_PATH)/Logical/Libraries/Heater/Heater.fun
 $(AS_PROJECT_PATH)/Logical/Libraries/Heater/Motor.typ

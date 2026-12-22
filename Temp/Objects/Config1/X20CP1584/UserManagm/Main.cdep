@@ -40,6 +40,7 @@ $(AS_TEMP_PATH)/includes/mtbasics.h
 $(AS_TEMP_PATH)/includes/timer.h
 $(AS_TEMP_PATH)/includes/trigger.h
 $(AS_TEMP_PATH)/includes/heater.h
+$(AS_TEMP_PATH)/includes/standard.h
 $(AS_TEMP_PATH)/includes/mpcomponentsvar.h
 $(AS_TEMP_PATH)/includes/globaltyp.h
 $(AS_TEMP_PATH)/includes/globalvar.h

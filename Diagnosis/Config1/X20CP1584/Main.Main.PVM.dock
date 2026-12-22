@@ -1,3 +1,56 @@
 WATCH Ver=2.00 PLCName=PLC1 CPUName=CPU TaskName=Main 
 Position X=0 Y=0 Width=0 Height=0 TabWidth Name=250 Type=0 Scope=0 Force=0 Index=0 ASCIIString=0
                                     name                                     type force                                                            value level type len format place expand specs
+                            IsSimulation                                     BOOL    0 "                                                           FALSE"    0    1    1    2    0    0         
+                           ctrlValveOut1                                ValveCtrl    0 "                                                               *"    0   24    1    0    0    1         
+                                       v                              ValveStruct    0 "                                                               *"    1   24    1    0    0    1         
+                                   State                                     DINT    0 "                                                               3"    2    4    1   10    0    0 e,0,VALV
+
+                                     Cmd                                     DINT    0 "                                                               0"    2    4    1   10    0    0 e,0,VALV
+
+                                  Config                              ValveConfig    0 "                                                               *"    2   24    1    0    0    1         
+                                  Enable                                     BOOL    0 "                                                            TRUE"    3    1    1    2    0    0         
+                           FeedbackDelay                                     REAL    0 "                                                             5.0"    3    8    1   10    0    0         
+                                  Errors                              ValveErrors    0 "                                                               *"    2   24    1    0    0    1         
+                                 ErrOpen                                     BOOL    0 "                                                           FALSE"    3    1    1    2    0    0         
+                                ErrClose                                     BOOL    0 "                                                           FALSE"    3    1    1    2    0    0         
+                            LoseFeedback                                     BOOL    0 "                                                           FALSE"    3    1    1    2    0    0         
+                                 TimerFB                                      TON    0 "                                                               *"    2   24    1    0    0    1         
+                                      IN                                     BOOL    0 "                                                            TRUE"    3    1    1    2    0    0         
+                                      PT                                     TIME    0 "                                                           T#05s"    3   12    1    1    0    0         
+                                       Q                                     BOOL    0 "                                                           FALSE"    3    1    1    2    0    0         
+                                      ET                                     TIME    0 "                                                           T#0ms"    3   12    1    1    0    0         
+                               StartTime                                     TIME    0 "                                                           T#0ms"    3   12    1    1    0    0         
+                                       M                                     BOOL    0 "                                                           FALSE"    3    1    1    2    0    0         
+                                 Restart                                    UDINT    0 "                                                               0"    3    7    1   10    0    1         
+                       IntermediateValue                                     BOOL    0 "                                                               *"    4    1    1    2    0    0         
+                                  Config                  DigitalSignalConfig_typ    0 "                                                               *"    3   24    1    0    0    1         
+                                 Inverse                                     BOOL    0 "                                                               *"    4    1    1    2    0    0         
+                             InputClosed                         DISignalHandling    0 "                                                               *"    2   24    1    0    0    1         
+                                  Signal                        DigitalSignal_typ    0 "                                                               *"    3   24    1    0    0    1         
+                                  LogVal                                     BOOL    0 "                                                               *"    4    1    1    2    0    0         
+                                 PhysVal                                     BOOL    0 "                                                               *"    4    1    1    2    0    0         
+                                 PrepVal                                     BOOL    0 "                                                               *"    4    1    1    2    0    0         
+                                   Force                                     BOOL    0 "                                                               *"    4    1    1    2    0    0         
+                       IntermediateValue                                     BOOL    0 "                                                               *"    4    1    1    2    0    0         
+                                  Config                  DigitalSignalConfig_typ    0 "                                                               *"    3   24    1    0    0    1         
+                                 Inverse                                     BOOL    0 "                                                               *"    4    1    1    2    0    0         
+                              OutputOpen                         DOSignalHandling    0 "                                                               *"    2   24    1    0    0    1         
+                                  Signal                        DigitalSignal_typ    0 "                                                               *"    3   24    1    0    0    1         
+                                  LogVal                                     BOOL    0 "                                                               *"    4    1    1    2    0    0         
+                                 PhysVal                                     BOOL    0 "                                                               *"    4    1    1    2    0    0         
+                                 PrepVal                                     BOOL    0 "                                                               *"    4    1    1    2    0    0         
+                                   Force                                     BOOL    0 "                                                               *"    4    1    1    2    0    0         
+                       IntermediateValue                                     BOOL    0 "                                                               *"    4    1    1    2    0    0         
+                                  Config                  DigitalSignalConfig_typ    0 "                                                               *"    3   24    1    0    0    1         
+                                 Inverse                                     BOOL    0 "                                                               *"    4    1    1    2    0    0         
+                             OutputClose                         DOSignalHandling    0 "                                                               *"    2   24    1    0    0    1         
+                                  Signal                        DigitalSignal_typ    0 "                                                               *"    3   24    1    0    0    1         
+                                  LogVal                                     BOOL    0 "                                                               *"    4    1    1    2    0    0         
+                                 PhysVal                                     BOOL    0 "                                                               *"    4    1    1    2    0    0         
+                                 PrepVal                                     BOOL    0 "                                                               *"    4    1    1    2    0    0         
+                                   Force                                     BOOL    0 "                                                               *"    4    1    1    2    0    0         
+                       IntermediateValue                                     BOOL    0 "                                                               *"    4    1    1    2    0    0         
+                                  Config                  DigitalSignalConfig_typ    0 "                                                               *"    3   24    1    0    0    1         
+                                 Inverse                                     BOOL    0 "                                                               *"    4    1    1    2    0    0         
+                                      dt                                     REAL    0 "                                                               *"    1    8    1   10    0    0         

@@ -28,7 +28,7 @@ TYPE
 		Cmd : ValveCmdEnum;
 		Config : ValveConfig;
 		Errors : ValveErrors;
-		TimerFB : REAL;
+		TimerFB : TON;
 		InputOpened : DISignalHandling;
 		InputClosed : DISignalHandling;
 		OutputOpen : DOSignalHandling;

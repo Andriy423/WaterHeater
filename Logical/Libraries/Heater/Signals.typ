@@ -18,6 +18,10 @@ TYPE
 		PrepVal : REAL;
 		Force : BOOL;
 		MaVal : REAL;
+		HH : BOOL;
+		H : BOOL;
+		L : BOOL;
+		LL : BOOL;
 	END_STRUCT;
 	DigitalSignalConfig_typ : 	STRUCT 
 		Inverse : BOOL;

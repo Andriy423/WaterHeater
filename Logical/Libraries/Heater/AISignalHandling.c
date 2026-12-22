@@ -8,10 +8,31 @@
 #ifdef __cplusplus
 	};
 #endif
+
+#define TRUE 1
+#define FALSE 0
 /* TODO: Add your comment here */
 void AISignalHandling(struct AISignalHandling* inst)
 {
 	if (inst == 0) return;
+	
+	
+	if (inst->Signal.LogVal >= inst->Config.H)
+	{
+		inst->Signal.H = TRUE;
+	}
+	if (inst->Signal.LogVal >= inst->Config.HH)
+	{
+		inst->Signal.HH = TRUE;
+	}
+	if (inst->Signal.LogVal <= inst->Config.L)
+	{
+		inst->Signal.L = TRUE;
+	}
+	if (inst->Signal.LogVal <= inst->Config.LL)
+	{
+		inst->Signal.LL = TRUE;
+	}
 
 	// Перевірка та дефолтні значення для меж струму та коду АЦП, якщо вони не задані
 	REAL rawMin = (inst->Config.RawMin == 0 && inst->Config.RawMax == 0) ? 6553.0 : (REAL)inst->Config.RawMin;

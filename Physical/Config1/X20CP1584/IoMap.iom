@@ -22,10 +22,10 @@ VAR_CONFIG
 	::ctrlValveHeater.v.InputClosed.Signal.PhysVal AT %IX."X20DIF371".DigitalInput03;
 	::ctrlValveOut1.v.InputOpened.Signal.PhysVal AT %IX."X20DIF371".DigitalInput04;
 	::ctrlValveOut1.v.InputClosed.Signal.PhysVal AT %IX."X20DIF371".DigitalInput05;
-	::ctrlValveOut2.v.InputOpened.Signal.PhysVal  AT %IX."X20DIF371".DigitalInput06;
-	::ctrlValveOut2.v.InputClosed.Signal.PhysVal  AT %IX."X20DIF371".DigitalInput07;
-	::ctrlValveOut3.v.InputClosed.Signal.PhysVal  AT %IX."X20DIF371".DigitalInput09;
-	::ctrlValveOut3.v.InputOpened.Signal.PhysVal   AT %IX."X20DIF371".DigitalInput08;
+	::ctrlValveOut2.v.InputOpened.Signal.PhysVal AT %IX."X20DIF371".DigitalInput06;
+	::ctrlValveOut2.v.InputClosed.Signal.PhysVal AT %IX."X20DIF371".DigitalInput07;
+	::ctrlValveOut3.v.InputClosed.Signal.PhysVal AT %IX."X20DIF371".DigitalInput09;
+	::ctrlValveOut3.v.InputOpened.Signal.PhysVal AT %IX."X20DIF371".DigitalInput08;
 	::Pump.CtrlMotor.m.InputWork.Signal.PhysVal AT %IX."X20DIF371".DigitalInput10;
 	::Pump.CtrlMotor.m.InputStopped.Signal.PhysVal AT %IX."X20DIF371".DigitalInput11;
 	::Tank.CtrlMotorMixer.m.InputWork.Signal.PhysVal AT %IX."X20DIF371".DigitalInput12;
@@ -38,11 +38,12 @@ VAR_CONFIG
 	::ctrlValveOut1.v.OutputOpen.Signal.PhysVal AT %QX."X20DO6529a".DigitalOutput01;
 	::ctrlValveOut1.v.OutputClose.Signal.PhysVal AT %QX."X20DO6529a".DigitalOutput02;
 	::ctrlValveOut2.v.OutputOpen.Signal.PhysVal AT %QX."X20DO6529a".DigitalOutput03;
-	 ::ctrlValveOut3.v.OutputOpen.Signal.PhysVal AT %QX."X20DO6529a".DigitalOutput05;
-	 ::ctrlValveOut2.v.OutputClose.Signal.PhysVal AT %QX."X20DO6529a".DigitalOutput04;
-	::ctrlValveOut3.v.OutputClose.Signal.PhysVal  AT %QX."X20DO6529a".DigitalOutput06;
+	::ctrlValveOut3.v.OutputOpen.Signal.PhysVal AT %QX."X20DO6529a".DigitalOutput05;
+	::ctrlValveOut2.v.OutputClose.Signal.PhysVal AT %QX."X20DO6529a".DigitalOutput04;
+	::ctrlValveOut3.v.OutputClose.Signal.PhysVal AT %QX."X20DO6529a".DigitalOutput06;
 	::Pump.CtrlMotor.m.OutputRun.Signal.PhysVal AT %QX."X20DO6529b".DigitalOutput01;
 	::Pump.CtrlMotor.m.OutputStop.Signal.PhysVal AT %QX."X20DO6529b".DigitalOutput02;
 	::Tank.CtrlMotorMixer.m.OutputRun.Signal.PhysVal AT %QX."X20DO6529b".DigitalOutput03;
 	::Tank.CtrlMotorMixer.m.OutputStop.Signal.PhysVal AT %QX."X20DO6529b".DigitalOutput04;
+	::EmergencyStop AT %IX."X20DIF371".DigitalInput14;
 END_VAR

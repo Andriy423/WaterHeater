@@ -463,6 +463,7 @@
 </LN>
 <LN ID="%IX.IF6.ST4.DigitalInput14" Type="BOOL">
 <Prod Device="IF6.ST4" DPName="DigitalInput14" Kind="io"/>
+<Cons Device="TC#4-CPYDEV" DPName="::EmergencyStop" Kind="pv"/>
 </LN>
 <LN ID="%IX.IF6.ST4.DigitalInput15" Type="BOOL">
 <Prod Device="IF6.ST4" DPName="DigitalInput15" Kind="io"/>

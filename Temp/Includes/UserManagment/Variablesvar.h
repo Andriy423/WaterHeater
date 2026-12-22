@@ -1,8 +1,8 @@
 /* Automation Studio generated header file */
 /* Do not edit ! */
 
-#ifndef _BUR_1794217483_9_
-#define _BUR_1794217483_9_
+#ifndef _BUR_1797947200_9_
+#define _BUR_1797947200_9_
 
 #include <bur/plctypes.h>
 
@@ -38,5 +38,5 @@ __asm__(".ascii \"iecfile \\\"Logical/Libraries/MpUserX/MpUserX.fun\\\" scope \\
 __asm__(".previous");
 
 
-#endif /* _BUR_1794217483_9_ */
+#endif /* _BUR_1797947200_9_ */
 

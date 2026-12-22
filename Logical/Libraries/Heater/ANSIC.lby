@@ -15,4 +15,7 @@
     <File>AValve.typ</File>
     <File>AValveCtrl.c</File>
   </Files>
+  <Dependencies>
+    <Dependency ObjectName="standard" />
+  </Dependencies>
 </Library>

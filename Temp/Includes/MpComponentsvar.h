@@ -1,8 +1,8 @@
 /* Automation Studio generated header file */
 /* Do not edit ! */
 
-#ifndef _BUR_1797885153_1_
-#define _BUR_1797885153_1_
+#ifndef _BUR_1797947200_3_
+#define _BUR_1797947200_3_
 
 #include <bur/plctypes.h>
 
@@ -33,5 +33,5 @@ __asm__(".ascii \"iecfile \\\"Temp/Includes/AS_TempDecl/Config1/GlobalComponents
 __asm__(".previous");
 
 
-#endif /* _BUR_1797885153_1_ */
+#endif /* _BUR_1797947200_3_ */
 

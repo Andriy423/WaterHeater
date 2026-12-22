@@ -3,3 +3,4 @@ $(AS_PROJECT_PATH)/logical/libraries/heater/disignalhandling.c
 $(AS_GNU_INST_PATH)/4.9/i386-elf/include/bur/plctypes.h
 $(AS_GNU_INST_PATH)/4.9/i386-elf/include/bur/plc.h
 $(AS_TEMP_PATH)/includes/heater.h
+$(AS_TEMP_PATH)/includes/standard.h

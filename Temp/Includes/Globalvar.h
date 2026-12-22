@@ -1,8 +1,8 @@
 /* Automation Studio generated header file */
 /* Do not edit ! */
 
-#ifndef _BUR_1795599468_1_
-#define _BUR_1795599468_1_
+#ifndef _BUR_1797947200_2_
+#define _BUR_1797947200_2_
 
 #include <bur/plctypes.h>
 
@@ -164,5 +164,5 @@ __asm__(".ascii \"iecfile \\\"Logical/Libraries/LoopCont/LoopCont.fun\\\" scope 
 __asm__(".previous");
 
 
-#endif /* _BUR_1795599468_1_ */
+#endif /* _BUR_1797947200_2_ */
 

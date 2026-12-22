@@ -14,6 +14,17 @@ extern "C"
 #ifndef _BUR_PUBLIC
 #define _BUR_PUBLIC
 #endif
+#ifdef _SG3
+		#include "standard.h"
+#endif
+#ifdef _SG4
+		#include "standard.h"
+#endif
+#ifdef _SGC
+		#include "standard.h"
+#endif
+
+
 /* Datatypes and datatypes of function blocks */
 typedef enum AISignalTypeEnum
 {	AI_TYPE_TEMPERATURE,
@@ -76,6 +87,10 @@ typedef struct AnalogSignal_typ
 	float PrepVal;
 	plcbit Force;
 	float MaVal;
+	plcbit HH;
+	plcbit H;
+	plcbit L;
+	plcbit LL;
 } AnalogSignal_typ;
 
 typedef struct DigitalSignalConfig_typ
@@ -151,7 +166,7 @@ typedef struct ValveStruct
 	enum ValveCmdEnum Cmd;
 	struct ValveConfig Config;
 	struct ValveErrors Errors;
-	float TimerFB;
+	struct TON TimerFB;
 	struct DISignalHandling InputOpened;
 	struct DISignalHandling InputClosed;
 	struct DOSignalHandling OutputOpen;

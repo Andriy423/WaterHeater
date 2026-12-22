@@ -1,8 +1,8 @@
 /* Automation Studio generated header file */
 /* Do not edit ! */
 
-#ifndef _BUR_1794217483_5_
-#define _BUR_1794217483_5_
+#ifndef _BUR_1797947200_5_
+#define _BUR_1797947200_5_
 
 #include <bur/plctypes.h>
 
@@ -29,5 +29,5 @@ __asm__(".ascii \"iecfile \\\"Logical/Simulation/Variables.var\\\" scope \\\"loc
 __asm__(".previous");
 
 
-#endif /* _BUR_1794217483_5_ */
+#endif /* _BUR_1797947200_5_ */
 

@@ -6,6 +6,7 @@ $(AS_PROJECT_PATH)/Logical/Libraries/Heater/Signals.typ
 $(AS_PROJECT_PATH)/Logical/Libraries/Heater/Heater.fun
 $(AS_PROJECT_PATH)/Logical/Libraries/Heater/Motor.typ
 $(AS_PROJECT_PATH)/Logical/Libraries/Heater/Valve.typ
+$(AS_PROJECT_PATH)/Logical/Libraries/standard/standard.fun
 $(AS_PROJECT_PATH)/Logical/Libraries/Heater/AValve.typ
 $(AS_PROJECT_PATH)/Logical/AlarmX/Variables.var
 $(AS_PROJECT_PATH)/Physical/Config1/X20CP1584/Cpu.sw
