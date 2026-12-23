@@ -2,61 +2,61 @@
 <BindingDefinition xmlns="http://www.br-automation.com/iat2014/binding/runtime/v1">
   <Content id="content_settings_heater">
     <Binding mode="twoWay">
-<Source xsi:type="opcUa" refId="::AsGlobalPV:TempHeater.Config.RawMax" attribute="value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
-<Target xsi:type="brease" refId="content_settings_heater_NumericInput1" attribute="value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
-</Binding><Binding mode="oneWay">
-<Source xsi:type="opcUa" refId="::AsGlobalPV:TempHeater.Config.RawMax" attribute="editable" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
-<Target xsi:type="brease" refId="content_settings_heater_NumericInput1" attribute="editable::value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
-</Binding>
-  </Content>
-  <Content id="content_settings_heater">
-    <Binding mode="twoWay">
-<Source xsi:type="opcUa" refId="::AsGlobalPV:TempHeater.Config.RawMin" attribute="value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
-<Target xsi:type="brease" refId="content_settings_heater_NumericInput2" attribute="value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
-</Binding><Binding mode="oneWay">
-<Source xsi:type="opcUa" refId="::AsGlobalPV:TempHeater.Config.RawMin" attribute="editable" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
-<Target xsi:type="brease" refId="content_settings_heater_NumericInput2" attribute="editable::value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
-</Binding>
-  </Content>
-  <Content id="content_settings_heater">
-    <Binding mode="twoWay">
-<Source xsi:type="opcUa" refId="::AsGlobalPV:TempHeater.Config.LogMax" attribute="value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
-<Target xsi:type="brease" refId="content_settings_heater_NumericInput3" attribute="value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
-</Binding><Binding mode="oneWay">
-<Source xsi:type="opcUa" refId="::AsGlobalPV:TempHeater.Config.LogMax" attribute="editable" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
-<Target xsi:type="brease" refId="content_settings_heater_NumericInput3" attribute="editable::value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
-</Binding>
-  </Content>
-  <Content id="content_settings_heater">
-    <Binding mode="twoWay">
-<Source xsi:type="opcUa" refId="::AsGlobalPV:TempHeater.Config.LogMin" attribute="value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
-<Target xsi:type="brease" refId="content_settings_heater_NumericInput4" attribute="value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
-</Binding><Binding mode="oneWay">
-<Source xsi:type="opcUa" refId="::AsGlobalPV:TempHeater.Config.LogMin" attribute="editable" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
-<Target xsi:type="brease" refId="content_settings_heater_NumericInput4" attribute="editable::value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
-</Binding>
-  </Content>
-  <Content id="content_settings_heater">
-    <Binding mode="twoWay">
-<Source xsi:type="opcUa" refId="::AsGlobalPV:TempHeater.Config.MaMax" attribute="value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
-<Target xsi:type="brease" refId="content_settings_heater_NumericInput5" attribute="value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
-</Binding><Binding mode="oneWay">
-<Source xsi:type="opcUa" refId="::AsGlobalPV:TempHeater.Config.MaMax" attribute="editable" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
-<Target xsi:type="brease" refId="content_settings_heater_NumericInput5" attribute="editable::value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
-</Binding>
-  </Content>
-  <Content id="content_settings_heater">
-    <Binding mode="twoWay">
-<Source xsi:type="opcUa" refId="::AsGlobalPV:TempHeater.Config.MaMin" attribute="value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
+<Source xsi:type="opcUa" refId="::AsGlobalPV:Heater.Temp.Config.MaMin" attribute="value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
 <Target xsi:type="brease" refId="content_settings_heater_NumericInput6" attribute="value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
 </Binding><Binding mode="oneWay">
-<Source xsi:type="opcUa" refId="::AsGlobalPV:TempHeater.Config.MaMin" attribute="editable" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
+<Source xsi:type="opcUa" refId="::AsGlobalPV:Heater.Temp.Config.MaMin" attribute="editable" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
 <Target xsi:type="brease" refId="content_settings_heater_NumericInput6" attribute="editable::value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
 </Binding>
   </Content>
   <Content id="content_settings_heater">
     <Binding mode="twoWay">
-<Source xsi:type="opcUa" refId="::AsGlobalPV:TempHeater.Signal.LogVal" attribute="value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
+<Source xsi:type="opcUa" refId="::AsGlobalPV:Heater.Temp.Config.MaMax" attribute="value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
+<Target xsi:type="brease" refId="content_settings_heater_NumericInput5" attribute="value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
+</Binding><Binding mode="oneWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:Heater.Temp.Config.MaMax" attribute="editable" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
+<Target xsi:type="brease" refId="content_settings_heater_NumericInput5" attribute="editable::value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
+</Binding>
+  </Content>
+  <Content id="content_settings_heater">
+    <Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:Heater.Temp.Config.LogMin" attribute="value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
+<Target xsi:type="brease" refId="content_settings_heater_NumericInput4" attribute="value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
+</Binding><Binding mode="oneWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:Heater.Temp.Config.LogMin" attribute="editable" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
+<Target xsi:type="brease" refId="content_settings_heater_NumericInput4" attribute="editable::value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
+</Binding>
+  </Content>
+  <Content id="content_settings_heater">
+    <Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:Heater.Temp.Config.LogMax" attribute="value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
+<Target xsi:type="brease" refId="content_settings_heater_NumericInput3" attribute="value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
+</Binding><Binding mode="oneWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:Heater.Temp.Config.LogMax" attribute="editable" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
+<Target xsi:type="brease" refId="content_settings_heater_NumericInput3" attribute="editable::value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
+</Binding>
+  </Content>
+  <Content id="content_settings_heater">
+    <Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:Heater.Temp.Config.RawMin" attribute="value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
+<Target xsi:type="brease" refId="content_settings_heater_NumericInput2" attribute="value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
+</Binding><Binding mode="oneWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:Heater.Temp.Config.RawMin" attribute="editable" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
+<Target xsi:type="brease" refId="content_settings_heater_NumericInput2" attribute="editable::value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
+</Binding>
+  </Content>
+  <Content id="content_settings_heater">
+    <Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:Heater.Temp.Config.RawMax" attribute="value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
+<Target xsi:type="brease" refId="content_settings_heater_NumericInput1" attribute="value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
+</Binding><Binding mode="oneWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:Heater.Temp.Config.RawMax" attribute="editable" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
+<Target xsi:type="brease" refId="content_settings_heater_NumericInput1" attribute="editable::value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
+</Binding>
+  </Content>
+  <Content id="content_settings_heater">
+    <Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:Heater.Temp.Signal.LogVal" attribute="value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
 <Target xsi:type="brease" refId="content_settings_heater_NumericOutput1" attribute="value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
 </Binding>
   </Content>

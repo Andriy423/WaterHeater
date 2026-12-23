@@ -1,8 +1,8 @@
 /* Automation Studio generated header file */
 /* Do not edit ! */
 
-#ifndef _BUR_1797947200_11_
-#define _BUR_1797947200_11_
+#ifndef _BUR_1798039973_11_
+#define _BUR_1798039973_11_
 
 #include <bur/plctypes.h>
 
@@ -40,5 +40,5 @@ __asm__(".ascii \"iecfile \\\"Logical/Libraries/MpAlarmX/MpAlarmX.fun\\\" scope 
 __asm__(".previous");
 
 
-#endif /* _BUR_1797947200_11_ */
+#endif /* _BUR_1798039973_11_ */
 

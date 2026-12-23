@@ -1,33 +1,40 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <BindingsSet id="content_settings_in_consumption_binding" xmlns="http://www.br-automation.com/iat2015/binding/engineering/v2" xmlns:bt="http://www.br-automation.com/iat2015/bindingListTypes/engineering/v2" xmlns:be="http://www.br-automation.com/iat2015/bindingListEmbedded/engineering/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <Bindings>
+
+
+
+
+
+
+
 <Binding mode="twoWay">
-<Source xsi:type="opcUa" refId="::AsGlobalPV:ConsumptionIn.Signal.LogVal" attribute="value" />
-<Target xsi:type="brease" contentRefId="content_settings_in_consumption" widgetRefId="NumericOutput1" attribute="value" />
-</Binding>
-<Binding mode="twoWay">
-<Source xsi:type="opcUa" refId="::AsGlobalPV:ConsumptionIn.Config.MaMin" attribute="value" />
+<Source xsi:type="opcUa" refId="::AsGlobalPV:Heater.ConsumptionIn.Config.MaMin" attribute="value" />
 <Target xsi:type="brease" contentRefId="content_settings_in_consumption" widgetRefId="NumericInput6" attribute="value" />
 </Binding>
 <Binding mode="twoWay">
-<Source xsi:type="opcUa" refId="::AsGlobalPV:ConsumptionIn.Config.MaMax" attribute="value" />
+<Source xsi:type="opcUa" refId="::AsGlobalPV:Heater.ConsumptionIn.Config.MaMax" attribute="value" />
 <Target xsi:type="brease" contentRefId="content_settings_in_consumption" widgetRefId="NumericInput5" attribute="value" />
 </Binding>
 <Binding mode="twoWay">
-<Source xsi:type="opcUa" refId="::AsGlobalPV:ConsumptionIn.Config.LogMin" attribute="value" />
+<Source xsi:type="opcUa" refId="::AsGlobalPV:Heater.ConsumptionIn.Config.RawMin" attribute="value" />
 <Target xsi:type="brease" contentRefId="content_settings_in_consumption" widgetRefId="NumericInput4" attribute="value" />
 </Binding>
 <Binding mode="twoWay">
-<Source xsi:type="opcUa" refId="::AsGlobalPV:ConsumptionIn.Config.LogMax" attribute="value" />
+<Source xsi:type="opcUa" refId="::AsGlobalPV:Heater.ConsumptionIn.Config.LogMax" attribute="value" />
 <Target xsi:type="brease" contentRefId="content_settings_in_consumption" widgetRefId="NumericInput3" attribute="value" />
 </Binding>
 <Binding mode="twoWay">
-<Source xsi:type="opcUa" refId="::AsGlobalPV:ConsumptionIn.Config.RawMin" attribute="value" />
+<Source xsi:type="opcUa" refId="::AsGlobalPV:Heater.ConsumptionIn.Config.RawMin" attribute="value" />
 <Target xsi:type="brease" contentRefId="content_settings_in_consumption" widgetRefId="NumericInput2" attribute="value" />
 </Binding>
 <Binding mode="twoWay">
-<Source xsi:type="opcUa" refId="::AsGlobalPV:ConsumptionIn.Config.RawMax" attribute="value" />
+<Source xsi:type="opcUa" refId="::AsGlobalPV:Heater.ConsumptionIn.Config.RawMax" attribute="value" />
 <Target xsi:type="brease" contentRefId="content_settings_in_consumption" widgetRefId="NumericInput1" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:Heater.ConsumptionIn.Signal.LogVal" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_settings_in_consumption" widgetRefId="NumericOutput1" attribute="value" />
 </Binding>
 </Bindings>
 </BindingsSet>

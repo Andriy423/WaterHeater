@@ -1,8 +1,8 @@
 /* Automation Studio generated header file */
 /* Do not edit ! */
 
-#ifndef _BUR_1797947200_4_
-#define _BUR_1797947200_4_
+#ifndef _BUR_1798039973_4_
+#define _BUR_1798039973_4_
 
 #include <bur/plctypes.h>
 
@@ -19,5 +19,5 @@ __asm__(".ascii \"iecfile \\\"Logical/Simulation/Types.typ\\\" scope \\\"local\\
 __asm__(".previous");
 
 
-#endif /* _BUR_1797947200_4_ */
+#endif /* _BUR_1798039973_4_ */
 

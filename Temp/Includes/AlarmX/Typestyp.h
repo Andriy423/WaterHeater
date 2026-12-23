@@ -1,8 +1,8 @@
 /* Automation Studio generated header file */
 /* Do not edit ! */
 
-#ifndef _BUR_1797947200_10_
-#define _BUR_1797947200_10_
+#ifndef _BUR_1798039973_10_
+#define _BUR_1798039973_10_
 
 #include <bur/plctypes.h>
 
@@ -19,5 +19,5 @@ __asm__(".ascii \"iecfile \\\"Logical/AlarmX/Types.typ\\\" scope \\\"local\\\"\\
 __asm__(".previous");
 
 
-#endif /* _BUR_1797947200_10_ */
+#endif /* _BUR_1798039973_10_ */
 

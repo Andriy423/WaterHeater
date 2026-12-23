@@ -1,8 +1,8 @@
 /* Automation Studio generated header file */
 /* Do not edit ! */
 
-#ifndef _BUR_1797947200_8_
-#define _BUR_1797947200_8_
+#ifndef _BUR_1798039973_8_
+#define _BUR_1798039973_8_
 
 #include <bur/plctypes.h>
 
@@ -19,5 +19,5 @@ __asm__(".ascii \"iecfile \\\"Logical/UserManagment/Types.typ\\\" scope \\\"loca
 __asm__(".previous");
 
 
-#endif /* _BUR_1797947200_8_ */
+#endif /* _BUR_1798039973_8_ */
 

@@ -15,21 +15,25 @@
 
 
 
+
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:BtnLock" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_valve2" widgetRefId="ToggleButton1" attribute="enable" />
+</Binding>
+
+
 <Binding mode="twoWay">
 <Source xsi:type="opcUa" refId="::AsGlobalPV:BtnLock" attribute="value" />
 <Target xsi:type="brease" contentRefId="content_valve2" widgetRefId="ToggleButton2" attribute="enable" />
 </Binding>
 <Binding mode="twoWay">
-<Source xsi:type="opcUa" refId="::AsGlobalPV:BtnLock" attribute="value" />
-<Target xsi:type="brease" contentRefId="content_valve2" widgetRefId="ToggleButton1" attribute="enable" />
+<Source xsi:type="opcUa" refId="::AsGlobalPV:ManualCmdValveOut1" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_valve2" widgetRefId="ToggleButton2" attribute="value" />
 </Binding>
+
 <Binding mode="twoWay">
 <Source xsi:type="opcUa" refId="::AsGlobalPV:ManualCmdValveOut1" attribute="value" />
 <Target xsi:type="brease" contentRefId="content_valve2" widgetRefId="ToggleButton1" attribute="value" />
-</Binding>
-<Binding mode="twoWay">
-<Source xsi:type="opcUa" refId="::AsGlobalPV:ManualCmdValveOut1" attribute="value" />
-<Target xsi:type="brease" contentRefId="content_valve2" widgetRefId="ToggleButton2" attribute="value" />
 </Binding>
 </Bindings>
 </BindingsSet>

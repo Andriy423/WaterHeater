@@ -8,24 +8,6 @@
   </Content>
   <Content id="content_valve1">
     <Binding mode="twoWay">
-<Source xsi:type="opcUa" refId="::AsGlobalPV:ctrlValveHeater.v.OutputClose.Signal.PrepVal" attribute="value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
-<Target xsi:type="brease" refId="content_valve1_ToggleButton2" attribute="value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
-</Binding><Binding mode="oneWay">
-<Source xsi:type="opcUa" refId="::AsGlobalPV:ctrlValveHeater.v.OutputClose.Signal.PrepVal" attribute="editable" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
-<Target xsi:type="brease" refId="content_valve1_ToggleButton2" attribute="editable::value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
-</Binding>
-  </Content>
-  <Content id="content_valve1">
-    <Binding mode="twoWay">
-<Source xsi:type="opcUa" refId="::AsGlobalPV:ctrlValveHeater.v.OutputOpen.Signal.PrepVal" attribute="value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
-<Target xsi:type="brease" refId="content_valve1_ToggleButton1" attribute="value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
-</Binding><Binding mode="oneWay">
-<Source xsi:type="opcUa" refId="::AsGlobalPV:ctrlValveHeater.v.OutputOpen.Signal.PrepVal" attribute="editable" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
-<Target xsi:type="brease" refId="content_valve1_ToggleButton1" attribute="editable::value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
-</Binding>
-  </Content>
-  <Content id="content_valve1">
-    <Binding mode="twoWay">
 <Source xsi:type="opcUa" refId="::AsGlobalPV:BtnLock" attribute="value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
 <Target xsi:type="brease" refId="content_valve1_ToggleButton2" attribute="enable" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
 </Binding>
@@ -34,6 +16,24 @@
     <Binding mode="twoWay">
 <Source xsi:type="opcUa" refId="::AsGlobalPV:BtnLock" attribute="value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
 <Target xsi:type="brease" refId="content_valve1_ToggleButton1" attribute="enable" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
+</Binding>
+  </Content>
+  <Content id="content_valve1">
+    <Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:ManualCmdValveHeater" attribute="value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
+<Target xsi:type="brease" refId="content_valve1_ToggleButton1" attribute="value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
+</Binding><Binding mode="oneWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:ManualCmdValveHeater" attribute="editable" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
+<Target xsi:type="brease" refId="content_valve1_ToggleButton1" attribute="editable::value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
+</Binding>
+  </Content>
+  <Content id="content_valve1">
+    <Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:ManualCmdValveHeater" attribute="value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
+<Target xsi:type="brease" refId="content_valve1_ToggleButton2" attribute="value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
+</Binding><Binding mode="oneWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:ManualCmdValveHeater" attribute="editable" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
+<Target xsi:type="brease" refId="content_valve1_ToggleButton2" attribute="editable::value" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
 </Binding>
   </Content>
 </BindingDefinition>

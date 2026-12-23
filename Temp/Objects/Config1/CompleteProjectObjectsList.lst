@@ -299,7 +299,7 @@
     Path="C:\AS projects\Heater\Logical\Libraries\Heater\MotorCtrl.c"
     LogicalPath="Libraries.Heater.MotorCtrl.c"
     Type="File"
-    LastWriteTime="134398317658790423"
+    LastWriteTime="134425318482352569"
     Private="false" />
   <Object
     Path="C:\AS projects\Heater\Logical\Libraries\Heater\Valve.typ"
@@ -311,7 +311,7 @@
     Path="C:\AS projects\Heater\Logical\Libraries\Heater\ValveCtrl.c"
     LogicalPath="Libraries.Heater.ValveCtrl.c"
     Type="File"
-    LastWriteTime="134424184842243055"
+    LastWriteTime="134425241191124257"
     Private="false" />
   <Object
     Path="C:\AS projects\Heater\Logical\Libraries\Heater\AValve.typ"
@@ -648,7 +648,7 @@
     Path="C:\AS projects\Heater\Logical\Simulation\Main.c"
     LogicalPath="Simulation.Main.c"
     Type="File"
-    LastWriteTime="134424194858108552"
+    LastWriteTime="134425363784434038"
     Private="false" />
   <Object
     Path="C:\AS projects\Heater\Logical\Simulation\Types.typ"
@@ -1113,25 +1113,25 @@
     Path="C:\AS projects\Heater\Logical\mappView\Visualization\Dialogs\AreaContents\ContentValve1.content"
     LogicalPath="mappView.Visualization.Dialogs.AreaContents.ContentValve1.content"
     Type="File"
-    LastWriteTime="134398317682676450"
+    LastWriteTime="134425309614697131"
     Private="false" />
   <Object
     Path="C:\AS projects\Heater\Logical\mappView\Visualization\Dialogs\AreaContents\ContentValve2.content"
     LogicalPath="mappView.Visualization.Dialogs.AreaContents.ContentValve2.content"
     Type="File"
-    LastWriteTime="134424145252385520"
+    LastWriteTime="134425245626032354"
     Private="false" />
   <Object
     Path="C:\AS projects\Heater\Logical\mappView\Visualization\Dialogs\AreaContents\ContentValve3.content"
     LogicalPath="mappView.Visualization.Dialogs.AreaContents.ContentValve3.content"
     Type="File"
-    LastWriteTime="134398317682860132"
+    LastWriteTime="134425310184491984"
     Private="false" />
   <Object
     Path="C:\AS projects\Heater\Logical\mappView\Visualization\Dialogs\AreaContents\ContentValve4.content"
     LogicalPath="mappView.Visualization.Dialogs.AreaContents.ContentValve4.content"
     Type="File"
-    LastWriteTime="134424048153123877"
+    LastWriteTime="134425310185570317"
     Private="false" />
   <Object
     Path="C:\AS projects\Heater\Logical\mappView\Visualization\Dialogs\AreaContents\ContentPump.content"
@@ -1149,49 +1149,49 @@
     Path="C:\AS projects\Heater\Logical\mappView\Visualization\Dialogs\AreaContents\ContentSettingsHeaterCtrl.content"
     LogicalPath="mappView.Visualization.Dialogs.AreaContents.ContentSettingsHeaterCtrl.content"
     Type="File"
-    LastWriteTime="134398317681868875"
+    LastWriteTime="134425349646863735"
     Private="false" />
   <Object
     Path="C:\AS projects\Heater\Logical\mappView\Visualization\Dialogs\AreaContents\ContentSettingsHeater.content"
     LogicalPath="mappView.Visualization.Dialogs.AreaContents.ContentSettingsHeater.content"
     Type="File"
-    LastWriteTime="134398317681823701"
+    LastWriteTime="134425349647702321"
     Private="false" />
   <Object
     Path="C:\AS projects\Heater\Logical\mappView\Visualization\Dialogs\AreaContents\ContentSettingsTankTemp.content"
     LogicalPath="mappView.Visualization.Dialogs.AreaContents.ContentSettingsTankTemp.content"
     Type="File"
-    LastWriteTime="134398317682494390"
+    LastWriteTime="134425350286714249"
     Private="false" />
   <Object
     Path="C:\AS projects\Heater\Logical\mappView\Visualization\Dialogs\AreaContents\ContentSettingsTankLevel.content"
     LogicalPath="mappView.Visualization.Dialogs.AreaContents.ContentSettingsTankLevel.content"
     Type="File"
-    LastWriteTime="134398317682361075"
+    LastWriteTime="134425350287594592"
     Private="false" />
   <Object
     Path="C:\AS projects\Heater\Logical\mappView\Visualization\Dialogs\AreaContents\ContentSettingsInConsumption.content"
     LogicalPath="mappView.Visualization.Dialogs.AreaContents.ContentSettingsInConsumption.content"
     Type="File"
-    LastWriteTime="134398317682008639"
+    LastWriteTime="134425349648527574"
     Private="false" />
   <Object
     Path="C:\AS projects\Heater\Logical\mappView\Visualization\Dialogs\AreaContents\ContentSettingsOutConsumption.content"
     LogicalPath="mappView.Visualization.Dialogs.AreaContents.ContentSettingsOutConsumption.content"
     Type="File"
-    LastWriteTime="134398317682100691"
+    LastWriteTime="134425348984861553"
     Private="false" />
   <Object
     Path="C:\AS projects\Heater\Logical\mappView\Visualization\Dialogs\AreaContents\ContentSettingsOutTemp.content"
     LogicalPath="mappView.Visualization.Dialogs.AreaContents.ContentSettingsOutTemp.content"
     Type="File"
-    LastWriteTime="134398317682289745"
+    LastWriteTime="134425348718335096"
     Private="false" />
   <Object
     Path="C:\AS projects\Heater\Logical\mappView\Visualization\Dialogs\AreaContents\ContentSettingsOutPressure.content"
     LogicalPath="mappView.Visualization.Dialogs.AreaContents.ContentSettingsOutPressure.content"
     Type="File"
-    LastWriteTime="134398317682186715"
+    LastWriteTime="134425348719173722"
     Private="false" />
   <Object
     Path="C:\AS projects\Heater\Logical\mappView\Visualization\Dialogs\AreaContents\ContentSettingsAValveWater.content"
@@ -1473,7 +1473,7 @@
     Path="C:\AS projects\Heater\Physical\Config1\X20CP1584\Cpu.pkg"
     LogicalPath="Config1.X20CP1584"
     Type="Cpu"
-    LastWriteTime="134424198870701574" />
+    LastWriteTime="134425351727812579" />
   <Object
     Path="C:\AS projects\Heater\Physical\Config1\X20CP1584\Cpu.sw"
     LogicalPath="Config1.X20CP1584.Cpu.sw"
@@ -1490,7 +1490,7 @@
     Path="C:\AS projects\Heater\Physical\Config1\X20CP1584\IoMap.iom"
     LogicalPath="Config1.X20CP1584.IoMap.iom"
     Type="File"
-    LastWriteTime="134424114087311205"
+    LastWriteTime="134425264123049989"
     Private="false" />
   <Object
     Path="C:\AS projects\Heater\Physical\Config1\X20CP1584\PvMap.vvm"
@@ -1512,7 +1512,7 @@
     Path="C:\AS projects\Heater\Physical\Config1\X20CP1584\Connectivity\OpcUA\OpcUaMap.uad"
     LogicalPath="Config1.X20CP1584.Connectivity.OpcUA.OpcUaMap.uad"
     Type="File"
-    LastWriteTime="134424016684731234"
+    LastWriteTime="134425333308689503"
     Private="false" />
   <Object
     Path="C:\AS projects\Heater\Physical\Config1\X20CP1584\TextSystem\Package.pkg"
@@ -1666,7 +1666,7 @@
     Path="C:\AS projects\Heater\Physical\Config1\X20CP1584\mappView\Package.pkg"
     LogicalPath="Config1.X20CP1584.mappView"
     Type="Package"
-    LastWriteTime="134398317704858459" />
+    LastWriteTime="134425011665105138" />
   <Object
     Path="C:\AS projects\Heater\Physical\Config1\X20CP1584\mappView\Config.mappviewcfg"
     LogicalPath="Config1.X20CP1584.mappView.Config.mappviewcfg"
@@ -1695,25 +1695,25 @@
     Path="C:\AS projects\Heater\Physical\Config1\X20CP1584\mappView\content_valve4.binding"
     LogicalPath="Config1.X20CP1584.mappView.content_valve4.binding"
     Type="File"
-    LastWriteTime="134424048095733660"
+    LastWriteTime="134425310185970315"
     Private="false" />
   <Object
     Path="C:\AS projects\Heater\Physical\Config1\X20CP1584\mappView\content_valve1.binding"
     LogicalPath="Config1.X20CP1584.mappView.content_valve1.binding"
     Type="File"
-    LastWriteTime="134398317704470924"
+    LastWriteTime="134425309615205458"
     Private="false" />
   <Object
     Path="C:\AS projects\Heater\Physical\Config1\X20CP1584\mappView\content_valve2.binding"
     LogicalPath="Config1.X20CP1584.mappView.content_valve2.binding"
     Type="File"
-    LastWriteTime="134424145252696533"
+    LastWriteTime="134425245626284548"
     Private="false" />
   <Object
     Path="C:\AS projects\Heater\Physical\Config1\X20CP1584\mappView\content_valve3.binding"
     LogicalPath="Config1.X20CP1584.mappView.content_valve3.binding"
     Type="File"
-    LastWriteTime="134398317704661951"
+    LastWriteTime="134425310184937401"
     Private="false" />
   <Object
     Path="C:\AS projects\Heater\Physical\Config1\X20CP1584\mappView\content_pump.binding"
@@ -1839,49 +1839,49 @@
     Path="C:\AS projects\Heater\Physical\Config1\X20CP1584\mappView\content_settings_heater_control.binding"
     LogicalPath="Config1.X20CP1584.mappView.content_settings_heater_control.binding"
     Type="File"
-    LastWriteTime="134398317703607815"
+    LastWriteTime="134425349647040568"
     Private="false" />
   <Object
     Path="C:\AS projects\Heater\Physical\Config1\X20CP1584\mappView\content_settings_heater.binding"
     LogicalPath="Config1.X20CP1584.mappView.content_settings_heater.binding"
     Type="File"
-    LastWriteTime="134398317703491697"
+    LastWriteTime="134425349647855422"
     Private="false" />
   <Object
     Path="C:\AS projects\Heater\Physical\Config1\X20CP1584\mappView\content_settings_tank_temp.binding"
     LogicalPath="Config1.X20CP1584.mappView.content_settings_tank_temp.binding"
     Type="File"
-    LastWriteTime="134398317704157831"
+    LastWriteTime="134425350286903494"
     Private="false" />
   <Object
     Path="C:\AS projects\Heater\Physical\Config1\X20CP1584\mappView\content_settings_tank_level.binding"
     LogicalPath="Config1.X20CP1584.mappView.content_settings_tank_level.binding"
     Type="File"
-    LastWriteTime="134398317704087660"
+    LastWriteTime="134425350287748547"
     Private="false" />
   <Object
     Path="C:\AS projects\Heater\Physical\Config1\X20CP1584\mappView\content_settings_in_consumption.binding"
     LogicalPath="Config1.X20CP1584.mappView.content_settings_in_consumption.binding"
     Type="File"
-    LastWriteTime="134398317703697246"
+    LastWriteTime="134425349648677871"
     Private="false" />
   <Object
     Path="C:\AS projects\Heater\Physical\Config1\X20CP1584\mappView\content_settings_out_consumption.binding"
     LogicalPath="Config1.X20CP1584.mappView.content_settings_out_consumption.binding"
     Type="File"
-    LastWriteTime="134398317703792216"
+    LastWriteTime="134425348985042507"
     Private="false" />
   <Object
     Path="C:\AS projects\Heater\Physical\Config1\X20CP1584\mappView\content_settings_out_temp.binding"
     LogicalPath="Config1.X20CP1584.mappView.content_settings_out_temp.binding"
     Type="File"
-    LastWriteTime="134398317703990786"
+    LastWriteTime="134425348718506067"
     Private="false" />
   <Object
     Path="C:\AS projects\Heater\Physical\Config1\X20CP1584\mappView\content_settings_out_pressure.binding"
     LogicalPath="Config1.X20CP1584.mappView.content_settings_out_pressure.binding"
     Type="File"
-    LastWriteTime="134398317703897309"
+    LastWriteTime="134425348719325216"
     Private="false" />
   <Object
     Path="C:\AS projects\Heater\Physical\Config1\X20CP1584\mappView\content_settings_avalve_water.binding"
@@ -1900,6 +1900,12 @@
     LogicalPath="Config1.X20CP1584.mappView.content_digital_settings.binding"
     Type="File"
     LastWriteTime="134398317702159039"
+    Private="false" />
+  <Object
+    Path="C:\AS projects\Heater\Physical\Config1\X20CP1584\mappView\content_valve2.eventbinding"
+    LogicalPath="Config1.X20CP1584.mappView.content_valve2.eventbinding"
+    Type="File"
+    LastWriteTime="134425013953007233"
     Private="false" />
   <Object
     Path="C:\AS projects\Heater\Physical\Config1\X20CP1584\mappVision\Package.pkg"

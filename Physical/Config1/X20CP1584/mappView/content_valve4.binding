@@ -10,17 +10,19 @@
 </Binding>
 
 
+
+
+
+
+
+
 <Binding mode="twoWay">
-<Source xsi:type="opcUa" refId="::AsGlobalPV:ctrlValveOut3.v.OutputClose.Signal.PrepVal" attribute="value" />
-<Target xsi:type="brease" contentRefId="content_valve4" widgetRefId="ToggleButton2" attribute="value" />
-</Binding>
-<Binding mode="twoWay">
-<Source xsi:type="opcUa" refId="::AsGlobalPV:ctrlValveOut3.v.OutputOpen.Signal.PrepVal" attribute="value" />
+<Source xsi:type="opcUa" refId="::AsGlobalPV:ManualCmdValveOut3" attribute="value" />
 <Target xsi:type="brease" contentRefId="content_valve4" widgetRefId="ToggleButton1" attribute="value" />
 </Binding>
-
-
-
-
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:ManualCmdValveOut3" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_valve4" widgetRefId="ToggleButton2" attribute="value" />
+</Binding>
 </Bindings>
 </BindingsSet>

@@ -19,7 +19,9 @@
       <ExpandedNode Row="0" />
       <ExpandedNode Row="6" />
     </ExpandedNodes>
-    <SelectedNodes />
+    <SelectedNodes>
+      <SelectedNode Row="10" />
+    </SelectedNodes>
     <ZoomIndices />
   </TreeView>
 </State>

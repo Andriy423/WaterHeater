@@ -8,33 +8,40 @@
 
 
 
+
+
+
+
+
+
+
 <Binding mode="twoWay">
-<Source xsi:type="opcUa" refId="::AsGlobalPV:ConsumptionOut.Config.MaMin" attribute="value" />
+<Source xsi:type="opcUa" refId="::AsGlobalPV:Pump.ConsumptionOut.Config.MaMin" attribute="value" />
 <Target xsi:type="brease" contentRefId="content_settings_out_consumption" widgetRefId="NumericInput6" attribute="value" />
 </Binding>
 <Binding mode="twoWay">
-<Source xsi:type="opcUa" refId="::AsGlobalPV:ConsumptionOut.Config.MaMax" attribute="value" />
+<Source xsi:type="opcUa" refId="::AsGlobalPV:Pump.ConsumptionOut.Config.MaMax" attribute="value" />
 <Target xsi:type="brease" contentRefId="content_settings_out_consumption" widgetRefId="NumericInput5" attribute="value" />
 </Binding>
 <Binding mode="twoWay">
-<Source xsi:type="opcUa" refId="::AsGlobalPV:ConsumptionOut.Signal.LogVal" attribute="value" />
-<Target xsi:type="brease" contentRefId="content_settings_out_consumption" widgetRefId="NumericOutput1" attribute="value" />
-</Binding>
-<Binding mode="twoWay">
-<Source xsi:type="opcUa" refId="::AsGlobalPV:ConsumptionOut.Config.RawMin" attribute="value" />
-<Target xsi:type="brease" contentRefId="content_settings_out_consumption" widgetRefId="NumericInput2" attribute="value" />
-</Binding>
-<Binding mode="twoWay">
-<Source xsi:type="opcUa" refId="::AsGlobalPV:ConsumptionOut.Config.RawMax" attribute="value" />
-<Target xsi:type="brease" contentRefId="content_settings_out_consumption" widgetRefId="NumericInput1" attribute="value" />
-</Binding>
-<Binding mode="twoWay">
-<Source xsi:type="opcUa" refId="::AsGlobalPV:ConsumptionOut.Config.LogMin" attribute="value" />
+<Source xsi:type="opcUa" refId="::AsGlobalPV:Pump.ConsumptionOut.Config.LogMin" attribute="value" />
 <Target xsi:type="brease" contentRefId="content_settings_out_consumption" widgetRefId="NumericInput4" attribute="value" />
 </Binding>
 <Binding mode="twoWay">
-<Source xsi:type="opcUa" refId="::AsGlobalPV:ConsumptionOut.Config.LogMax" attribute="value" />
+<Source xsi:type="opcUa" refId="::AsGlobalPV:Pump.ConsumptionOut.Config.LogMax" attribute="value" />
 <Target xsi:type="brease" contentRefId="content_settings_out_consumption" widgetRefId="NumericInput3" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:Pump.ConsumptionOut.Config.RawMin" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_settings_out_consumption" widgetRefId="NumericInput2" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:Pump.ConsumptionOut.Config.RawMax" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_settings_out_consumption" widgetRefId="NumericInput1" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::AsGlobalPV:Pump.ConsumptionOut.Signal.LogVal" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_settings_out_consumption" widgetRefId="NumericOutput1" attribute="value" />
 </Binding>
 </Bindings>
 </BindingsSet>

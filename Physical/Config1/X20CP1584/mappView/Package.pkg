@@ -41,5 +41,6 @@
     <Object Type="File">content_settings_avalve_water.binding</Object>
     <Object Type="File">content_settings_avalve_steam.binding</Object>
     <Object Type="File">content_digital_settings.binding</Object>
+    <Object Type="File">content_valve2.eventbinding</Object>
   </Objects>
 </Package>

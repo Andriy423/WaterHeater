@@ -711,6 +711,12 @@
               <Variable Name="H" />
               <Variable Name="L" />
               <Variable Name="LL" />
+              <Variable Name="LogMin" />
+              <Variable Name="LogMax" />
+              <Variable Name="RawMin" />
+              <Variable Name="RawMax" />
+              <Variable Name="MaMin" />
+              <Variable Name="MaMax" />
             </Variable>
           </Variable>
           <Variable Name="ConsumptionIn">
@@ -726,6 +732,12 @@
               <Variable Name="H" />
               <Variable Name="L" />
               <Variable Name="LL" />
+              <Variable Name="LogMin" />
+              <Variable Name="LogMax" />
+              <Variable Name="RawMin" />
+              <Variable Name="RawMax" />
+              <Variable Name="MaMin" />
+              <Variable Name="MaMax" />
             </Variable>
           </Variable>
           <Variable Name="TempCtrl">
@@ -741,6 +753,12 @@
               <Variable Name="H" />
               <Variable Name="L" />
               <Variable Name="LL" />
+              <Variable Name="LogMin" />
+              <Variable Name="LogMax" />
+              <Variable Name="RawMin" />
+              <Variable Name="RawMax" />
+              <Variable Name="MaMin" />
+              <Variable Name="MaMax" />
             </Variable>
           </Variable>
         </Variable>
@@ -759,6 +777,12 @@
               <Variable Name="H" />
               <Variable Name="L" />
               <Variable Name="LL" />
+              <Variable Name="LogMin" />
+              <Variable Name="LogMax" />
+              <Variable Name="RawMin" />
+              <Variable Name="RawMax" />
+              <Variable Name="MaMin" />
+              <Variable Name="MaMax" />
             </Variable>
           </Variable>
           <Variable Name="Level">
@@ -774,6 +798,12 @@
               <Variable Name="H" />
               <Variable Name="L" />
               <Variable Name="LL" />
+              <Variable Name="LogMin" />
+              <Variable Name="LogMax" />
+              <Variable Name="RawMin" />
+              <Variable Name="RawMax" />
+              <Variable Name="MaMin" />
+              <Variable Name="MaMax" />
             </Variable>
           </Variable>
           <Variable Name="HighLevelAlarm">
@@ -850,6 +880,12 @@
               <Variable Name="H" />
               <Variable Name="L" />
               <Variable Name="LL" />
+              <Variable Name="LogMin" />
+              <Variable Name="LogMax" />
+              <Variable Name="RawMin" />
+              <Variable Name="RawMax" />
+              <Variable Name="MaMin" />
+              <Variable Name="MaMax" />
             </Variable>
           </Variable>
           <Variable Name="PressureOut">
@@ -865,6 +901,12 @@
               <Variable Name="H" />
               <Variable Name="L" />
               <Variable Name="LL" />
+              <Variable Name="LogMin" />
+              <Variable Name="LogMax" />
+              <Variable Name="RawMin" />
+              <Variable Name="RawMax" />
+              <Variable Name="MaMin" />
+              <Variable Name="MaMax" />
             </Variable>
           </Variable>
           <Variable Name="ConsumptionOut">
@@ -880,6 +922,12 @@
               <Variable Name="H" />
               <Variable Name="L" />
               <Variable Name="LL" />
+              <Variable Name="LogMin" />
+              <Variable Name="LogMax" />
+              <Variable Name="RawMin" />
+              <Variable Name="RawMax" />
+              <Variable Name="MaMin" />
+              <Variable Name="MaMax" />
             </Variable>
           </Variable>
           <Variable Name="CtrlMotor">

@@ -167,36 +167,44 @@ void _INIT ProgramInit(void)
 
 void _CYCLIC ProgramCyclic(void)
 {
+	int i;
+
+	// 1. Блокування інтерфейсу та перевірка апаратної справності модулів
 	BtnLock = (OpMode == 2) ? 1 : 0;
 	ModLock = EmergencyStop ? FALSE : TRUE;
 
-	BOOL moduleError = (!ModuleState[0] || !ModuleState[1] || !ModuleState[2] || !ModuleState[3] || !ModuleState[4] || !ModuleState[5] || !ModuleState[6]);
+	BOOL moduleError = (!ModuleState[0] || !ModuleState[1] || !ModuleState[2] ||
+		!ModuleState[3] || !ModuleState[4] || !ModuleState[5] ||
+		!ModuleState[6]);
 
-	if (EmergencyStop || moduleError) {
+	if (EmergencyStop || moduleError)
+	{
 		OpMode = 0;
 	}
 
-	switch (OpMode) {
-		case 1:
-			StartProg = TRUE;
-			AutoMode  = TRUE;
+	// 2. Вибір режиму роботи
+	switch (OpMode)
+	{
+		case 1: // Автоматичний режим
+			StartProg    = TRUE;
+			AutoMode     = TRUE;
 			ProgState[0] = 0;
 			ProgState[1] = 1;
 			ProgState[2] = 0;
 			break;
 
-		case 2:
-			StartProg = TRUE;
-			AutoMode  = FALSE;
+		case 2: // Ручний режим
+			StartProg    = TRUE;
+			AutoMode     = FALSE;
 			ProgState[0] = 0;
 			ProgState[1] = 0;
 			ProgState[2] = 1;
 			break;
 
-		case 0:
+		case 0: // Зупинено
 		default:
-			StartProg = FALSE;
-			AutoMode  = FALSE;
+			StartProg    = FALSE;
+			AutoMode     = FALSE;
 			ProgState[0] = 1;
 			ProgState[1] = 0;
 			ProgState[2] = 0;
@@ -205,23 +213,32 @@ void _CYCLIC ProgramCyclic(void)
 
 	AutoModInverse = !AutoMode;
 
-	static BOOL oldBtnWaterMore = FALSE, oldBtnWaterLess = FALSE, oldBtnSteamMore = FALSE, oldBtnSteamLess = FALSE;
+	// Глобальний дозвіл роботи виконавчих механізмів
+	BOOL systemActive = StartProg && !EmergencyStop && !moduleError;
+
+	// 3. Обробка фронтів кнопок (OPC UA momentaryButton)
+	static BOOL oldBtnWaterMore = FALSE, oldBtnWaterLess = FALSE;
+	static BOOL oldBtnSteamMore = FALSE, oldBtnSteamLess = FALSE;
+	static BOOL oldBtnPumpStart = FALSE, oldBtnPumpStop  = FALSE;
+
 	BOOL btnWaterMoreRising = btnValveWaterMore && !oldBtnWaterMore;
 	BOOL btnWaterLessRising = btnValveWaterLess && !oldBtnWaterLess;
 	BOOL btnSteamMoreRising = btnValveSteamMore && !oldBtnSteamMore;
 	BOOL btnSteamLessRising = btnValveSteamLess && !oldBtnSteamLess;
 
-	static BOOL oldBtnPumpStart = FALSE, oldBtnPumpStop = FALSE;
 	BOOL btnPumpStartRising = btnMotorPumpStart && !oldBtnPumpStart;
 	BOOL btnPumpStopRising  = btnMotorPumpStop  && !oldBtnPumpStop;
 
-	if (btnPumpStartRising) {
-		ManualCmdMotorPump = TRUE;
-	}
-	if (btnPumpStopRising) {
-		ManualCmdMotorPump = FALSE;
-	}
+	oldBtnWaterMore = btnValveWaterMore;
+	oldBtnWaterLess = btnValveWaterLess;
+	oldBtnSteamMore = btnValveSteamMore;
+	oldBtnSteamLess = btnValveSteamLess;
+	oldBtnPumpStart = btnMotorPumpStart;
+	oldBtnPumpStop  = btnMotorPumpStop;
 
+	static BOOL oldManHeater = FALSE, oldManOut1 = FALSE, oldManOut2 = FALSE, oldManOut3 = FALSE;
+
+	// 4. Обробка аналогових і дискретних входів
 	AISignalHandling(&Tank.Level);
 	AISignalHandling(&Heater.Temp);
 	AISignalHandling(&Heater.TempCtrl);
@@ -236,16 +253,14 @@ void _CYCLIC ProgramCyclic(void)
 	guiActualPosWater = PosWaterIn.Signal.LogVal;
 	guiActualPosSteam = PosSteamIn.Signal.LogVal;
 
-	DISignalHandling(&ctrlValveHeater.v.InputOpened); DISignalHandling(&ctrlValveHeater.v.InputClosed);
-	DISignalHandling(&ctrlValveOut1.v.InputOpened);   DISignalHandling(&ctrlValveOut1.v.InputClosed);
-	DISignalHandling(&ctrlValveOut2.v.InputOpened);   DISignalHandling(&ctrlValveOut2.v.InputClosed);
-	DISignalHandling(&ctrlValveOut3.v.InputOpened);   DISignalHandling(&ctrlValveOut3.v.InputClosed);
+	// Входи моторів (InputWork, InputStopped, InputAlarm) обробляються всередині MotorCtrl
+	DISignalHandling(&Pump.MotorFB);
+	DISignalHandling(&Tank.MotorMixerFB);
+	DISignalHandling(&Tank.HighLevelAlarm);
 
-	DISignalHandling(&Pump.CtrlMotor.m.InputWork); DISignalHandling(&Pump.CtrlMotor.m.InputStopped); DISignalHandling(&Pump.CtrlMotor.m.InputAlarm);
-	DISignalHandling(&Tank.CtrlMotorMixer.m.InputWork); DISignalHandling(&Tank.CtrlMotorMixer.m.InputStopped); DISignalHandling(&Tank.CtrlMotorMixer.m.InputAlarm);
-	DISignalHandling(&Pump.MotorFB); DISignalHandling(&Tank.MotorMixerFB); DISignalHandling(&Tank.HighLevelAlarm);
-
-	if (StartProg && !EmergencyStop) {
+	// 5. Лічильники об'єму
+	if (systemActive)
+	{
 		totalVolumeIn  += (Heater.ConsumptionIn.Signal.LogVal / 3600.0) * dt;
 		totalVolumeOut += (Pump.ConsumptionOut.Signal.LogVal  / 3600.0) * dt;
 	}
@@ -253,37 +268,60 @@ void _CYCLIC ProgramCyclic(void)
 	REAL targetWaterSetpoint = 0.0, targetSteamSetpoint = 0.0;
 	BOOL reqPump = FALSE;
 
-	if (EmergencyStop || !StartProg || moduleError)
+	// 6. Основна логіка режимів
+	if (!systemActive)
 	{
 		AutoMode = FALSE;
-		ManualCmdValveHeater = ManualCmdValveOut1 = ManualCmdValveOut2 = ManualCmdValveOut3 = ManualCmdMotorPump = FALSE;
+		ManualCmdValveHeater = ManualCmdValveOut1 = ManualCmdValveOut2 = ManualCmdValveOut3 = FALSE;
+		oldManHeater = oldManOut1 = oldManOut2 = oldManOut3 = FALSE;
+		ManualCmdMotorPump = FALSE;
 		ManualPosWater = ManualPosSteam = 0.0;
 
-		ctrlValveHeater.v.Cmd = ctrlValveOut1.v.Cmd = ctrlValveOut2.v.Cmd = ctrlValveOut3.v.Cmd = VALVE_CMD_CLOSE;
+		// При зупинці програми повністю блокуємо всі блоки керування
+		ctrlValveHeater.v.Cmd = VALVE_CMD_NONE;
+		ctrlValveOut1.v.Cmd   = VALVE_CMD_NONE;
+		ctrlValveOut2.v.Cmd   = VALVE_CMD_NONE;
+		ctrlValveOut3.v.Cmd   = VALVE_CMD_NONE;
 
 		PID_Heater.EnableTracking = TRUE;
 		PID_Heater.TrackingValue  = 0.0;
-
 		PID_Level.EnableTracking  = TRUE;
 		PID_Level.TrackingValue   = 0.0;
-		targetWaterSetpoint = targetSteamSetpoint = 0.0;
+
+		targetWaterSetpoint = 0.0;
+		targetSteamSetpoint = 0.0;
 	}
 	else if (AutoMode)
 	{
-		if (AutoLevelMin < Tank.Level.Config.LogMin) AutoLevelMin = Tank.Level.Config.LogMin;
+		// Обмеження уставок
+		if (AutoLevelMin < Tank.Level.Config.LogMin)      AutoLevelMin = Tank.Level.Config.LogMin;
 		else if (AutoLevelMin > Tank.Level.Config.LogMax) AutoLevelMin = Tank.Level.Config.LogMax;
 
-		if (AutoTempMin < 0.0) AutoTempMin = 0.0; else if (AutoTempMin > 100.0) AutoTempMin = 100.0;
+		if (AutoTempMin < 0.0)        AutoTempMin = 0.0;
+		else if (AutoTempMin > 100.0) AutoTempMin = 100.0;
 
-		ctrlValveHeater.v.Cmd = VALVE_CMD_OPEN;
-		ctrlValveOut1.v.Cmd   = VALVE_CMD_OPEN;
-		ctrlValveOut2.v.Cmd   = ManualCmdValveOut2 ? VALVE_CMD_OPEN : VALVE_CMD_CLOSE;
-		ctrlValveOut3.v.Cmd   = ManualCmdValveOut3 ? VALVE_CMD_OPEN : VALVE_CMD_CLOSE;
+		// Автоматичне відкриття базових клапанів
+		if (ctrlValveHeater.v.State == VALVE_CLOSED) ctrlValveHeater.v.Cmd = VALVE_CMD_OPEN;
+		if (ctrlValveOut1.v.State   == VALVE_CLOSED) ctrlValveOut1.v.Cmd   = VALVE_CMD_OPEN;
+
+		// Ручне керування вихідними клапанами 2 і 3 в авторежимі
+		if (ManualCmdValveOut2 != oldManOut2)
+		{
+			ctrlValveOut2.v.Cmd = ManualCmdValveOut2 ? VALVE_CMD_OPEN : VALVE_CMD_CLOSE;
+			oldManOut2 = ManualCmdValveOut2;
+		}
+		if (ManualCmdValveOut3 != oldManOut3)
+		{
+			ctrlValveOut3.v.Cmd = ManualCmdValveOut3 ? VALVE_CMD_OPEN : VALVE_CMD_CLOSE;
+			oldManOut3 = ManualCmdValveOut3;
+		}
 
 		reqPump = TRUE;
 
 		ManualCmdValveHeater = TRUE;
 		ManualCmdValveOut1   = TRUE;
+		oldManHeater         = TRUE;
+		oldManOut1           = TRUE;
 		ManualCmdMotorPump   = reqPump;
 
 		ManualPosWater = ctrlAValveWater.av.Setpoint;
@@ -297,132 +335,195 @@ void _CYCLIC ProgramCyclic(void)
 		PID_Heater.SetValue       = AutoTempMin;
 		PID_Heater.EnableTracking = FALSE;
 	}
-	else
+	else // Ручний режим
 	{
-		if (OldAutoMode) {
-			ManualCmdValveHeater = (ctrlValveHeater.v.Cmd == VALVE_CMD_OPEN);
-			ManualCmdValveOut1   = (ctrlValveOut1.v.Cmd   == VALVE_CMD_OPEN);
-			ManualCmdValveOut2   = (ctrlValveOut2.v.Cmd   == VALVE_CMD_OPEN);
-			ManualCmdValveOut3   = (ctrlValveOut3.v.Cmd   == VALVE_CMD_OPEN);
+		// Безшовний перехід з Auto в Manual
+		if (OldAutoMode)
+		{
+			ManualCmdValveHeater = (ctrlValveHeater.v.State == VALVE_OPENED || ctrlValveHeater.v.State == VALVE_OPENING);
+			ManualCmdValveOut1   = (ctrlValveOut1.v.State   == VALVE_OPENED || ctrlValveOut1.v.State   == VALVE_OPENING);
+			ManualCmdValveOut2   = (ctrlValveOut2.v.State   == VALVE_OPENED || ctrlValveOut2.v.State   == VALVE_OPENING);
+			ManualCmdValveOut3   = (ctrlValveOut3.v.State   == VALVE_OPENED || ctrlValveOut3.v.State   == VALVE_OPENING);
+
+			oldManHeater = ManualCmdValveHeater;
+			oldManOut1   = ManualCmdValveOut1;
+			oldManOut2   = ManualCmdValveOut2;
+			oldManOut3   = ManualCmdValveOut3;
 
 			ManualPosWater = ctrlAValveWater.av.Setpoint;
 			ManualPosSteam = ctrlAValveSteam.av.Setpoint;
 		}
 
-		ctrlValveHeater.v.Cmd = ManualCmdValveHeater ? VALVE_CMD_OPEN : VALVE_CMD_CLOSE;
-		ctrlValveOut1.v.Cmd   = ManualCmdValveOut1   ? VALVE_CMD_OPEN : VALVE_CMD_CLOSE;
-		ctrlValveOut2.v.Cmd   = ManualCmdValveOut2   ? VALVE_CMD_OPEN : VALVE_CMD_CLOSE;
-		ctrlValveOut3.v.Cmd   = ManualCmdValveOut3   ? VALVE_CMD_OPEN : VALVE_CMD_CLOSE;
+		// Команди на дискретні клапани
+		if (ManualCmdValveHeater != oldManHeater)
+		{
+			ctrlValveHeater.v.Cmd = ManualCmdValveHeater ? VALVE_CMD_OPEN : VALVE_CMD_CLOSE;
+			oldManHeater = ManualCmdValveHeater;
+		}
+		if (ManualCmdValveOut1 != oldManOut1)
+		{
+			ctrlValveOut1.v.Cmd = ManualCmdValveOut1 ? VALVE_CMD_OPEN : VALVE_CMD_CLOSE;
+			oldManOut1 = ManualCmdValveOut1;
+		}
+		if (ManualCmdValveOut2 != oldManOut2)
+		{
+			ctrlValveOut2.v.Cmd = ManualCmdValveOut2 ? VALVE_CMD_OPEN : VALVE_CMD_CLOSE;
+			oldManOut2 = ManualCmdValveOut2;
+		}
+		if (ManualCmdValveOut3 != oldManOut3)
+		{
+			ctrlValveOut3.v.Cmd = ManualCmdValveOut3 ? VALVE_CMD_OPEN : VALVE_CMD_CLOSE;
+			oldManOut3 = ManualCmdValveOut3;
+		}
 
+		// Керування насосом: працює і від momentaryButton (OPC UA), і напряму через ManualCmdMotorPump
+		if (btnPumpStartRising) ManualCmdMotorPump = TRUE;
+		if (btnPumpStopRising)  ManualCmdMotorPump = FALSE;
 		reqPump = ManualCmdMotorPump;
 
+		// Керування аналоговими клапанами кроками
 		if (btnWaterMoreRising) ManualPosWater += VALVE_STEP;
-		if (btnWaterLessRising) {
-			if (ManualPosWater <= VALVE_STEP) ManualPosWater = 0.0;
-			else ManualPosWater -= VALVE_STEP;
-		}
-		if (ManualPosWater > 100.0) ManualPosWater = 100.0; else if (ManualPosWater < 0.0) ManualPosWater = 0.0;
+		if (btnWaterLessRising) ManualPosWater = (ManualPosWater <= VALVE_STEP) ? 0.0 : (ManualPosWater - VALVE_STEP);
+		if (ManualPosWater > 100.0)     ManualPosWater = 100.0;
+		else if (ManualPosWater < 0.0)  ManualPosWater = 0.0;
 
 		if (btnSteamMoreRising) ManualPosSteam += VALVE_STEP;
-		if (btnSteamLessRising) {
-			if (ManualPosSteam <= VALVE_STEP) ManualPosSteam = 0.0;
-			else ManualPosSteam -= VALVE_STEP;
-		}
-		if (ManualPosSteam > 100.0) ManualPosSteam = 100.0; else if (ManualPosSteam < 0.0) ManualPosSteam = 0.0;
+		if (btnSteamLessRising) ManualPosSteam = (ManualPosSteam <= VALVE_STEP) ? 0.0 : (ManualPosSteam - VALVE_STEP);
+		if (ManualPosSteam > 100.0)     ManualPosSteam = 100.0;
+		else if (ManualPosSteam < 0.0)  ManualPosSteam = 0.0;
 
 		targetWaterSetpoint = ManualPosWater;
 		targetSteamSetpoint = ManualPosSteam;
 
 		PID_Heater.EnableTracking = TRUE;
 		PID_Heater.TrackingValue  = ManualPosSteam;
-
 		PID_Level.EnableTracking  = TRUE;
 		PID_Level.TrackingValue   = ManualPosWater;
 	}
 
+	// 7. Блокування насоса при першому відкритті клапанів Out2/Out3
 	static BOOL oldOut23Off = TRUE;
 	BOOL isOut2Active = (ctrlValveOut2.v.Cmd == VALVE_CMD_OPEN || ctrlValveOut2.v.State == VALVE_OPENED || ctrlValveOut2.v.State == VALVE_OPENING);
 	BOOL isOut3Active = (ctrlValveOut3.v.Cmd == VALVE_CMD_OPEN || ctrlValveOut3.v.State == VALVE_OPENED || ctrlValveOut3.v.State == VALVE_OPENING);
 	BOOL out23OffNow  = (!isOut2Active && !isOut3Active);
 
-	if (oldOut23Off && !out23OffNow) {
+	if (oldOut23Off && !out23OffNow)
+	{
 		ManualCmdMotorPump = FALSE;
 		reqPump = FALSE;
 	}
 	oldOut23Off = out23OffNow;
 
+	// 8. ПІД-регулятори та обмеження по температурі
 	MTBasicsPID(&PID_Level);
 	MTBasicsPID(&PID_Heater);
 
-	if (AutoMode && !PID_Level.TrackingActive) {
+	if (systemActive && AutoMode && !PID_Level.TrackingActive)
+	{
 		targetWaterSetpoint = (PID_Level.Out < 1.5) ? 0.0 : PID_Level.Out;
 	}
 
-	if (AutoMode && !PID_Heater.TrackingActive) {
+	if (systemActive && AutoMode && !PID_Heater.TrackingActive)
+	{
 		targetSteamSetpoint = (PID_Heater.Out < 1.5) ? 0.0 : PID_Heater.Out;
 
 		REAL maxHeaterTemp = (Heater.Temp.Signal.LogVal > Heater.TempCtrl.Signal.LogVal)
 			? Heater.Temp.Signal.LogVal
 			: Heater.TempCtrl.Signal.LogVal;
 
-		if (maxHeaterTemp >= 95.0) {
+		if (maxHeaterTemp >= 95.0)
+		{
 			targetSteamSetpoint = 0.0;
-		} else if (maxHeaterTemp > 85.0) {
+		}
+		else if (maxHeaterTemp > 85.0)
+		{
 			REAL limitOut = (95.0 - maxHeaterTemp) * 10.0;
-			if (targetSteamSetpoint > limitOut) {
-				targetSteamSetpoint = limitOut;
-			}
+			if (targetSteamSetpoint > limitOut) targetSteamSetpoint = limitOut;
 		}
 	}
 
-	oldBtnWaterMore = btnValveWaterMore; oldBtnWaterLess = btnValveWaterLess;
-	oldBtnSteamMore = btnValveSteamMore; oldBtnSteamLess = btnValveSteamLess;
-	oldBtnPumpStart = btnMotorPumpStart; oldBtnPumpStop  = btnMotorPumpStop;
-
-	if (moduleError) {
-		reqPump = FALSE;
-		targetSteamSetpoint = targetWaterSetpoint = 0.0;
-	}
-
+	// 9. Технологічні захисти (сухий хід, закрита магістраль, перелив)
 	REAL minLevelLimit = Tank.Level.Config.LogMin + (Tank.Level.Config.LogMax - Tank.Level.Config.LogMin) * 0.05;
-	if (Tank.Level.Signal.LogVal < minLevelLimit) {
-		reqPump = ManualCmdMotorPump = FALSE;
-	}
-
-	BOOL isOutOpen = (ctrlValveOut1.v.Cmd == VALVE_CMD_OPEN || ctrlValveOut1.v.State == VALVE_OPENED || ctrlValveOut1.v.State == VALVE_OPENING) &&
-		(ctrlValveOut2.v.Cmd == VALVE_CMD_OPEN || ctrlValveOut2.v.State == VALVE_OPENED || ctrlValveOut2.v.State == VALVE_OPENING ||
-		ctrlValveOut3.v.Cmd == VALVE_CMD_OPEN || ctrlValveOut3.v.State == VALVE_OPENED || ctrlValveOut3.v.State == VALVE_OPENING);
-
-	if (reqPump && !isOutOpen) {
+	if (Tank.Level.Signal.LogVal < minLevelLimit)
+	{
 		reqPump = FALSE;
 		ManualCmdMotorPump = FALSE;
 	}
 
-	if (Pump.CtrlMotor.m.State == MOTOR_ERROR) {
-		if (!reqPump) Pump.CtrlMotor.m.Cmd = MOTOR_CMD_RESET;
-	} else if (reqPump) {
-		if (Pump.CtrlMotor.m.State == MOTOR_STOPPED) Pump.CtrlMotor.m.Cmd = MOTOR_CMD_START;
-	} else {
-		if (Pump.CtrlMotor.m.State == MOTOR_WORKING || Pump.CtrlMotor.m.State == MOTOR_STARTING) Pump.CtrlMotor.m.Cmd = MOTOR_CMD_STOP;
+	BOOL isOutOpen = (ctrlValveOut1.v.Cmd == VALVE_CMD_OPEN || ctrlValveOut1.v.State == VALVE_OPENED || ctrlValveOut1.v.State == VALVE_OPENING) &&
+		(isOut2Active || isOut3Active);
+
+	if (reqPump && !isOutOpen)
+	{
+		reqPump = FALSE;
+		ManualCmdMotorPump = FALSE;
 	}
 
-	BOOL reqMixer = StartProg && !moduleError && !EmergencyStop && (Tank.Level.Signal.LogVal >= minLevelLimit);
+	if (Tank.HighLevelAlarm.Signal.LogVal)
+	{
+		if (ctrlValveHeater.v.State != VALVE_CLOSED && ctrlValveHeater.v.State != VALVE_CLOSING)
+			ctrlValveHeater.v.Cmd = VALVE_CMD_CLOSE;
 
-	if (Tank.CtrlMotorMixer.m.State == MOTOR_ERROR) {
-		if (!reqMixer) Tank.CtrlMotorMixer.m.Cmd = MOTOR_CMD_RESET;
-	} else if (reqMixer) {
-		if (Tank.CtrlMotorMixer.m.State == MOTOR_STOPPED) Tank.CtrlMotorMixer.m.Cmd = MOTOR_CMD_START;
-	} else {
-		if (Tank.CtrlMotorMixer.m.State == MOTOR_WORKING || Tank.CtrlMotorMixer.m.State == MOTOR_STARTING) Tank.CtrlMotorMixer.m.Cmd = MOTOR_CMD_STOP;
-	}
-
-	if (Tank.HighLevelAlarm.Signal.LogVal) {
-		ctrlValveHeater.v.Cmd = VALVE_CMD_CLOSE;
 		ManualCmdValveHeater = FALSE;
-		targetWaterSetpoint = 0.0;
+		oldManHeater         = FALSE;
+		targetWaterSetpoint  = 0.0;
+
 		PID_Level.EnableTracking = TRUE;
 		PID_Level.TrackingValue  = 0.0;
 	}
+
+	// 10. Формування команд для моторів (Pump та Mixer)
+	if (!systemActive)
+	{
+		reqPump = FALSE;
+		Pump.CtrlMotor.m.Cmd      = MOTOR_CMD_NONE;
+		Tank.CtrlMotorMixer.m.Cmd = MOTOR_CMD_NONE;
+	}
+	else
+	{
+		if (Pump.CtrlMotor.m.State == MOTOR_ERROR)
+		{
+			if (!reqPump || btnPumpStopRising)
+				Pump.CtrlMotor.m.Cmd = MOTOR_CMD_RESET;
+		}
+		else if (reqPump)
+		{
+			if (Pump.CtrlMotor.m.State == MOTOR_STOPPED || Pump.CtrlMotor.m.State == MOTOR_STOPPING)
+				Pump.CtrlMotor.m.Cmd = MOTOR_CMD_START;
+		}
+		else
+		{
+			if (Pump.CtrlMotor.m.State == MOTOR_WORKING || Pump.CtrlMotor.m.State == MOTOR_STARTING)
+				Pump.CtrlMotor.m.Cmd = MOTOR_CMD_STOP;
+		}
+
+		BOOL reqMixer = (Tank.Level.Signal.LogVal >= minLevelLimit);
+
+		if (Tank.CtrlMotorMixer.m.State == MOTOR_ERROR)
+		{
+			if (!reqMixer)
+				Tank.CtrlMotorMixer.m.Cmd = MOTOR_CMD_RESET;
+		}
+		else if (reqMixer)
+		{
+			if (Tank.CtrlMotorMixer.m.State == MOTOR_STOPPED || Tank.CtrlMotorMixer.m.State == MOTOR_STOPPING)
+				Tank.CtrlMotorMixer.m.Cmd = MOTOR_CMD_START;
+		}
+		else
+		{
+			if (Tank.CtrlMotorMixer.m.State == MOTOR_WORKING || Tank.CtrlMotorMixer.m.State == MOTOR_STARTING)
+				Tank.CtrlMotorMixer.m.Cmd = MOTOR_CMD_STOP;
+		}
+	}
+
+	// 11. Передача дозволу Enable та виклик функціональних блоків виконавчих механізмів
+	ctrlValveHeater.v.Config.Enable = systemActive;
+	ctrlValveOut1.v.Config.Enable   = systemActive;
+	ctrlValveOut2.v.Config.Enable   = systemActive;
+	ctrlValveOut3.v.Config.Enable   = systemActive;
+
+	Pump.CtrlMotor.m.Config.Enable      = systemActive;
+	Tank.CtrlMotorMixer.m.Config.Enable = systemActive;
 
 	ctrlAValveWater.av.Setpoint = (targetWaterSetpoint > 100.0) ? 100.0 : ((targetWaterSetpoint < 0.0) ? 0.0 : targetWaterSetpoint);
 	ctrlAValveSteam.av.Setpoint = (targetSteamSetpoint > 100.0) ? 100.0 : ((targetSteamSetpoint < 0.0) ? 0.0 : targetSteamSetpoint);
@@ -439,77 +540,97 @@ void _CYCLIC ProgramCyclic(void)
 
 	MotorCtrl(&Pump.CtrlMotor);
 	MotorCtrl(&Tank.CtrlMotorMixer);
+
 	AValveCtrl(&ctrlAValveWater);
 	AValveCtrl(&ctrlAValveSteam);
 
-	if (ctrlAValveWater.av.Setpoint <= 0.1 && PosWaterIn.Signal.LogVal > 0.0) {
-		ctrlAValveWater.av.OutputMore.Signal.LogVal = FALSE;
-		ctrlAValveWater.av.OutputLess.Signal.LogVal = TRUE;
+	// 12. Примусове дозакриття аналогових клапанів при нульовій уставці (лише коли програма активна)
+	if (systemActive)
+	{
+		if (ctrlAValveWater.av.Setpoint <= 0.1 && PosWaterIn.Signal.LogVal > 0.0)
+		{
+			ctrlAValveWater.av.OutputMore.Signal.LogVal = FALSE;
+			ctrlAValveWater.av.OutputLess.Signal.LogVal = TRUE;
+		}
+
+		if (ctrlAValveSteam.av.Setpoint <= 0.1 && PosSteamIn.Signal.LogVal > 0.0)
+		{
+			ctrlAValveSteam.av.OutputMore.Signal.LogVal = FALSE;
+			ctrlAValveSteam.av.OutputLess.Signal.LogVal = TRUE;
+		}
 	}
 
-	if (ctrlAValveSteam.av.Setpoint <= 0.1 && PosSteamIn.Signal.LogVal > 0.0) {
-		ctrlAValveSteam.av.OutputMore.Signal.LogVal = FALSE;
-		ctrlAValveSteam.av.OutputLess.Signal.LogVal = TRUE;
+	// 13. Оновлення дискретних виходів із жорстким блокуванням при зупинці програми
+	if (!systemActive)
+	{
+		ctrlValveHeater.v.OutputOpen.Signal.LogVal  = FALSE;
+		ctrlValveHeater.v.OutputClose.Signal.LogVal = FALSE;
+		ctrlValveOut1.v.OutputOpen.Signal.LogVal    = FALSE;
+		ctrlValveOut1.v.OutputClose.Signal.LogVal   = FALSE;
+		ctrlValveOut2.v.OutputOpen.Signal.LogVal    = FALSE;
+		ctrlValveOut2.v.OutputClose.Signal.LogVal   = FALSE;
+		ctrlValveOut3.v.OutputOpen.Signal.LogVal    = FALSE;
+		ctrlValveOut3.v.OutputClose.Signal.LogVal   = FALSE;
+
+		AValveColdWaterMore.Signal.LogVal = FALSE;
+		AValveColdWaterLess.Signal.LogVal = FALSE;
+		AValveSteamMore.Signal.LogVal     = FALSE;
+		AValveSteamLess.Signal.LogVal     = FALSE;
+		MotorPumpRun.Signal.LogVal        = FALSE;
+		MotorMixerRun.Signal.LogVal       = FALSE;
+	}
+	else
+	{
+		AValveColdWaterMore.Signal.LogVal = ctrlAValveWater.av.OutputMore.Signal.LogVal;
+		AValveColdWaterLess.Signal.LogVal = ctrlAValveWater.av.OutputLess.Signal.LogVal;
+		AValveSteamMore.Signal.LogVal     = ctrlAValveSteam.av.OutputMore.Signal.LogVal;
+		AValveSteamLess.Signal.LogVal     = ctrlAValveSteam.av.OutputLess.Signal.LogVal;
+		MotorPumpRun.Signal.LogVal        = Pump.CtrlMotor.m.OutputRun.Signal.LogVal;
+		MotorMixerRun.Signal.LogVal       = Tank.CtrlMotorMixer.m.OutputRun.Signal.LogVal;
 	}
 
-	AValveColdWaterMore.Signal.LogVal = ctrlAValveWater.av.OutputMore.Signal.LogVal;
-	AValveColdWaterLess.Signal.LogVal = ctrlAValveWater.av.OutputLess.Signal.LogVal;
-	AValveSteamMore.Signal.LogVal     = ctrlAValveSteam.av.OutputMore.Signal.LogVal;
-	AValveSteamLess.Signal.LogVal     = ctrlAValveSteam.av.OutputLess.Signal.LogVal;
-	MotorPumpRun.Signal.LogVal        = Pump.CtrlMotor.m.OutputRun.Signal.LogVal;
-	MotorMixerRun.Signal.LogVal       = Tank.CtrlMotorMixer.m.OutputRun.Signal.LogVal;
+	DOSignalHandling(&AValveColdWaterMore);
+	DOSignalHandling(&AValveColdWaterLess);
+	DOSignalHandling(&AValveSteamMore);
+	DOSignalHandling(&AValveSteamLess);
+	DOSignalHandling(&MotorPumpRun);
+	DOSignalHandling(&MotorMixerRun);
 
-	DOSignalHandling(&AValveColdWaterMore); DOSignalHandling(&AValveColdWaterLess);
-	DOSignalHandling(&AValveSteamMore);     DOSignalHandling(&AValveSteamLess);
-	DOSignalHandling(&MotorPumpRun);        DOSignalHandling(&MotorMixerRun);
-
+	// 14. Візуалізація рівня та аварійних індикаторів
 	REAL levelRange = Tank.Level.Config.LogMax - Tank.Level.Config.LogMin;
 	REAL levelPct   = (levelRange > 0.0)
 		? (((Tank.Level.Signal.LogVal - Tank.Level.Config.LogMin) / levelRange) * 100.0)
 		: 0.0;
 
-	if (levelPct < 0.0) levelPct = 0.0;
+	if (levelPct < 0.0)        levelPct = 0.0;
 	else if (levelPct > 100.0) levelPct = 100.0;
 
 	Tank.LevelViz = (USINT)levelPct;
 
-	rectAlarm[0] = (Heater.TempCtrl.Signal.LogVal >= Heater.TempCtrl.Config.H)  ||
-		(Heater.TempCtrl.Signal.LogVal >= Heater.TempCtrl.Config.HH) ||
-		(Heater.TempCtrl.Signal.LogVal <= Heater.TempCtrl.Config.L)  ||
-		(Heater.TempCtrl.Signal.LogVal <= Heater.TempCtrl.Config.LL);
+	rectAlarm[0] = (Heater.TempCtrl.Signal.LogVal >= Heater.TempCtrl.Config.H) ||
+		(Heater.TempCtrl.Signal.LogVal <= Heater.TempCtrl.Config.L);
 
-	rectAlarm[1] = (Tank.Temp.Signal.LogVal >= Tank.Temp.Config.H)  ||
-		(Tank.Temp.Signal.LogVal >= Tank.Temp.Config.HH) ||
-		(Tank.Temp.Signal.LogVal <= Tank.Temp.Config.L)  ||
-		(Tank.Temp.Signal.LogVal <= Tank.Temp.Config.LL);
+	rectAlarm[1] = (Tank.Temp.Signal.LogVal >= Tank.Temp.Config.H) ||
+		(Tank.Temp.Signal.LogVal <= Tank.Temp.Config.L);
 
-	rectAlarm[2] = (Pump.TempOut.Signal.LogVal >= Pump.TempOut.Config.H)  ||
-		(Pump.TempOut.Signal.LogVal >= Pump.TempOut.Config.HH) ||
-		(Pump.TempOut.Signal.LogVal <= Pump.TempOut.Config.L)  ||
-		(Pump.TempOut.Signal.LogVal <= Pump.TempOut.Config.LL);
+	rectAlarm[2] = (Pump.TempOut.Signal.LogVal >= Pump.TempOut.Config.H) ||
+		(Pump.TempOut.Signal.LogVal <= Pump.TempOut.Config.L);
 
-	rectAlarm[3] = (Pump.PressureOut.Signal.LogVal >= Pump.PressureOut.Config.H)  ||
-		(Pump.PressureOut.Signal.LogVal >= Pump.PressureOut.Config.HH) ||
-		(Pump.PressureOut.Signal.LogVal <= Pump.PressureOut.Config.L)  ||
-		(Pump.PressureOut.Signal.LogVal <= Pump.PressureOut.Config.LL);
+	rectAlarm[3] = (Pump.PressureOut.Signal.LogVal >= Pump.PressureOut.Config.H) ||
+		(Pump.PressureOut.Signal.LogVal <= Pump.PressureOut.Config.L);
 
-	rectAlarm[4] = (Heater.ConsumptionIn.Signal.LogVal >= Heater.ConsumptionIn.Config.H)  ||
-		(Heater.ConsumptionIn.Signal.LogVal >= Heater.ConsumptionIn.Config.HH) ||
-		(Heater.ConsumptionIn.Signal.LogVal <= Heater.ConsumptionIn.Config.L)  ||
-		(Heater.ConsumptionIn.Signal.LogVal <= Heater.ConsumptionIn.Config.LL);
+	rectAlarm[4] = (Heater.ConsumptionIn.Signal.LogVal >= Heater.ConsumptionIn.Config.H) ||
+		(Heater.ConsumptionIn.Signal.LogVal <= Heater.ConsumptionIn.Config.L);
 
-	rectAlarm[5] = (Pump.ConsumptionOut.Signal.LogVal >= Pump.ConsumptionOut.Config.H)  ||
-		(Pump.ConsumptionOut.Signal.LogVal >= Pump.ConsumptionOut.Config.HH) ||
-		(Pump.ConsumptionOut.Signal.LogVal <= Pump.ConsumptionOut.Config.L)  ||
-		(Pump.ConsumptionOut.Signal.LogVal <= Pump.ConsumptionOut.Config.LL);
+	rectAlarm[5] = (Pump.ConsumptionOut.Signal.LogVal >= Pump.ConsumptionOut.Config.H) ||
+		(Pump.ConsumptionOut.Signal.LogVal <= Pump.ConsumptionOut.Config.L);
 
-	rectNormal[0] = !rectAlarm[0];
-	rectNormal[1] = !rectAlarm[1];
-	rectNormal[2] = !rectAlarm[2];
-	rectNormal[3] = !rectAlarm[3];
-	rectNormal[4] = !rectAlarm[4];
-	rectNormal[5] = !rectAlarm[5];
+	for (i = 0; i < 6; i++)
+	{
+		rectNormal[i] = !rectAlarm[i];
+	}
 }
+
 
 void _EXIT ProgramExit(void)
 {
