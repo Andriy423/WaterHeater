@@ -61,6 +61,16 @@
       <File
         Path="C:\AS projects\Heater\Logical\Audit\Variables.var" />
     </Task>
+    <Task
+      Name="Recipe"
+      Disable="false"
+      Source="Recipe"
+      Language="ANSIC">
+      <File
+        Path="C:\AS projects\Heater\Logical\Recipe\Types.typ" />
+      <File
+        Path="C:\AS projects\Heater\Logical\Recipe\Variables.var" />
+    </Task>
   </TaskClass>
   <TaskClass
     Name="Cyclic#5" />

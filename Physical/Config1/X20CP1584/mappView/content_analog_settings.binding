@@ -433,5 +433,13 @@
 <Source xsi:type="opcUa" refId="::AsGlobalPV:Pump.ConsumptionOut.Signal.MaVal" attribute="value" />
 <Target xsi:type="brease" contentRefId="content_analog_settings" widgetRefId="NumericOutput10" attribute="value" />
 </Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Recipe:RecipeXml.Save" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_analog_settings" widgetRefId="MomentaryPushButton1" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Recipe:RecipeXml.Load" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_analog_settings" widgetRefId="MomentaryPushButton2" attribute="value" />
+</Binding>
 </Bindings>
 </BindingsSet>

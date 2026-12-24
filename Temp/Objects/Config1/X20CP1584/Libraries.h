@@ -1,8 +1,8 @@
 /* Automation Studio generated header file */
 /* Do not edit ! */
 
-#ifndef _LIBRARIES_20261223235305_
-#define _LIBRARIES_20261223235305_
+#ifndef _LIBRARIES_20261224121949_
+#define _LIBRARIES_20261224121949_
 
 __asm__(".section \".plc\"");
 
@@ -74,6 +74,10 @@ __asm__(".ascii \"iecfile \\\"Logical/Libraries/MpAudit/MpAudit.fun\\\" scope \\
 __asm__(".ascii \"iecfile \\\"Logical/Libraries/MTBasics/MTBasics.fun\\\" scope \\\"global\\\"\\n\"");
 __asm__(".ascii \"iecfile \\\"Logical/Libraries/MTBasics/MTBasics.typ\\\" scope \\\"global\\\"\\n\"");
 __asm__(".ascii \"iecfile \\\"Logical/Libraries/MTBasics/MTBasics.var\\\" scope \\\"global\\\"\\n\"");
+__asm__(".ascii \"iecfile \\\"Logical/Libraries/MpRecipe/MpRecipe.typ\\\" scope \\\"global\\\"\\n\"");
+__asm__(".ascii \"iecfile \\\"Logical/Libraries/MpRecipe/MpRecipeAlarm.typ\\\" scope \\\"global\\\"\\n\"");
+__asm__(".ascii \"iecfile \\\"Logical/Libraries/MpRecipe/MpRecipeError.typ\\\" scope \\\"global\\\"\\n\"");
+__asm__(".ascii \"iecfile \\\"Logical/Libraries/MpRecipe/MpRecipe.fun\\\" scope \\\"global\\\"\\n\"");
 
 /* Exported library functions and function blocks */
 #ifdef _OPERATOR_EXPORT
@@ -798,9 +802,16 @@ __asm__(".ascii \"iecfile \\\"Logical/Libraries/MTBasics/MTBasics.var\\\" scope 
 	__asm__(".ascii \"plcexport \\\"MTBasicsTimeDelay\\\" FUB\\n\"");
 	__asm__(".ascii \"plcexport \\\"MTBasicsTransferFcn\\\" FUB\\n\"");
 #endif
+#ifdef _MPRECIPE_EXPORT
+	__asm__(".ascii \"plcexport \\\"MpRecipeRegParSync\\\" FUB\\n\"");
+	__asm__(".ascii \"plcexport \\\"MpRecipeRegPar\\\" FUB\\n\"");
+	__asm__(".ascii \"plcexport \\\"MpRecipeXml\\\" FUB\\n\"");
+	__asm__(".ascii \"plcexport \\\"MpRecipeUI\\\" FUB\\n\"");
+	__asm__(".ascii \"plcexport \\\"MpRecipeCsv\\\" FUB\\n\"");
+#endif
 
 __asm__(".previous");
 
 
-#endif /* _LIBRARIES_20261223235305_ */
+#endif /* _LIBRARIES_20261224121949_ */
 

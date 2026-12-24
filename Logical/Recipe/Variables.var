@@ -1,0 +1,10 @@
+VAR
+	RecipeXml : MpRecipeXml;
+	RegPar_TempH : MpRecipeRegPar;
+	RegPar_TempHH : MpRecipeRegPar;
+	RegPar_TempL : MpRecipeRegPar;
+	RegPar_TempLL : MpRecipeRegPar;
+	firstLoadDone : BOOL;
+	cmdSaveRecipe : BOOL;
+	RegPar : ARRAY[0..119] OF MpRecipeRegPar;
+END_VAR

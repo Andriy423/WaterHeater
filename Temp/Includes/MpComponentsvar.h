@@ -1,8 +1,8 @@
 /* Automation Studio generated header file */
 /* Do not edit ! */
 
-#ifndef _BUR_1798039973_3_
-#define _BUR_1798039973_3_
+#ifndef _BUR_1798100231_1_
+#define _BUR_1798100231_1_
 
 #include <bur/plctypes.h>
 
@@ -13,6 +13,7 @@
 
 
 /* Variables */
+_GLOBAL struct MpComIdentType gRecipeXml;
 _GLOBAL struct MpComIdentType gAuditTrail;
 _GLOBAL struct MpComIdentType gAlarmXHistory_1;
 _GLOBAL struct MpComIdentType gAlarmXHistory;
@@ -33,5 +34,5 @@ __asm__(".ascii \"iecfile \\\"Temp/Includes/AS_TempDecl/Config1/GlobalComponents
 __asm__(".previous");
 
 
-#endif /* _BUR_1798039973_3_ */
+#endif /* _BUR_1798100231_1_ */
 

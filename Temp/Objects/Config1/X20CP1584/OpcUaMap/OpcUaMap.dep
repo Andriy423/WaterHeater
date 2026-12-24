@@ -16,3 +16,6 @@ $(AS_PROJECT_PATH)/Logical/Libraries/MpBase/MpBase.typ
 $(AS_PROJECT_PATH)/Logical/Audit/Variables.var
 $(AS_PROJECT_PATH)/Logical/Libraries/MpAudit/MpAudit.fun
 $(AS_PROJECT_PATH)/Logical/Libraries/MpAudit/MpAudit.typ
+$(AS_PROJECT_PATH)/Logical/Recipe/Variables.var
+$(AS_PROJECT_PATH)/Logical/Libraries/MpRecipe/MpRecipe.fun
+$(AS_PROJECT_PATH)/Logical/Libraries/MpRecipe/MpRecipe.typ

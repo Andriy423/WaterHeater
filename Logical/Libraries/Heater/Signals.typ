@@ -38,5 +38,6 @@ TYPE
 		MaMin : REAL;
 		MaMax : REAL;
 		SignalType : AISignalTypeEnum;
+		Deadband : REAL;
 	END_STRUCT;
 END_TYPE

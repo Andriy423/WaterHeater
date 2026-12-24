@@ -1188,6 +1188,12 @@
           <Variable Name="Export" />
         </Variable>
       </Task>
+      <Task Name="Recipe">
+        <Variable Name="RecipeXml">
+          <Variable Name="Load" />
+          <Variable Name="Save" />
+        </Variable>
+      </Task>
     </Module>
   </DefaultView>
 </OpcUaSource>

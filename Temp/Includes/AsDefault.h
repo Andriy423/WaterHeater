@@ -23,6 +23,7 @@ extern "C"
 	#include <LoopCont.h>
 	#include <MpAlarmX.h>
 	#include <MTBasics.h>
+	#include <MpRecipe.h>
 	#include <MpClamp.h>
 	#include <timer.h>
 	#include <trigger.h>

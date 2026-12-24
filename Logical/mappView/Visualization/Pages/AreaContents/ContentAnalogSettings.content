@@ -137,5 +137,7 @@
     <Widget xsi:type="widgets.brease.Image" id="Image8" top="455" left="1360" width="35" height="35" zIndex="118" image="Media/SettingsIO.png" />
     <Widget xsi:type="widgets.brease.Image" id="Image9" top="510" left="1360" width="35" height="35" zIndex="119" image="Media/SettingsIO.png" />
     <Widget xsi:type="widgets.brease.Image" id="Image10" top="565" left="1360" width="35" height="35" zIndex="120" image="Media/SettingsIO.png" />
+    <Widget xsi:type="widgets.brease.MomentaryPushButton" id="MomentaryPushButton1" top="120" left="1540" zIndex="121" text="Зберегти" />
+    <Widget xsi:type="widgets.brease.MomentaryPushButton" id="MomentaryPushButton2" top="220" left="1540" zIndex="122" text="Скинути" />
   </Widgets>
 </Content>

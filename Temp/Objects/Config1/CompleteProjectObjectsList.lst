@@ -5,12 +5,12 @@
     Path="C:\AS projects\Heater\Logical\Package.pkg"
     LogicalPath=""
     Type="Package.ParentUnknown"
-    LastWriteTime="134398317653720059" />
+    LastWriteTime="134425766753821730" />
   <Object
     Path="C:\AS projects\Heater\Temp\Includes\AS_TempDecl\Config1\GlobalComponents\MpComponents.var"
     LogicalPath="MpComponents.var"
     Type="File"
-    LastWriteTime="134423558673148003"
+    LastWriteTime="134425401682947225"
     Private="false" />
   <Object
     Path="C:\AS projects\Heater\Logical\Global.typ"
@@ -28,7 +28,7 @@
     Path="C:\AS projects\Heater\Logical\Libraries\Package.pkg"
     LogicalPath="Libraries"
     Type="Package"
-    LastWriteTime="134398317654710073" />
+    LastWriteTime="134425400980522312" />
   <Object
     Path="C:\AS projects\Heater\Logical\Libraries\operator\binary.lby"
     LogicalPath="Libraries.operator"
@@ -257,7 +257,7 @@
     Path="C:\AS projects\Heater\Logical\Libraries\Heater\Signals.typ"
     LogicalPath="Libraries.Heater.Signals.typ"
     Type="File"
-    LastWriteTime="134424083968938555"
+    LastWriteTime="134425803128071042"
     Private="false" />
   <Object
     Path="C:\AS projects\Heater\Logical\Libraries\Heater\Constants.var"
@@ -640,6 +640,35 @@
     LastWriteTime="134398317670815608"
     Private="false" />
   <Object
+    Path="C:\AS projects\Heater\Logical\Libraries\MpRecipe\Binary.lby"
+    LogicalPath="Libraries.MpRecipe"
+    Type="Library"
+    LastWriteTime="134425400980403400" />
+  <Object
+    Path="C:\AS projects\Heater\Logical\Libraries\MpRecipe\MpRecipe.typ"
+    LogicalPath="Libraries.MpRecipe.MpRecipe.typ"
+    Type="File"
+    LastWriteTime="134425400980253437"
+    Private="false" />
+  <Object
+    Path="C:\AS projects\Heater\Logical\Libraries\MpRecipe\MpRecipeAlarm.typ"
+    LogicalPath="Libraries.MpRecipe.MpRecipeAlarm.typ"
+    Type="File"
+    LastWriteTime="134425400980293392"
+    Private="false" />
+  <Object
+    Path="C:\AS projects\Heater\Logical\Libraries\MpRecipe\MpRecipeError.typ"
+    LogicalPath="Libraries.MpRecipe.MpRecipeError.typ"
+    Type="File"
+    LastWriteTime="134425400980313452"
+    Private="false" />
+  <Object
+    Path="C:\AS projects\Heater\Logical\Libraries\MpRecipe\MpRecipe.fun"
+    LogicalPath="Libraries.MpRecipe.MpRecipe.fun"
+    Type="File"
+    LastWriteTime="134425400980333406"
+    Private="false" />
+  <Object
     Path="C:\AS projects\Heater\Logical\Simulation\ANSIC.prg"
     LogicalPath="Simulation"
     Type="Program"
@@ -648,7 +677,7 @@
     Path="C:\AS projects\Heater\Logical\Simulation\Main.c"
     LogicalPath="Simulation.Main.c"
     Type="File"
-    LastWriteTime="134425363784434038"
+    LastWriteTime="134425786161878555"
     Private="false" />
   <Object
     Path="C:\AS projects\Heater\Logical\Simulation\Types.typ"
@@ -939,7 +968,7 @@
     Path="C:\AS projects\Heater\Logical\mappView\Visualization\Pages\AreaContents\ContentAnalogSettings.content"
     LogicalPath="mappView.Visualization.Pages.AreaContents.ContentAnalogSettings.content"
     Type="File"
-    LastWriteTime="134398317690194935"
+    LastWriteTime="134425811818286834"
     Private="false" />
   <Object
     Path="C:\AS projects\Heater\Logical\mappView\Visualization\Pages\AreaContents\ContentDigitalSettings.content"
@@ -1453,6 +1482,29 @@
     LastWriteTime="134398317680760677"
     Private="false" />
   <Object
+    Path="C:\AS projects\Heater\Logical\Recipe\ANSIC.prg"
+    LogicalPath="Recipe"
+    Type="Program"
+    LastWriteTime="134425766328683654" />
+  <Object
+    Path="C:\AS projects\Heater\Logical\Recipe\Main.c"
+    LogicalPath="Recipe.Main.c"
+    Type="File"
+    LastWriteTime="134425809129997101"
+    Private="false" />
+  <Object
+    Path="C:\AS projects\Heater\Logical\Recipe\Types.typ"
+    LogicalPath="Recipe.Types.typ"
+    Type="File"
+    LastWriteTime="134425766328580117"
+    Private="true" />
+  <Object
+    Path="C:\AS projects\Heater\Logical\Recipe\Variables.var"
+    LogicalPath="Recipe.Variables.var"
+    Type="File"
+    LastWriteTime="134425797218813902"
+    Private="true" />
+  <Object
     Path="C:\AS projects\Heater\Physical\Config1\Config.pkg"
     LogicalPath="Config1"
     Type="Configuration.ParentUnknown"
@@ -1461,7 +1513,7 @@
     Path="C:\AS projects\Heater\Physical\Config1\Hardware.hw"
     LogicalPath="Config1.Hardware.hw"
     Type="File"
-    LastWriteTime="134424203371819652"
+    LastWriteTime="134425774898715179"
     Private="false" />
   <Object
     Path="C:\AS projects\Heater\Physical\Config1\Hardware.hwl"
@@ -1473,12 +1525,12 @@
     Path="C:\AS projects\Heater\Physical\Config1\X20CP1584\Cpu.pkg"
     LogicalPath="Config1.X20CP1584"
     Type="Cpu"
-    LastWriteTime="134425351727812579" />
+    LastWriteTime="134425809400275243" />
   <Object
     Path="C:\AS projects\Heater\Physical\Config1\X20CP1584\Cpu.sw"
     LogicalPath="Config1.X20CP1584.Cpu.sw"
     Type="File"
-    LastWriteTime="134398317695897216"
+    LastWriteTime="134425766754903110"
     Private="false" />
   <Object
     Path="C:\AS projects\Heater\Physical\Config1\X20CP1584\Cpu.per"
@@ -1512,7 +1564,7 @@
     Path="C:\AS projects\Heater\Physical\Config1\X20CP1584\Connectivity\OpcUA\OpcUaMap.uad"
     LogicalPath="Config1.X20CP1584.Connectivity.OpcUA.OpcUaMap.uad"
     Type="File"
-    LastWriteTime="134425333308689503"
+    LastWriteTime="134425811631560903"
     Private="false" />
   <Object
     Path="C:\AS projects\Heater\Physical\Config1\X20CP1584\TextSystem\Package.pkg"
@@ -1622,7 +1674,7 @@
     Path="C:\AS projects\Heater\Physical\Config1\X20CP1584\mappServices\Package.pkg"
     LogicalPath="Config1.X20CP1584.mappServices"
     Type="Package"
-    LastWriteTime="134398317700731711" />
+    LastWriteTime="134425401680565375" />
   <Object
     Path="C:\AS projects\Heater\Physical\Config1\X20CP1584\mappServices\AlarmCore.mpalarmxcore"
     LogicalPath="Config1.X20CP1584.mappServices.AlarmCore.mpalarmxcore"
@@ -1646,6 +1698,12 @@
     LogicalPath="Config1.X20CP1584.mappServices.Config.mpaudittrail"
     Type="File"
     LastWriteTime="134424022045944098"
+    Private="false" />
+  <Object
+    Path="C:\AS projects\Heater\Physical\Config1\X20CP1584\mappServices\RecipeXml.mprecipexml"
+    LogicalPath="Config1.X20CP1584.mappServices.RecipeXml.mprecipexml"
+    Type="File"
+    LastWriteTime="134425792562989790"
     Private="false" />
   <Object
     Path="C:\AS projects\Heater\Physical\Config1\X20CP1584\mappSafety\Package.pkg"
@@ -1833,7 +1891,7 @@
     Path="C:\AS projects\Heater\Physical\Config1\X20CP1584\mappView\content_analog_settings.binding"
     LogicalPath="Config1.X20CP1584.mappView.content_analog_settings.binding"
     Type="File"
-    LastWriteTime="134398317701734379"
+    LastWriteTime="134425811818515469"
     Private="false" />
   <Object
     Path="C:\AS projects\Heater\Physical\Config1\X20CP1584\mappView\content_settings_heater_control.binding"

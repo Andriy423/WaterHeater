@@ -11,5 +11,6 @@
     <Object Type="Program" Language="ANSIC">AlarmX</Object>
     <Object Type="Program" Language="IEC">Audit</Object>
     <Object Type="Package">mappView</Object>
+    <Object Type="Program" Language="ANSIC">Recipe</Object>
   </Objects>
 </Package>

@@ -4,4 +4,5 @@ VAR
 	gAlarmXHistory : {REDUND_UNREPLICABLE} MpComIdentType; (*#1"C:\AS projects\Heater\Physical\Config1\X20CP1584\mappServices\AlarmHist.mpalarmxhistory" #2"1" #3"1"*)
 	gAlarmXHistory_1 : {REDUND_UNREPLICABLE} MpComIdentType; (*#1"C:\AS projects\Heater\Physical\Config1\X20CP1584\mappServices\AlarmHist.mpalarmxhistory" #2"1" #3"1"*)
 	gAuditTrail : {REDUND_UNREPLICABLE} MpComIdentType; (*#1"C:\AS projects\Heater\Physical\Config1\X20CP1584\mappServices\Config.mpaudittrail" #2"1" #3"1"*)
+	gRecipeXml : {REDUND_UNREPLICABLE} MpComIdentType; (*#1"C:\AS projects\Heater\Physical\Config1\X20CP1584\mappServices\RecipeXml.mprecipexml" #2"1" #3"1"*)
 END_VAR

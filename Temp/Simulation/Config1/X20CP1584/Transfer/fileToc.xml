@@ -42,7 +42,7 @@
 				<Folder Name="server" ProjectDependent="1">
 					<File Name="-1046570352.eventbinding" Size="6207" HashValue="3C468D11728EE81E2FBC89042DAB5AC7" ProjectDependent="1"/>
 					<File Name="-1180450905.eventbinding" Size="1293" HashValue="59F2881AD2D4569F572D60FAA7253D46" ProjectDependent="1"/>
-					<File Name="-1213632926.binding" Size="56195" HashValue="3286DF85210C4BE86DD67680FF2FA317" ProjectDependent="1"/>
+					<File Name="-1213632926.binding" Size="57637" HashValue="EC3BBFADDFC794995D1D0A2AA24011E3" ProjectDependent="1"/>
 					<File Name="-1285506712.binding" Size="128" HashValue="E7919720805891F394A1B9D34CFE48AF" ProjectDependent="1"/>
 					<File Name="-132449305.eventbinding" Size="1801" HashValue="EFA75D564C47D87D67797947438B760A" ProjectDependent="1"/>
 					<File Name="-1381580217.binding" Size="1916" HashValue="7171B2E06284FF5FAD5E90F6A74D4AD1" ProjectDependent="1"/>
@@ -632,7 +632,7 @@
 						</Folder>
 						<Folder Name="release" ProjectDependent="1">
 							<File Name="brease.js" Size="1267045" HashValue="4FCDE038ADE47F6C9CD4D9CC489BFD5A" ProjectDependent="1"/>
-							<File Name="brease_core.min.css" Size="545180" HashValue="2E6E05F6ECD67FD31D437574C5F1C54F" ProjectDependent="1"/>
+							<File Name="brease_core.min.css" Size="545424" HashValue="9DDD9C17FF866CD1CF284732ABC48AD0" ProjectDependent="1"/>
 						</Folder>
 						<Folder Name="system" ProjectDependent="1">
 							<Folder Name="brease" ProjectDependent="1">
@@ -2431,7 +2431,7 @@
 						<Folder Name="mappView" ProjectDependent="1">
 							<File Name="content_alarm.html" Size="2892" HashValue="BE79C967D5773F501564EC6489D04AD8" ProjectDependent="1"/>
 							<File Name="content_alarm_history.html" Size="2390" HashValue="F3D3E09CEB59616CB1F13BEED7452C2F" ProjectDependent="1"/>
-							<File Name="content_analog_settings.html" Size="61354" HashValue="ABD4F1FEC707EC8D5613F464CF051EEE" ProjectDependent="1"/>
+							<File Name="content_analog_settings.html" Size="62094" HashValue="526952E6FD5540A4E481EF4D251D774F" ProjectDependent="1"/>
 							<File Name="content_avalve_steam.html" Size="1715" HashValue="03B3F331090E36F592E5B9E287424A9F" ProjectDependent="1"/>
 							<File Name="content_avalve_water.html" Size="1715" HashValue="FC6231E8B862BD88F32BE21518EF1E5E" ProjectDependent="1"/>
 							<File Name="content_digital_settings.html" Size="91011" HashValue="E451BD5291CC9087BA64FE73D486D023" ProjectDependent="1"/>
@@ -2532,12 +2532,12 @@
 					</Folder>
 				</Folder>
 			</Folder>
-			<Folder Name="OPCUA" ProjectDependent="1">
-				<Folder Name="NodeSet" ProjectDependent="1" IsGroup="1">
-					<Folder Name="Generated" ProjectDependent="1" IsGroup="1">
-						<File Name="OpcUaMap.uar.gz" Size="2281" HashValue="F13FDA700EECB6839A1116B05AA2555A" ProjectDependent="1"/>
+			<Folder Name="OPCUA" ProjectDependent="1" IsGroup="1">
+				<Folder Name="NodeSet" ProjectDependent="1">
+					<Folder Name="Generated" ProjectDependent="1">
+						<File Name="OpcUaMap.uar.gz" Size="2303" HashValue="969D06721FF810B055593042CDA3E298" ProjectDependent="1"/>
 					</Folder>
-					<Folder Name="Vendor" ProjectDependent="1" IsGroup="1">
+					<Folder Name="Vendor" ProjectDependent="1">
 						<File Name="plc.aprol.uanodeset" Size="6712" HashValue="08ADF5B15D3AF0566E164F0E4D4FB418" ProjectDependent="1"/>
 						<File Name="plc.br.pv.uanodeset" Size="7103" HashValue="682E7CDF6F09940F70D6CA1CC158D516" ProjectDependent="1"/>
 						<File Name="plc.plcopen.pv.uanodeset" Size="19824" HashValue="0ACC12204AA326E4FC509E697ACBB201" ProjectDependent="1"/>

@@ -10,6 +10,7 @@
     <Task Name="AlarmX" Source="AlarmX.prg" Memory="UserROM" Language="ANSIC" Debugging="true" />
     <Task Name="UserManagm" Source="UserManagment.prg" Memory="UserROM" Language="ANSIC" Debugging="true" />
     <Task Name="Audit" Source="Audit.prg" Memory="UserROM" Language="IEC" Debugging="true" />
+    <Task Name="Recipe" Source="Recipe.prg" Memory="UserROM" Language="ANSIC" Debugging="true" />
   </TaskClass>
   <TaskClass Name="Cyclic#5" />
   <TaskClass Name="Cyclic#6" />
@@ -49,5 +50,6 @@
     <LibraryObject Name="MTBasics" Source="Libraries.MTBasics.lby" Memory="UserROM" Language="Binary" Debugging="true" />
     <LibraryObject Name="MTTypes" Source="Libraries.MTTypes.lby" Memory="UserROM" Language="binary" Debugging="true" />
     <LibraryObject Name="MpClamp" Source="Libraries.MpClamp.lby" Memory="UserROM" Language="Binary" Debugging="true" />
+    <LibraryObject Name="MpRecipe" Source="Libraries.MpRecipe.lby" Memory="UserROM" Language="Binary" Debugging="true" />
   </Libraries>
 </SwConfiguration>

@@ -4,31 +4,31 @@ Position X=0 Y=0 Width=0 Height=0 TabWidth Name=140 Type=0 Scope=0 Force=0 Index
                                  Massage                                WSTRING[]    0 "                                                               *"    0   21  162    1    1    0         
                                  Trigger                                     BOOL    0 "                                                           FALSE"    0    1    1    2    1    0         
                                 FB_Audit                             MpAuditTrail    0 "                                                               *"    0   24    1    0    1    1         
-                                  MpLink                                    UDINT    0 "                                                        83936916"    1    7    1   10    0    0         
+                                  MpLink                                    UDINT    0 "                                                        98243688"    1    7    1   10    0    0         
                                   Enable                                     BOOL    0 "                                                            TRUE"    1    1    1    2    0    0         
-                              ErrorReset                                     BOOL    0 "                                                            TRUE"    1    1    1    2    0    0         
+                              ErrorReset                                     BOOL    0 "                                                           FALSE"    1    1    1    2    0    0         
                                 Language                                    UDINT    0 "                                                               0"    1    7    1   10    0    0         
-                              DeviceName                                    UDINT    0 "                                                       132758338"    1    7    1   10    0    0         
+                              DeviceName                                    UDINT    0 "                                                       161166386"    1    7    1   10    0    0         
                                   Export                                     BOOL    0 "                                                           FALSE"    1    1    1    2    0    0         
                            ExportArchive                                     BOOL    0 "                                                           FALSE"    1    1    1    2    0    0         
-                                  Active                                     BOOL    0 "                                                           FALSE"    1    1    1    2    0    0         
-                                   Error                                     BOOL    0 "                                                            TRUE"    1    1    1    2    0    0         
-                                StatusID                                     DINT    0 "                                                     -1064239098"    1    4    1   10    0    0         
+                                  Active                                     BOOL    0 "                                                            TRUE"    1    1    1    2    0    0         
+                                   Error                                     BOOL    0 "                                                           FALSE"    1    1    1    2    0    0         
+                                StatusID                                     DINT    0 "                                                               0"    1    4    1   10    0    0         
                              CommandBusy                                     BOOL    0 "                                                           FALSE"    1    1    1    2    0    0         
                              CommandDone                                     BOOL    0 "                                                           FALSE"    1    1    1    2    0    0         
-                           CurrentRecord                                    UDINT    0 "                                                               0"    1    7    1   10    0    0         
+                           CurrentRecord                                    UDINT    0 "                                                              46"    1    7    1   10    0    0         
                         ArchiveAvailable                                     BOOL    0 "                                                           FALSE"    1    1    1    2    0    0         
                                     Info                     MpAuditTrailInfoType    0 "                                                               *"    1   24    1    0    0    1         
                           NumberArchives                                     UINT    0 "                                                               0"    2    6    1   10    0    0         
                                     Diag                          MpAuditDiagType    0 "                                                               *"    2   24    1    0    0    1         
                                 StatusID                      MpAuditStatusIDType    0 "                                                               *"    3   24    1    0    0    1         
-                                      ID                                     DINT    0 "                                                     -1064239098"    4    4    1   10    0    0 e,0,mpAU
+                                      ID                                     DINT    0 "                                                               0"    4    4    1   10    0    0 e,0,mpAU
 
-                                Severity                                     DINT    0 "                                                               3"    4    4    1   10    0    0 e,0,mpCO
+                                Severity                                     DINT    0 "                                                               0"    4    4    1   10    0    0 e,0,mpCO
 
-                                    Code                                     UINT    0 "                                                               6"    4    6    1   10    0    0         
+                                    Code                                     UINT    0 "                                                               0"    4    6    1   10    0    0         
                                 Internal                    MpComInternalDataType    0 "                                                               *"    1   24    1    0    0    1         
-                                 pObject                                    UDINT    0 "                                                               0"    2    7    1   10    0    0         
-                                   State                                    UDINT    0 "                                                               5"    2    7    1   10    0    0         
+                                 pObject                                    UDINT    0 "                                                       112492848"    2    7    1   10    0    0         
+                                   State                                    UDINT    0 "                                                               3"    2    7    1   10    0    0         
                                  Comment                                WSTRING[]    0 "                                                               *"    0   21  162    1    1    0         
                                     Type                                WSTRING[]    0 "                                                               *"    0   21  162    1    1    0         

@@ -62,6 +62,12 @@
     UseAsStatic="false"
     Version="5.15.0" />
   <Library
+    Name="MpRecipe"
+    IsDeployed="true"
+    IsStatic="false"
+    UseAsStatic="false"
+    Version="5.15.0" />
+  <Library
     Name="MpServer"
     IsDeployed="true"
     IsStatic="false"

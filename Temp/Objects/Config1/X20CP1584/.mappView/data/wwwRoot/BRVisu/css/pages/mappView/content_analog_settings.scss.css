@@ -3565,3 +3565,47 @@
 #content_analog_settings_Image10 {
   z-index: 120;
 }
+
+#content_analog_settings_MomentaryPushButton1 {
+  width: 100px;
+}
+
+#content_analog_settings_MomentaryPushButton1 {
+  height: 30px;
+}
+
+#content_analog_settings_MomentaryPushButton1 {
+  top: 120px;
+  position: absolute;
+}
+
+#content_analog_settings_MomentaryPushButton1 {
+  left: 1540px;
+  position: absolute;
+}
+
+#content_analog_settings_MomentaryPushButton1 {
+  z-index: 121;
+}
+
+#content_analog_settings_MomentaryPushButton2 {
+  width: 100px;
+}
+
+#content_analog_settings_MomentaryPushButton2 {
+  height: 30px;
+}
+
+#content_analog_settings_MomentaryPushButton2 {
+  top: 220px;
+  position: absolute;
+}
+
+#content_analog_settings_MomentaryPushButton2 {
+  left: 1540px;
+  position: absolute;
+}
+
+#content_analog_settings_MomentaryPushButton2 {
+  z-index: 122;
+}

@@ -6,7 +6,7 @@
 				<Folder Name="server" ProjectDependent="1" IgnoreDifference="0">
 					<File Name="-1046570352.eventbinding" Size="6207" HashValue="3C468D11728EE81E2FBC89042DAB5AC7" ProjectDependent="1" IgnoreDifference="0" />
 					<File Name="-1180450905.eventbinding" Size="1293" HashValue="59F2881AD2D4569F572D60FAA7253D46" ProjectDependent="1" IgnoreDifference="0" />
-					<File Name="-1213632926.binding" Size="56195" HashValue="3286DF85210C4BE86DD67680FF2FA317" ProjectDependent="1" IgnoreDifference="0" />
+					<File Name="-1213632926.binding" Size="57637" HashValue="EC3BBFADDFC794995D1D0A2AA24011E3" ProjectDependent="1" IgnoreDifference="0" />
 					<File Name="-1285506712.binding" Size="128" HashValue="E7919720805891F394A1B9D34CFE48AF" ProjectDependent="1" IgnoreDifference="0" />
 					<File Name="-132449305.eventbinding" Size="1801" HashValue="EFA75D564C47D87D67797947438B760A" ProjectDependent="1" IgnoreDifference="0" />
 					<File Name="-1381580217.binding" Size="1916" HashValue="7171B2E06284FF5FAD5E90F6A74D4AD1" ProjectDependent="1" IgnoreDifference="0" />
@@ -589,7 +589,7 @@
 						</Folder>
 						<Folder Name="release" ProjectDependent="1" IgnoreDifference="0">
 							<File Name="brease.js" Size="1267045" HashValue="4FCDE038ADE47F6C9CD4D9CC489BFD5A" ProjectDependent="1" IgnoreDifference="0" />
-							<File Name="brease_core.min.css" Size="545180" HashValue="2E6E05F6ECD67FD31D437574C5F1C54F" ProjectDependent="1" IgnoreDifference="0" />
+							<File Name="brease_core.min.css" Size="545424" HashValue="9DDD9C17FF866CD1CF284732ABC48AD0" ProjectDependent="1" IgnoreDifference="0" />
 						</Folder>
 						<Folder Name="system" ProjectDependent="1" IgnoreDifference="0">
 							<Folder Name="brease" ProjectDependent="1" IgnoreDifference="0">
@@ -2392,7 +2392,7 @@
 						<Folder Name="mappView" ProjectDependent="1" IgnoreDifference="0">
 							<File Name="content_alarm.html" Size="2892" HashValue="BE79C967D5773F501564EC6489D04AD8" ProjectDependent="1" IgnoreDifference="0" />
 							<File Name="content_alarm_history.html" Size="2390" HashValue="F3D3E09CEB59616CB1F13BEED7452C2F" ProjectDependent="1" IgnoreDifference="0" />
-							<File Name="content_analog_settings.html" Size="61354" HashValue="ABD4F1FEC707EC8D5613F464CF051EEE" ProjectDependent="1" IgnoreDifference="0" />
+							<File Name="content_analog_settings.html" Size="62094" HashValue="526952E6FD5540A4E481EF4D251D774F" ProjectDependent="1" IgnoreDifference="0" />
 							<File Name="content_avalve_steam.html" Size="1715" HashValue="03B3F331090E36F592E5B9E287424A9F" ProjectDependent="1" IgnoreDifference="0" />
 							<File Name="content_avalve_water.html" Size="1715" HashValue="FC6231E8B862BD88F32BE21518EF1E5E" ProjectDependent="1" IgnoreDifference="0" />
 							<File Name="content_digital_settings.html" Size="91011" HashValue="E451BD5291CC9087BA64FE73D486D023" ProjectDependent="1" IgnoreDifference="0" />
@@ -2499,7 +2499,7 @@
 			<Folder Name="OPCUA" ProjectDependent="1" IgnoreDifference="0" IsGroup="1">
 				<Folder Name="NodeSet" ProjectDependent="1" IgnoreDifference="0">
 					<Folder Name="Generated" ProjectDependent="1" IgnoreDifference="0">
-						<File Name="OpcUaMap.uar.gz" Size="2281" HashValue="F13FDA700EECB6839A1116B05AA2555A" ProjectDependent="1" IgnoreDifference="0" />
+						<File Name="OpcUaMap.uar.gz" Size="2303" HashValue="969D06721FF810B055593042CDA3E298" ProjectDependent="1" IgnoreDifference="0" />
 					</Folder>
 					<Folder Name="Vendor" ProjectDependent="1" IgnoreDifference="0">
 						<File Name="plc.aprol.uanodeset" Size="6712" HashValue="08ADF5B15D3AF0566E164F0E4D4FB418" ProjectDependent="1" IgnoreDifference="0" />
@@ -2585,7 +2585,7 @@
 		<Memory Name="USERROM">
 			<Module Name="::AlarmCore" Type="136" Size="32684" Modified="2026-12-23 17:33:12" Version="5.15" ProjectDependent="1" />
 			<Module Name="::AlarmHist" Type="136" Size="2324" Modified="2026-12-23 17:33:12" Version="5.15" ProjectDependent="1" />
-			<Module Name="::AlarmX" Type="17" Size="6348" Modified="2026-12-23 17:33:02" Version="1.00" ProjectDependent="1" />
+			<Module Name="::AlarmX" Type="17" Size="6348" Modified="2026-12-24 10:17:23" Version="1.00" ProjectDependent="1" />
 			<Module Name="::ArCert" Type="18" Size="25320" Modified="2021-12-02 10:21:36" Version="4.92" ProjectDependent="1" />
 			<Module Name="::ArCoal" Type="18" Size="65384" Modified="2021-03-31 17:03:41" Version="5.15" ProjectDependent="1" />
 			<Module Name="::ArFlatPrv" Type="18" Size="617360" Modified="2021-03-31 17:09:35" Version="5.15" ProjectDependent="1" />
@@ -2595,28 +2595,31 @@
 			<Module Name="::AsETH" Type="18" Size="7100" Modified="2021-12-02 10:25:58" Version="4.92" ProjectDependent="1" />
 			<Module Name="::AsHW" Type="18" Size="10376" Modified="2021-12-02 10:27:36" Version="4.92" ProjectDependent="1" />
 			<Module Name="::AsIecCon" Type="18" Size="17432" Modified="2021-12-02 10:27:54" Version="4.92" ProjectDependent="1" />
-			<Module Name="::Audit" Type="17" Size="5384" Modified="2026-12-23 17:33:02" Version="1.00" ProjectDependent="1" />
+			<Module Name="::Audit" Type="17" Size="5384" Modified="2026-12-24 10:17:23" Version="1.00" ProjectDependent="1" />
 			<Module Name="::Config" Type="136" Size="6140" Modified="2026-12-23 17:33:12" Version="5.15" ProjectDependent="1" />
 			<Module Name="::DataObj" Type="18" Size="13788" Modified="2021-12-02 10:38:05" Version="4.92" ProjectDependent="1" />
 			<Module Name="::FWRules" Type="136" Size="456" Modified="2026-12-23 17:33:12" Version="1.00" ProjectDependent="1" />
 			<Module Name="::FileIO" Type="18" Size="38708" Modified="2021-12-02 10:39:56" Version="4.92" ProjectDependent="1" />
-			<Module Name="::Heater" Type="18" Size="3272" Modified="2026-12-23 22:37:41" Version="1.00" ProjectDependent="1" />
+			<Module Name="::Heater" Type="18" Size="3284" Modified="2026-12-24 12:05:26" Version="1.00" ProjectDependent="1" />
 			<Module Name="::LoopCont" Type="18" Size="90616" Modified="2017-03-22 08:19:36" Version="3.10" ProjectDependent="1" />
 			<Module Name="::MTBasics" Type="18" Size="80568" Modified="2021-05-18 13:42:57" Version="5.15" ProjectDependent="1" />
 			<Module Name="::MTTypes" Type="18" Size="364" Modified="2017-02-21 11:08:12" Version="1.034" ProjectDependent="1" />
-			<Module Name="::Main" Type="17" Size="7908" Modified="2026-12-23 17:33:02" Version="1.00" ProjectDependent="1" />
+			<Module Name="::Main" Type="17" Size="7936" Modified="2026-12-24 12:05:26" Version="1.00" ProjectDependent="1" />
 			<Module Name="::MpAlarmX" Type="18" Size="411096" Modified="2021-05-12 09:29:02" Version="5.15" ProjectDependent="1" />
 			<Module Name="::MpAudit" Type="18" Size="315016" Modified="2021-05-12 12:25:10" Version="5.15" ProjectDependent="1" />
 			<Module Name="::MpBase" Type="18" Size="591968" Modified="2021-04-22 12:11:03" Version="5.15" ProjectDependent="1" />
 			<Module Name="::MpClamp" Type="18" Size="193548" Modified="2021-05-18 08:07:06" Version="5.15" ProjectDependent="1" />
+			<Module Name="::MpRecipe" Type="18" Size="234664" Modified="2021-05-12 10:41:23" Version="5.15" ProjectDependent="1" />
 			<Module Name="::MpServer" Type="18" Size="194196" Modified="2021-04-22 12:30:23" Version="5.15" ProjectDependent="1" />
 			<Module Name="::MpUserX" Type="18" Size="1515492" Modified="2021-05-12 11:59:36" Version="5.15" ProjectDependent="1" Reboot="1" />
+			<Module Name="::Recipe" Type="17" Size="6484" Modified="2026-12-24 12:15:26" Version="1.00" ProjectDependent="1" />
+			<Module Name="::RecipeXml" Type="136" Size="2608" Modified="2026-12-24 11:47:53" Version="5.15" ProjectDependent="1" />
 			<Module Name="::Role" Type="136" Size="1020" Modified="2026-12-23 17:33:12" Version="1.00" ProjectDependent="1" />
-			<Module Name="::Simulation" Type="17" Size="15264" Modified="2026-12-23 23:53:11" Version="1.00" ProjectDependent="1" />
+			<Module Name="::Simulation" Type="17" Size="15196" Modified="2026-12-24 12:05:26" Version="1.00" ProjectDependent="1" />
 			<Module Name="::TC" Type="136" Size="1000" Modified="2026-12-23 17:33:12" Version="1.00" ProjectDependent="1" />
 			<Module Name="::TCLang" Type="136" Size="1052" Modified="2026-12-23 17:33:12" Version="1.00" ProjectDependent="1" />
 			<Module Name="::User" Type="136" Size="1604" Modified="2026-12-23 17:33:12" Version="1.00" ProjectDependent="1" />
-			<Module Name="::UserManagm" Type="17" Size="7156" Modified="2026-12-23 17:33:02" Version="1.00" ProjectDependent="1" />
+			<Module Name="::UserManagm" Type="17" Size="7156" Modified="2026-12-24 10:17:23" Version="1.00" ProjectDependent="1" />
 			<Module Name="::UserX" Type="136" Size="3564" Modified="2026-12-23 17:33:12" Version="5.15" ProjectDependent="1" />
 			<Module Name="::ashwac" Type="136" Size="212" Modified="2026-12-23 17:33:12" Version="1.00" ProjectDependent="1" />
 			<Module Name="::astime" Type="18" Size="24304" Modified="2021-12-02 10:35:49" Version="4.92" ProjectDependent="1" />
@@ -2626,8 +2629,8 @@
 			<Module Name="::runtime" Type="18" Size="29340" Modified="2021-12-02 10:42:04" Version="4.92" ProjectDependent="1" />
 			<Module Name="::standard" Type="18" Size="11576" Modified="2021-12-02 10:42:08" Version="4.92" ProjectDependent="1" />
 			<Module Name="::sys_lib" Type="18" Size="20472" Modified="2021-12-02 10:42:21" Version="4.92" ProjectDependent="1" />
-			<Module Name="::timer" Type="18" Size="1620" Modified="2026-12-23 17:33:02" Version="1.00" ProjectDependent="1" />
-			<Module Name="::trigger" Type="18" Size="1444" Modified="2026-12-23 17:33:02" Version="1.00" ProjectDependent="1" />
+			<Module Name="::timer" Type="18" Size="1656" Modified="2026-12-24 12:05:26" Version="1.00" ProjectDependent="1" />
+			<Module Name="::trigger" Type="18" Size="1444" Modified="2026-12-24 10:17:22" Version="1.00" ProjectDependent="1" />
 			<Module Name="::udbdef" Type="210" Size="70264" Modified="2014-04-10 10:00:00" Version="0.01" ProjectDependent="1" />
 		</Memory>
 	</Application>

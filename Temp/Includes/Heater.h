@@ -109,6 +109,7 @@ typedef struct AnalogSignalConfig_typ
 	float MaMin;
 	float MaMax;
 	enum AISignalTypeEnum SignalType;
+	float Deadband;
 } AnalogSignalConfig_typ;
 
 typedef struct MotorConfig

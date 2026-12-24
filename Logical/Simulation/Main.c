@@ -32,10 +32,10 @@ void _INIT ProgramInit(void)
 	Tank.Temp.Config.LogMax     = Heater.Temp.Config.LogMax     = Heater.TempCtrl.Config.LogMax     = Pump.TempOut.Config.LogMax     = 100.0;
 	Tank.Temp.Config.RawMin     = Heater.Temp.Config.RawMin     = Heater.TempCtrl.Config.RawMin     = Pump.TempOut.Config.RawMin     = 0;
 	Tank.Temp.Config.RawMax     = Heater.Temp.Config.RawMax     = Heater.TempCtrl.Config.RawMax     = Pump.TempOut.Config.RawMax     = 1000;
-	Tank.Temp.Config.LL         = Heater.Temp.Config.LL         = Heater.TempCtrl.Config.LL         = Pump.TempOut.Config.LL         = -1.0;
-	Tank.Temp.Config.L          = Heater.Temp.Config.L          = Heater.TempCtrl.Config.L          = Pump.TempOut.Config.L          = -1.0;
-	Tank.Temp.Config.H          = Heater.Temp.Config.H          = Heater.TempCtrl.Config.H          = Pump.TempOut.Config.H          = 99.0;
-	Tank.Temp.Config.HH         = Heater.Temp.Config.HH         = Heater.TempCtrl.Config.HH         = Pump.TempOut.Config.HH         = 99.0;
+//	Tank.Temp.Config.LL         = Heater.Temp.Config.LL         = Heater.TempCtrl.Config.LL         = Pump.TempOut.Config.LL         = -1.0;
+//	Tank.Temp.Config.L          = Heater.Temp.Config.L          = Heater.TempCtrl.Config.L          = Pump.TempOut.Config.L          = -1.0;
+//	Tank.Temp.Config.H          = Heater.Temp.Config.H          = Heater.TempCtrl.Config.H          = Pump.TempOut.Config.H          = 99.0;
+//	Tank.Temp.Config.HH         = Heater.Temp.Config.HH         = Heater.TempCtrl.Config.HH         = Pump.TempOut.Config.HH         = 99.0;
 
 	Tank.Level.Config.SignalType = AI_TYPE_STANDARD_MA;
 	Tank.Level.Config.LogMin     = 0.0;  Tank.Level.Config.LogMax     = 100.0;

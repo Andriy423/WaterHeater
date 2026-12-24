@@ -6,5 +6,6 @@
     <Object Type="File">AlarmHist.mpalarmxhistory</Object>
     <Object Type="File">UserX.mpuserx</Object>
     <Object Type="File">Config.mpaudittrail</Object>
+    <Object Type="File">RecipeXml.mprecipexml</Object>
   </Objects>
 </Package>

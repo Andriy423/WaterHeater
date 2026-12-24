@@ -3,6 +3,7 @@
 <Transfer xmlns="http://br-automation.co.at/AS/Transfer">
   <OperatingSystem Version="B4.92"/>
   <Hardware Target="SG4"/>
+  <Operation Delete="Recipe.br"/>
   <Operation Delete="Audit.br"/>
   <Operation Delete="UserManagm.br"/>
   <Operation Delete="AlarmX.br"/>
@@ -12,6 +13,7 @@
   <Operation Delete="MpServer.br"/>
   <Operation Delete="timer.br"/>
   <Operation Delete="mvLoader.br"/>
+  <Operation Delete="MpRecipe.br"/>
   <Operation Delete="MpAudit.br"/>
   <Operation Delete="MpAlarmX.br"/>
   <Operation Delete="Heater.br"/>
@@ -65,6 +67,7 @@
   <Operation Download="AlarmCore.br" Memory="UserROM"/>
   <Operation Download="AlarmHist.br" Memory="UserROM"/>
   <Operation Download="Config.br" Memory="UserROM"/>
+  <Operation Download="RecipeXml.br" Memory="UserROM"/>
   <Operation Download="TC.br" Memory="UserROM"/>
   <Operation Download="TCLang.br" Memory="UserROM"/>
   <Operation Download="UserX.br" Memory="UserROM"/>
@@ -74,6 +77,7 @@
   <Operation Download="Heater.br" Memory="UserROM"/>
   <Operation Download="MpAlarmX.br" Memory="UserROM"/>
   <Operation Download="MpAudit.br" Memory="UserROM"/>
+  <Operation Download="MpRecipe.br" Memory="UserROM"/>
   <Operation Download="mvLoader.br" Memory="UserROM"/>
   <Operation Download="timer.br" Memory="UserROM"/>
   <Operation Download="MpServer.br" Memory="UserROM"/>
@@ -84,4 +88,5 @@
   <Operation Download="AlarmX.br" Memory="UserROM"/>
   <Operation Download="UserManagm.br" Memory="UserROM"/>
   <Operation Download="Audit.br" Memory="UserROM"/>
+  <Operation Download="Recipe.br" Memory="UserROM"/>
 </Transfer>

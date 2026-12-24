@@ -1,21 +1,21 @@
-Wed Dec 23 22:03:12 2026
+Thu Dec 24 12:24:37 2026
 COPYRIGHT (C) B&R Industrial Automation GmbH
 
-Wed Dec 23 22:03:12 2026
+Thu Dec 24 12:24:37 2026
 No ARsim registration found!
 
-Wed Dec 23 22:03:12 2026
-InstanceName: 000000d9461d1b5e
+Thu Dec 24 12:24:37 2026
+InstanceName: 0000001592e2ce66
 
-Wed Dec 23 22:03:12 2026
+Thu Dec 24 12:24:37 2026
 WorkingDirectory: C:\AS projects\Heater\Temp\Simulation\Config1\X20CP1584\
 
-Wed Dec 23 22:03:12 2026
+Thu Dec 24 12:24:37 2026
 COMMAND_COLDSTART
 
-Wed Dec 23 22:03:14 2026
+Thu Dec 24 12:24:40 2026
 Version: B4.92
 
-Wed Dec 23 22:39:41 2026
+Thu Dec 24 12:25:28 2026
 COMMAND_TERMINATE
 

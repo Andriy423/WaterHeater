@@ -24,6 +24,7 @@ $(AS_TEMP_PATH)/includes/sys_lib.h
 $(AS_TEMP_PATH)/includes/mpalarmx.h
 $(AS_TEMP_PATH)/includes/astime.h
 $(AS_TEMP_PATH)/includes/mtbasics.h
+$(AS_TEMP_PATH)/includes/mprecipe.h
 $(AS_TEMP_PATH)/includes/mpclamp.h
 $(AS_TEMP_PATH)/includes/mtbasics.h
 $(AS_TEMP_PATH)/includes/timer.h
